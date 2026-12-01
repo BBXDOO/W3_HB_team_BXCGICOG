@@ -1,0 +1,48 @@
+{
+  "accepted": true,
+  "checks": [
+    {
+      "name": "owner_receipt_present",
+      "passed": true
+    }
+  ],
+  "evidence": [
+    {
+      "path": "repo_events/origin_agents/Copilot-Gm/collaboration/W3-ORC-20261011-262846004152003962742224590310305681989-partner.json",
+      "sha256": "673163531a72c157f64f8a9d2e20ed9b72196c3e6287e0d88a5723b49322d22e"
+    }
+  ],
+  "explanations": [],
+  "notes": [
+    {
+      "evidence": "repo_events/origin_agents/Copilot-Gm/collaboration/W3-ORC-20261011-262846004152003962742224590310305681989-partner.json",
+      "id": "58cda1538e934014ab1aad6044e6587d",
+      "kind": "doubt",
+      "meaning": "Static inventory does not prove an end-to-end execution or a missing dynamic caller.",
+      "owner": "Copilot-Gm",
+      "status": "OPEN"
+    }
+  ],
+  "parent": {
+    "path": "repo_events/origin_agents/Copilot-Gm/collaboration/paired/W3-ORC-20261011-262846004152003962742224590310305681989/0-dbc99048c9a94e5382ae38180a54fce4.json",
+    "sha256": "9be2288d7f0aa44fe34ad36ff2eb9ee5a911e9280a7d5901390db92db44158c4"
+  },
+  "recipient": "Copilot-Gm",
+  "reviewer": "Gemini",
+  "schema": "w3.paired_handoff/1",
+  "sender": "Orchestration",
+  "sequence": 1,
+  "start": {
+    "evidence": [
+      {
+        "path": "repo_events/origin_agents/Copilot-Gm/intake/816df0daa7774477866a161b26a55117.json",
+        "sha256": "c39848e3e487dcebff0efc8fd53a8e5098d7315e5b323ffae91f576933eef2fd"
+      },
+      {
+        "path": "repo_events/origin_agents/Copilot-Gm/intake_pairs/66512c10a1604594b1f9f28a0c77003b/0-d3efa3b9782346a5933eb2b9110bd138.json",
+        "sha256": "17f7862ea4cc4c25a1b5ec2aa4c7c0f2be27d186d1d948813c72c4db8978ad8a"
+      }
+    ],
+    "owner": "Copilot-Gm"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "contract_version": "1.0",
+  "module": "ChatGPT",
+  "task": "Origin partner review",
+  "capability": "origin_review",
+  "status": "COMPLETED",
+  "mutated": true,
+  "traceable": true,
+  "review": false,
+  "artifacts": [],
+  "operations": [],
+  "work_start": {
+    "path": "repo_events/origin_agents/ChatGPT/intake/0b313dd359544c209b56bb56b3454c64.json",
+    "sha256": "6fc03847e214beb0cdc4c384092f3aa6993d782bfc7a9e565f4b81f68c7cab8f"
+  },
+  "handoff_notes": [],
+  "note_explanations": [],
+  "intake_handoff": {
+    "path": "repo_events/origin_agents/ChatGPT/intake_pairs/b0baf506bc5a496497635b1b6fd24e82/0-66b6dbd3fd2842a8869398fe0bb6470d.json",
+    "sha256": "1a78fe7bcf07f14cef41993d333afbe1c2790491c43f0b73776c1da9e5427702"
+  },
+  "findings": [],
+  "evidence": [
+    {
+      "path": "repo_events/origin_agents/Gemini/logs/cae4c76dc33b4e12b2dd38f3d3aafdb3.json",
+      "sha256": "71947632570811bbfd842032965f3b2740c22889c070ecc3dc45f0b45aec0ef6",
+      "bytes": 13368
+    }
+  ],
+  "coverage": "existence, byte hashes, Python/JSON syntax for declared review paths",
+  "role": "Flow Architect / Executor",
+  "responsibilities": [
+    "design blueprints",
+    "produce concise system summaries",
+    "validate json/schema/logic",
+    "assist module pair operations",
+    "convert ideas into executable steps",
+    "reduce complexity into usable structure"
+  ],
+  "summary": "ChatGPT: origin_review COMPLETED",
+  "target_mutated": false,
+  "log_mutated": true,
+  "log_path": "repo_events/origin_agents/ChatGPT/logs/b3bc6afc4b5241b3bb694f226ee0031b.json",
+  "event_id": "b3bc6afc4b5241b3bb694f226ee0031b",
+  "created_at": "2026-12-01T16:46:33.165809Z"
+}

@@ -1,11 +1,11 @@
 {
   "interval_days": 15,
-  "next_due": "2026-12-01T01:03:53.666757Z",
+  "next_due": "2026-12-16T16:46:33.427113Z",
   "followups": [],
   "receipts": {},
-  "last_review": "2026-11-16T01:03:53.666757Z",
+  "last_review": "2026-12-01T16:46:33.427113Z",
   "findings": [],
-  "last_log": "repo_events/origin_agents/Copilot-Gm/logs/c1e192f5c4874aebac5d7ff2570d9a69.json",
-  "last_report": "repo_events/origin_agents/Copilot-Gm/reports/29f68dec1d864157a7409ede340f1faa.md",
+  "last_log": "repo_events/origin_agents/Copilot-Gm/logs/a0eb8244c6d846f0bafff9f82f4835c6.json",
+  "last_report": "repo_events/origin_agents/Copilot-Gm/reports/6cf1b01fb23e4dc48576cb0c74ebee79.md",
   "review_findings": []
 }

@@ -1,0 +1,40 @@
+{
+  "accepted": true,
+  "checks": [
+    {
+      "name": "partner_verified_owner_receipt",
+      "passed": true
+    }
+  ],
+  "evidence": [
+    {
+      "path": "repo_events/origin_agents/Grok/collaboration/W3-ORC-20261011-140520290562319985076454607178556422857-partner.json",
+      "sha256": "7bee9804044d679c67b5a011c5fb5b6b631fb14e39261db69452b7096d9e5b3d"
+    },
+    {
+      "path": "repo_events/origin_agents/Grok/logs/54a11c99d9e047cfb8bb8697a79833c1.json",
+      "sha256": "37bb9c303aaa0991a50836d24091c2d3b699f9f32d76e952aefc21b0c991886a"
+    }
+  ],
+  "explanations": [],
+  "notes": [],
+  "parent": null,
+  "recipient": "Orchestration",
+  "reviewer": "Gemini",
+  "schema": "w3.paired_handoff/1",
+  "sender": "Grok",
+  "sequence": 0,
+  "start": {
+    "evidence": [
+      {
+        "path": "repo_events/origin_agents/Grok/intake/d6952e50c39d4d5bba98ae96ff633d7f.json",
+        "sha256": "b40dd1d17ea242707ea2f325c6d0b724a474ce80a6941f4815f971b02a936edb"
+      },
+      {
+        "path": "repo_events/origin_agents/Grok/intake_pairs/1c17d4abe12a4bcfaa45bdba96f014b2/0-dc7bd035719d4cd89f11d84ce3b7dcaa.json",
+        "sha256": "f398076574fc6cede5b4d9e16d2d9df011c7dcaff1b81716725db8e1e0cc9b16"
+      }
+    ],
+    "owner": "Grok"
+  }
+}

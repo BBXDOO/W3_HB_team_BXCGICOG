@@ -1,11 +1,11 @@
 {
   "interval_days": 15,
-  "next_due": "2026-12-01T01:03:53.606441Z",
+  "next_due": "2026-12-16T16:46:33.349482Z",
   "followups": [],
   "receipts": {},
-  "last_review": "2026-11-16T01:03:53.606441Z",
+  "last_review": "2026-12-01T16:46:33.349482Z",
   "findings": [],
-  "last_log": "repo_events/origin_agents/Grok/logs/3ec9ac106d0e491fb223c6a254a61bb2.json",
-  "last_report": "repo_events/origin_agents/Grok/reports/11a535bb674248c78ba8b30627d0a860.md",
+  "last_log": "repo_events/origin_agents/Grok/logs/54a11c99d9e047cfb8bb8697a79833c1.json",
+  "last_report": "repo_events/origin_agents/Grok/reports/75feae546c4b4ea1a3b0b3ae9a755904.md",
   "review_findings": []
 }

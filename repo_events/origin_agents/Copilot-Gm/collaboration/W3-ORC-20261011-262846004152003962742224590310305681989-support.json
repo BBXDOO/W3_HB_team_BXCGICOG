@@ -1,0 +1,612 @@
+{
+  "tool": "W3 repository tools support",
+  "owner": "Copilot-Gm",
+  "owner_status": "COMPLETED",
+  "owner_log": "repo_events/origin_agents/Copilot-Gm/logs/a0eb8244c6d846f0bafff9f82f4835c6.json",
+  "checks": [
+    {
+      "check": "owner_receipt",
+      "path": "repo_events/origin_agents/Copilot-Gm/logs/a0eb8244c6d846f0bafff9f82f4835c6.json",
+      "state": "EVIDENCED",
+      "sha256": "f890f84408e0e6a229d90204ae0cca14c2f728915e5f97a24b50e367579b9f5b"
+    },
+    {
+      "check": "portable_path",
+      "path": "core/runtime/agents/copilot_gm.py",
+      "state": "EVIDENCED",
+      "notes": []
+    },
+    {
+      "check": "final_file_state",
+      "path": "core/runtime/agents/copilot_gm.py",
+      "state": "EVIDENCED",
+      "expected_sha256": "b0765991c2a8bc9de801923f4cc06438c075f9d085f1f63559750bb5ad1953ff",
+      "actual_sha256": "b0765991c2a8bc9de801923f4cc06438c075f9d085f1f63559750bb5ad1953ff"
+    },
+    {
+      "check": "portable_path",
+      "path": "core/identity/profiles/Copilot-Gm.idp.json",
+      "state": "EVIDENCED",
+      "notes": []
+    },
+    {
+      "check": "final_file_state",
+      "path": "core/identity/profiles/Copilot-Gm.idp.json",
+      "state": "EVIDENCED",
+      "expected_sha256": "acdab6f27ad2b03db6b5714f3d1850a5747b06de7ce4d2f22beba4c052b3f421",
+      "actual_sha256": "acdab6f27ad2b03db6b5714f3d1850a5747b06de7ce4d2f22beba4c052b3f421"
+    },
+    {
+      "check": "portable_path",
+      "path": "modules/Copilot-Gm/module.json",
+      "state": "EVIDENCED",
+      "notes": []
+    },
+    {
+      "check": "final_file_state",
+      "path": "modules/Copilot-Gm/module.json",
+      "state": "EVIDENCED",
+      "expected_sha256": "dddd0e331d4199ea0b3a55d786f510c000790ed89d3fba30e65e23dfb4771dff",
+      "actual_sha256": "dddd0e331d4199ea0b3a55d786f510c000790ed89d3fba30e65e23dfb4771dff"
+    },
+    {
+      "check": "portable_path",
+      "path": "docs/guides/AGENT_TASKS.md",
+      "state": "EVIDENCED",
+      "notes": []
+    },
+    {
+      "check": "final_file_state",
+      "path": "docs/guides/AGENT_TASKS.md",
+      "state": "EVIDENCED",
+      "expected_sha256": "17cc491a5a4762c2b09f48c36429b3fcbf1928013246859befbd8d42b78e7a73",
+      "actual_sha256": "17cc491a5a4762c2b09f48c36429b3fcbf1928013246859befbd8d42b78e7a73"
+    },
+    {
+      "check": "portable_path",
+      "path": "docs/guides/AGENT_WORKSPACE_GUIDELINE.md",
+      "state": "EVIDENCED",
+      "notes": []
+    },
+    {
+      "check": "final_file_state",
+      "path": "docs/guides/AGENT_WORKSPACE_GUIDELINE.md",
+      "state": "EVIDENCED",
+      "expected_sha256": "3a917b5b6fbe9f3c6749723192870add2d7a0792d451987be0571fbacd8168aa",
+      "actual_sha256": "3a917b5b6fbe9f3c6749723192870add2d7a0792d451987be0571fbacd8168aa"
+    },
+    {
+      "check": "portable_path",
+      "path": "docs/guides/CHATGPT_LOCAL_FLOW_ARTIFACT.md",
+      "state": "EVIDENCED",
+      "notes": []
+    },
+    {
+      "check": "final_file_state",
+      "path": "docs/guides/CHATGPT_LOCAL_FLOW_ARTIFACT.md",
+      "state": "EVIDENCED",
+      "expected_sha256": "e0bdb98114115c08a6a57b5584ce4aa73db2c0435d0e4f3b411842faf6d1c46a",
+      "actual_sha256": "e0bdb98114115c08a6a57b5584ce4aa73db2c0435d0e4f3b411842faf6d1c46a"
+    },
+    {
+      "check": "portable_path",
+      "path": "docs/guides/GITHUB_PAGES_SETUP.md",
+      "state": "EVIDENCED",
+      "notes": []
+    },
+    {
+      "check": "final_file_state",
+      "path": "docs/guides/GITHUB_PAGES_SETUP.md",
+      "state": "EVIDENCED",
+      "expected_sha256": "3dd837a28397f43f7adf80e26d1d8f64a3d5103d161179f55b34cfa7f24b1b27",
+      "actual_sha256": "3dd837a28397f43f7adf80e26d1d8f64a3d5103d161179f55b34cfa7f24b1b27"
+    },
+    {
+      "check": "portable_path",
+      "path": "docs/guides/JSON_GUIDE.md",
+      "state": "EVIDENCED",
+      "notes": []
+    },
+    {
+      "check": "final_file_state",
+      "path": "docs/guides/JSON_GUIDE.md",
+      "state": "EVIDENCED",
+      "expected_sha256": "f188ae0e058a51315330a8319df515abdefd6b8cee964629f39097910b92d3f8",
+      "actual_sha256": "f188ae0e058a51315330a8319df515abdefd6b8cee964629f39097910b92d3f8"
+    },
+    {
+      "check": "portable_path",
+      "path": "docs/guides/MODULE_USAGE_GUIDE.md",
+      "state": "EVIDENCED",
+      "notes": []
+    },
+    {
+      "check": "final_file_state",
+      "path": "docs/guides/MODULE_USAGE_GUIDE.md",
+      "state": "EVIDENCED",
+      "expected_sha256": "9f0afd0424c5b25d71f23cf6a56201e124ef913f6f427ad8b7c5750da1e310ae",
+      "actual_sha256": "9f0afd0424c5b25d71f23cf6a56201e124ef913f6f427ad8b7c5750da1e310ae"
+    },
+    {
+      "check": "portable_path",
+      "path": "docs/guides/ORCHESTRATION_CAPABILITY_SUPPORT_TH.md",
+      "state": "EVIDENCED",
+      "notes": []
+    },
+    {
+      "check": "final_file_state",
+      "path": "docs/guides/ORCHESTRATION_CAPABILITY_SUPPORT_TH.md",
+      "state": "EVIDENCED",
+      "expected_sha256": "2e83f1f9b96171bc68de6620830f5974ebe66fcd068a1dc4381b7e68dbc0f23c",
+      "actual_sha256": "2e83f1f9b96171bc68de6620830f5974ebe66fcd068a1dc4381b7e68dbc0f23c"
+    },
+    {
+      "check": "portable_path",
+      "path": "docs/guides/ORIGIN_AGENT_OPERATIONS_TH.md",
+      "state": "EVIDENCED",
+      "notes": []
+    },
+    {
+      "check": "final_file_state",
+      "path": "docs/guides/ORIGIN_AGENT_OPERATIONS_TH.md",
+      "state": "EVIDENCED",
+      "expected_sha256": "6ba307b56da95b99b65b1b5133b8f44326964cee2ecfc96fb0e897f0bb8ce03d",
+      "actual_sha256": "6ba307b56da95b99b65b1b5133b8f44326964cee2ecfc96fb0e897f0bb8ce03d"
+    },
+    {
+      "check": "portable_path",
+      "path": "docs/guides/ORIGIN_COLLABORATION_TH.md",
+      "state": "EVIDENCED",
+      "notes": []
+    },
+    {
+      "check": "final_file_state",
+      "path": "docs/guides/ORIGIN_COLLABORATION_TH.md",
+      "state": "EVIDENCED",
+      "expected_sha256": "298ac857bc3931a68e7d45778d765e5ed61308b43678beec413bec4f05244248",
+      "actual_sha256": "298ac857bc3931a68e7d45778d765e5ed61308b43678beec413bec4f05244248"
+    },
+    {
+      "check": "portable_path",
+      "path": "docs/guides/ORIGIN_TOOLS_SUPPORT_TH.md",
+      "state": "EVIDENCED",
+      "notes": []
+    },
+    {
+      "check": "final_file_state",
+      "path": "docs/guides/ORIGIN_TOOLS_SUPPORT_TH.md",
+      "state": "EVIDENCED",
+      "expected_sha256": "83be5fc72460f08279b30aae88a270548fe2c17349a70bb71096d425bc0a3544",
+      "actual_sha256": "83be5fc72460f08279b30aae88a270548fe2c17349a70bb71096d425bc0a3544"
+    },
+    {
+      "check": "portable_path",
+      "path": "docs/guides/PR_Flow_Table.md",
+      "state": "EVIDENCED",
+      "notes": []
+    },
+    {
+      "check": "final_file_state",
+      "path": "docs/guides/PR_Flow_Table.md",
+      "state": "EVIDENCED",
+      "expected_sha256": "c2bd02304b6c9be6aa53a01de5909790ff53a7d7e660cfb9775afd3c4b6f1b96",
+      "actual_sha256": "c2bd02304b6c9be6aa53a01de5909790ff53a7d7e660cfb9775afd3c4b6f1b96"
+    },
+    {
+      "check": "portable_path",
+      "path": "docs/guides/QUICK_START.md",
+      "state": "EVIDENCED",
+      "notes": []
+    },
+    {
+      "check": "final_file_state",
+      "path": "docs/guides/QUICK_START.md",
+      "state": "EVIDENCED",
+      "expected_sha256": "0e359f85300900402baf6520ff6039622aafbce4f794bd89e93879b154467c18",
+      "actual_sha256": "0e359f85300900402baf6520ff6039622aafbce4f794bd89e93879b154467c18"
+    },
+    {
+      "check": "portable_path",
+      "path": "docs/guides/README.md",
+      "state": "EVIDENCED",
+      "notes": []
+    },
+    {
+      "check": "final_file_state",
+      "path": "docs/guides/README.md",
+      "state": "EVIDENCED",
+      "expected_sha256": "539c86e03f2bef77d7c1799bd2a4b8a5654aefba9d8dbd175fa15032c64ddd33",
+      "actual_sha256": "539c86e03f2bef77d7c1799bd2a4b8a5654aefba9d8dbd175fa15032c64ddd33"
+    },
+    {
+      "check": "portable_path",
+      "path": "docs/guides/W3API_TERMUX_GUIDE_TH.md",
+      "state": "EVIDENCED",
+      "notes": []
+    },
+    {
+      "check": "final_file_state",
+      "path": "docs/guides/W3API_TERMUX_GUIDE_TH.md",
+      "state": "EVIDENCED",
+      "expected_sha256": "2144821e226f3c9a8213e83090fbddb0e3b0fb85c4a1cbbcdd73938e18213060",
+      "actual_sha256": "2144821e226f3c9a8213e83090fbddb0e3b0fb85c4a1cbbcdd73938e18213060"
+    },
+    {
+      "check": "portable_path",
+      "path": "docs/guides/W3_DOCUMENT_ALLOCATOR_TH.md",
+      "state": "EVIDENCED",
+      "notes": []
+    },
+    {
+      "check": "final_file_state",
+      "path": "docs/guides/W3_DOCUMENT_ALLOCATOR_TH.md",
+      "state": "EVIDENCED",
+      "expected_sha256": "60c93388218be74717e073a452c27bf0511d06a12c11113c2d055d4f6b4748e1",
+      "actual_sha256": "60c93388218be74717e073a452c27bf0511d06a12c11113c2d055d4f6b4748e1"
+    },
+    {
+      "check": "portable_path",
+      "path": "docs/standards/AGENT_SELF_WORKSPACE_STANDARD.md",
+      "state": "EVIDENCED",
+      "notes": []
+    },
+    {
+      "check": "final_file_state",
+      "path": "docs/standards/AGENT_SELF_WORKSPACE_STANDARD.md",
+      "state": "EVIDENCED",
+      "expected_sha256": "79455a33f93225ac57f8f9e2578117ac41d734e2a911c081171fa6a71e216954",
+      "actual_sha256": "79455a33f93225ac57f8f9e2578117ac41d734e2a911c081171fa6a71e216954"
+    },
+    {
+      "check": "portable_path",
+      "path": "docs/standards/CONFIG_SSOT.md",
+      "state": "EVIDENCED",
+      "notes": []
+    },
+    {
+      "check": "final_file_state",
+      "path": "docs/standards/CONFIG_SSOT.md",
+      "state": "EVIDENCED",
+      "expected_sha256": "09acb6c41a6a21fc4954d5a6fa7a69b9b87af87e18e71d3d1b3ab16ffa15a937",
+      "actual_sha256": "09acb6c41a6a21fc4954d5a6fa7a69b9b87af87e18e71d3d1b3ab16ffa15a937"
+    },
+    {
+      "check": "portable_path",
+      "path": "docs/standards/NAMING_CONVENTION.md",
+      "state": "EVIDENCED",
+      "notes": []
+    },
+    {
+      "check": "final_file_state",
+      "path": "docs/standards/NAMING_CONVENTION.md",
+      "state": "EVIDENCED",
+      "expected_sha256": "eb9c5599f1dbf91dc4cde42c59c0b8e32d4ad7a8255d722e65db38ec7a8258e8",
+      "actual_sha256": "eb9c5599f1dbf91dc4cde42c59c0b8e32d4ad7a8255d722e65db38ec7a8258e8"
+    },
+    {
+      "check": "portable_path",
+      "path": "docs/standards/README.md",
+      "state": "EVIDENCED",
+      "notes": []
+    },
+    {
+      "check": "final_file_state",
+      "path": "docs/standards/README.md",
+      "state": "EVIDENCED",
+      "expected_sha256": "0d0bc782d2a084f88464312fe6cf48d04e1ab7f8910d038cf649a6811e20bbdf",
+      "actual_sha256": "0d0bc782d2a084f88464312fe6cf48d04e1ab7f8910d038cf649a6811e20bbdf"
+    },
+    {
+      "check": "portable_path",
+      "path": "docs/standards/REPO_STRUCTURE.md",
+      "state": "EVIDENCED",
+      "notes": []
+    },
+    {
+      "check": "final_file_state",
+      "path": "docs/standards/REPO_STRUCTURE.md",
+      "state": "EVIDENCED",
+      "expected_sha256": "415e2c06c88e2ff1ed492e67559c192b470b2df52ba3121cf5941e321d38940a",
+      "actual_sha256": "415e2c06c88e2ff1ed492e67559c192b470b2df52ba3121cf5941e321d38940a"
+    },
+    {
+      "check": "portable_path",
+      "path": "docs/standards/referencing_standard.md",
+      "state": "EVIDENCED",
+      "notes": []
+    },
+    {
+      "check": "final_file_state",
+      "path": "docs/standards/referencing_standard.md",
+      "state": "EVIDENCED",
+      "expected_sha256": "575f9e4486dd48a6094081c62536ea1b584056e066e603552257ffc0de6a246c",
+      "actual_sha256": "575f9e4486dd48a6094081c62536ea1b584056e066e603552257ffc0de6a246c"
+    }
+  ],
+  "findings": [],
+  "tools_used": [
+    {
+      "tool": "tools/check_portable_paths.py",
+      "function": "path_problems",
+      "path": "core/runtime/agents/copilot_gm.py",
+      "purpose": "inspect output path portability"
+    },
+    {
+      "tool": "tools/check_portable_paths.py",
+      "function": "path_problems",
+      "path": "core/identity/profiles/Copilot-Gm.idp.json",
+      "purpose": "inspect output path portability"
+    },
+    {
+      "tool": "tools/check_portable_paths.py",
+      "function": "path_problems",
+      "path": "modules/Copilot-Gm/module.json",
+      "purpose": "inspect output path portability"
+    },
+    {
+      "tool": "tools/validate_modules.py",
+      "function": "validate_module",
+      "path": "modules/Copilot-Gm/module.json",
+      "purpose": "validate module definition"
+    },
+    {
+      "tool": "tools/check_portable_paths.py",
+      "function": "path_problems",
+      "path": "docs/guides/AGENT_TASKS.md",
+      "purpose": "inspect output path portability"
+    },
+    {
+      "tool": "tools/validate_metadata.py",
+      "function": "validate_file",
+      "path": "docs/guides/AGENT_TASKS.md",
+      "purpose": "check approval metadata"
+    },
+    {
+      "tool": "tools/check_portable_paths.py",
+      "function": "path_problems",
+      "path": "docs/guides/AGENT_WORKSPACE_GUIDELINE.md",
+      "purpose": "inspect output path portability"
+    },
+    {
+      "tool": "tools/validate_metadata.py",
+      "function": "validate_file",
+      "path": "docs/guides/AGENT_WORKSPACE_GUIDELINE.md",
+      "purpose": "check approval metadata"
+    },
+    {
+      "tool": "tools/check_portable_paths.py",
+      "function": "path_problems",
+      "path": "docs/guides/CHATGPT_LOCAL_FLOW_ARTIFACT.md",
+      "purpose": "inspect output path portability"
+    },
+    {
+      "tool": "tools/validate_metadata.py",
+      "function": "validate_file",
+      "path": "docs/guides/CHATGPT_LOCAL_FLOW_ARTIFACT.md",
+      "purpose": "check approval metadata"
+    },
+    {
+      "tool": "tools/check_portable_paths.py",
+      "function": "path_problems",
+      "path": "docs/guides/GITHUB_PAGES_SETUP.md",
+      "purpose": "inspect output path portability"
+    },
+    {
+      "tool": "tools/validate_metadata.py",
+      "function": "validate_file",
+      "path": "docs/guides/GITHUB_PAGES_SETUP.md",
+      "purpose": "check approval metadata"
+    },
+    {
+      "tool": "tools/check_portable_paths.py",
+      "function": "path_problems",
+      "path": "docs/guides/JSON_GUIDE.md",
+      "purpose": "inspect output path portability"
+    },
+    {
+      "tool": "tools/validate_metadata.py",
+      "function": "validate_file",
+      "path": "docs/guides/JSON_GUIDE.md",
+      "purpose": "check approval metadata"
+    },
+    {
+      "tool": "tools/check_portable_paths.py",
+      "function": "path_problems",
+      "path": "docs/guides/MODULE_USAGE_GUIDE.md",
+      "purpose": "inspect output path portability"
+    },
+    {
+      "tool": "tools/validate_metadata.py",
+      "function": "validate_file",
+      "path": "docs/guides/MODULE_USAGE_GUIDE.md",
+      "purpose": "check approval metadata"
+    },
+    {
+      "tool": "tools/check_portable_paths.py",
+      "function": "path_problems",
+      "path": "docs/guides/ORCHESTRATION_CAPABILITY_SUPPORT_TH.md",
+      "purpose": "inspect output path portability"
+    },
+    {
+      "tool": "tools/validate_metadata.py",
+      "function": "validate_file",
+      "path": "docs/guides/ORCHESTRATION_CAPABILITY_SUPPORT_TH.md",
+      "purpose": "check approval metadata"
+    },
+    {
+      "tool": "tools/check_portable_paths.py",
+      "function": "path_problems",
+      "path": "docs/guides/ORIGIN_AGENT_OPERATIONS_TH.md",
+      "purpose": "inspect output path portability"
+    },
+    {
+      "tool": "tools/validate_metadata.py",
+      "function": "validate_file",
+      "path": "docs/guides/ORIGIN_AGENT_OPERATIONS_TH.md",
+      "purpose": "check approval metadata"
+    },
+    {
+      "tool": "tools/check_portable_paths.py",
+      "function": "path_problems",
+      "path": "docs/guides/ORIGIN_COLLABORATION_TH.md",
+      "purpose": "inspect output path portability"
+    },
+    {
+      "tool": "tools/validate_metadata.py",
+      "function": "validate_file",
+      "path": "docs/guides/ORIGIN_COLLABORATION_TH.md",
+      "purpose": "check approval metadata"
+    },
+    {
+      "tool": "tools/check_portable_paths.py",
+      "function": "path_problems",
+      "path": "docs/guides/ORIGIN_TOOLS_SUPPORT_TH.md",
+      "purpose": "inspect output path portability"
+    },
+    {
+      "tool": "tools/validate_metadata.py",
+      "function": "validate_file",
+      "path": "docs/guides/ORIGIN_TOOLS_SUPPORT_TH.md",
+      "purpose": "check approval metadata"
+    },
+    {
+      "tool": "tools/check_portable_paths.py",
+      "function": "path_problems",
+      "path": "docs/guides/PR_Flow_Table.md",
+      "purpose": "inspect output path portability"
+    },
+    {
+      "tool": "tools/validate_metadata.py",
+      "function": "validate_file",
+      "path": "docs/guides/PR_Flow_Table.md",
+      "purpose": "check approval metadata"
+    },
+    {
+      "tool": "tools/check_portable_paths.py",
+      "function": "path_problems",
+      "path": "docs/guides/QUICK_START.md",
+      "purpose": "inspect output path portability"
+    },
+    {
+      "tool": "tools/validate_metadata.py",
+      "function": "validate_file",
+      "path": "docs/guides/QUICK_START.md",
+      "purpose": "check approval metadata"
+    },
+    {
+      "tool": "tools/check_portable_paths.py",
+      "function": "path_problems",
+      "path": "docs/guides/README.md",
+      "purpose": "inspect output path portability"
+    },
+    {
+      "tool": "tools/validate_metadata.py",
+      "function": "validate_file",
+      "path": "docs/guides/README.md",
+      "purpose": "check approval metadata"
+    },
+    {
+      "tool": "tools/check_portable_paths.py",
+      "function": "path_problems",
+      "path": "docs/guides/W3API_TERMUX_GUIDE_TH.md",
+      "purpose": "inspect output path portability"
+    },
+    {
+      "tool": "tools/validate_metadata.py",
+      "function": "validate_file",
+      "path": "docs/guides/W3API_TERMUX_GUIDE_TH.md",
+      "purpose": "check approval metadata"
+    },
+    {
+      "tool": "tools/check_portable_paths.py",
+      "function": "path_problems",
+      "path": "docs/guides/W3_DOCUMENT_ALLOCATOR_TH.md",
+      "purpose": "inspect output path portability"
+    },
+    {
+      "tool": "tools/validate_metadata.py",
+      "function": "validate_file",
+      "path": "docs/guides/W3_DOCUMENT_ALLOCATOR_TH.md",
+      "purpose": "check approval metadata"
+    },
+    {
+      "tool": "tools/check_portable_paths.py",
+      "function": "path_problems",
+      "path": "docs/standards/AGENT_SELF_WORKSPACE_STANDARD.md",
+      "purpose": "inspect output path portability"
+    },
+    {
+      "tool": "tools/validate_metadata.py",
+      "function": "validate_file",
+      "path": "docs/standards/AGENT_SELF_WORKSPACE_STANDARD.md",
+      "purpose": "check approval metadata"
+    },
+    {
+      "tool": "tools/check_portable_paths.py",
+      "function": "path_problems",
+      "path": "docs/standards/CONFIG_SSOT.md",
+      "purpose": "inspect output path portability"
+    },
+    {
+      "tool": "tools/validate_metadata.py",
+      "function": "validate_file",
+      "path": "docs/standards/CONFIG_SSOT.md",
+      "purpose": "check approval metadata"
+    },
+    {
+      "tool": "tools/check_portable_paths.py",
+      "function": "path_problems",
+      "path": "docs/standards/NAMING_CONVENTION.md",
+      "purpose": "inspect output path portability"
+    },
+    {
+      "tool": "tools/validate_metadata.py",
+      "function": "validate_file",
+      "path": "docs/standards/NAMING_CONVENTION.md",
+      "purpose": "check approval metadata"
+    },
+    {
+      "tool": "tools/check_portable_paths.py",
+      "function": "path_problems",
+      "path": "docs/standards/README.md",
+      "purpose": "inspect output path portability"
+    },
+    {
+      "tool": "tools/validate_metadata.py",
+      "function": "validate_file",
+      "path": "docs/standards/README.md",
+      "purpose": "check approval metadata"
+    },
+    {
+      "tool": "tools/check_portable_paths.py",
+      "function": "path_problems",
+      "path": "docs/standards/REPO_STRUCTURE.md",
+      "purpose": "inspect output path portability"
+    },
+    {
+      "tool": "tools/validate_metadata.py",
+      "function": "validate_file",
+      "path": "docs/standards/REPO_STRUCTURE.md",
+      "purpose": "check approval metadata"
+    },
+    {
+      "tool": "tools/check_portable_paths.py",
+      "function": "path_problems",
+      "path": "docs/standards/referencing_standard.md",
+      "purpose": "inspect output path portability"
+    },
+    {
+      "tool": "tools/validate_metadata.py",
+      "function": "validate_file",
+      "path": "docs/standards/referencing_standard.md",
+      "purpose": "check approval metadata"
+    }
+  ],
+  "owner_reason": null,
+  "resolved": true,
+  "next_steps": [],
+  "source_mutated": false,
+  "unknowns": [
+    "Checks verify recorded file outcomes, not all role semantics or external systems."
+  ]
+}
