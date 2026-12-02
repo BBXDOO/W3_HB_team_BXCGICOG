@@ -80,3 +80,14 @@ python idp_lab.py review --system MPCP
 ## ขอบเขตและข้อจำกัด
 Code ช่วยเลือก ตรวจ และส่งบริบท ไม่รับประกันความเข้าใจหรือการเปลี่ยนพฤติกรรม AI; ต้องทดสอบการใช้ความรู้จริง ไม่ถือว่าการมีเอกสารทำให้โหลดข้าม session อัตโนมัติ
 ยังไม่มี prototype, test run, runtime integration หรือการเปลี่ยน IDP ปัจจุบัน ห้ามตีความ roadmap เป็นการอนุมัติให้เริ่มงานก่อนประกาศ BBX19
+
+## ความคืบหน้า 2026-12-02 — พบต้นแบบ v3 เดิม
+
+BBX19 ชี้ให้ค้น IDP v3 ที่มีอยู่แล้ว พบและอ่าน:
+- [IDP_TEMPLATE.V3_TEST.md](../../repo_events/IDP_TEMPLATE.V3_TEST.md): ORIGIN W3-PR-30 / historical / selective; identity_core stable, capability_profile current, operational_context renewable, historical_character reference-only; RESTORE current-state-first; WORK_STATE task_id/state/last_action/next_action/evidence.
+- [resume_header.json](../../docs/operations/resume_header.json): REBOOT_WORK, W3-PR-30, state closed, timestamp 2025-12-01T14:30:00Z; next_action ใช้ IDP ปัจจุบันและเก็บ PR-30 เป็นประวัติ ไม่ใช่งานค้างปัจจุบัน
+- [resume_header.schema.json](../../docs/operations/resume_header.schema.json): required keyword/task_id/timestamp; optional state/next_action/contact/repo; additionalProperties false. ยังไม่รองรับ last_action/evidence โดยตรงตาม template จึงไม่ควรเพิ่ม field เข้า header เดิมโดยพลการ
+
+ข้อเสนอปรับ Phase 1: ใช้ template เดิมเป็นฐานศึกษา แยก Identity Continuity, Work State Restore และ Knowledge Review รายระบบ; context index เป็นส่วนเสริม ไม่แทน resume pointer. ทดลอง adapter แยกใน lab หลังประกาศ; ตรวจ compatibility กับ schema เดิมและแยก closed historical task ออกจาก active task. ผู้สร้าง template และ runtime ที่เรียก header ยังไม่ได้ยืนยัน ไม่อ้างว่า v3 ใช้งานจริงแล้ว
+
+สถานะยัง DRAFT — WAITING_BBX19_ANNOUNCEMENT. รอบนี้อนุญาตให้บันทึกความคืบหน้าเท่านั้น ไม่เริ่ม implementation.
