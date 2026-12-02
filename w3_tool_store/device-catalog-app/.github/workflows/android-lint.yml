@@ -1,0 +1,60 @@
+name: Post Merge Check
+# Run extra build and checks to ensure `main` is functioning right.
+
+on:
+  push:
+    branches: [ "main" ]
+
+jobs:
+  changes:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: read
+    outputs:
+      build: ${{ steps.filter.outputs.build }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: dorny/paths-filter@v4
+        id: filter
+        with:
+          filters: |
+            build:
+              - '**'
+              - '!**.md'
+              - '!docs/**'
+              - '!project-resources/**'
+              - '!.devcontainer/**'
+              - '!renovate.json'
+              - '!.editorconfig'
+              - '!.gitignore'
+              - '!LICENSE'
+              - '!CHANGELOG.md'
+              - '!RELEASE.md'
+
+  android-post-check:
+    needs: changes
+    if: needs.changes.outputs.build == 'true'
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+      - name: set up JDK
+        uses: actions/setup-java@v4
+        with:
+          java-version: '22'
+          distribution: 'temurin'
+          cache: gradle
+
+      # Automatic gradle caching using `actions/cache@v4`
+      # https://github.com/gradle/actions/tree/main/setup-gradle
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Run Linter
+        run: ./gradlew lint
+
+      - name: Build with Gradle
+        run: ./gradlew build
