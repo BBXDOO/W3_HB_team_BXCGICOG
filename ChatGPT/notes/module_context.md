@@ -186,3 +186,9 @@ Report within scope.
 ```
 
 END
+
+## Continuity pointers — 2026-12-02
+
+- [Agent Workbench](../../w3_tool_store/agent_workbench/README.md#แนวทางที่-bbx19-ยืนยัน--2026-12-02): BBX19 จัดพื้นที่ให้เอเจนท์และ AI ทดลองเครื่องมือเฉพาะทาง; ระบุชื่อ วิธีใช้ RAMS คู่มือ ตัวอย่าง ผู้มอบหมาย/ผู้ดำเนินการ และอัปเดตเอกสารเดิมทุกครั้งเมื่อสร้างหรือจัดเก็บเครื่องมือ
+- [Continuity checkpoint](2026-12-02_continuity_checkpoint_known_unknown_evidence_TH.md): ใช้ KNOWN / VERIFIED / UNKNOWN / CORRECTED / NEXT ก่อนศึกษาซ้ำ
+- [IDP v3 experimental roadmap](../flow-lab/IDP_V3_ROADMAP_TH.md): รอประกาศ BBX19; พบ [template v3 เดิม](../../repo_events/IDP_TEMPLATE.V3_TEST.md) และ resume header แล้ว ให้ศึกษาต่อยอด ไม่เริ่มสร้าง runtime ก่อนประกาศ
