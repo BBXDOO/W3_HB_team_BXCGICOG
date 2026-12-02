@@ -1,0 +1,53 @@
+name: W3 one-time device catalog import
+on:
+  push:
+    branches: [import/device-catalog-app]
+    paths: [.github/workflows/w3-import-device-catalog.yml]
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: import/device-catalog-app
+      - name: Import pinned source without executing upstream code
+        shell: bash
+        run: |
+          set -euo pipefail
+          dest=w3_tool_store/device-catalog-app
+          test ! -e "$dest"
+          git fetch --no-tags --depth=1 https://github.com/hossain-khan/device-catalog-app.git 2babe80ec3261acc7af675153482c0bf3666cd29
+          test "$(git rev-parse FETCH_HEAD^{tree})" = cf84230704f87b89b54ba82af976df936a3b15ae
+          git ls-tree -r FETCH_HEAD | awk '$1 == "160000" { bad=1 } END { exit bad }'
+          git read-tree --prefix="$dest/" FETCH_HEAD
+          test "$(git rev-parse "$(git write-tree):$dest")" = cf84230704f87b89b54ba82af976df936a3b15ae
+          git checkout-index -a
+          cat > "$dest/W3_SOURCE_ORIGIN.md" <<'EOF'
+          # W3 source origin
+          - Upstream: https://github.com/hossain-khan/device-catalog-app
+          - Commit: 2babe80ec3261acc7af675153482c0bf3666cd29
+          - Tree: cf84230704f87b89b54ba82af976df936a3b15ae
+          - License: MIT; retain original LICENSE and third-party notices.
+          - Purpose: standalone full-source reference and independent development.
+          - No runtime integration, core permissions, or upstream synchronization.
+          - Upstream workflows and agent guidance are reference material, not W3 policy.
+          - Included debug keystore is documented upstream as a public development key; never use for production signing.
+          EOF
+          python - <<'PY'
+          from pathlib import Path
+          p = Path("w3_tool_store/README.md")
+          s = p.read_text()
+          anchor = "| [`compiled/`]"
+          assert s.count(anchor) == 1
+          row = "| [`device-catalog-app/`](device-catalog-app/README.md) | สำเนาซอร์สทั้งโครงการ Android Device Catalog สำหรับอ้างอิง แยกชิ้นส่วน และพัฒนาอย่างอิสระ |\n"
+          p.write_text(s.replace(anchor, row + anchor, 1))
+          PY
+          git add "$dest/W3_SOURCE_ORIGIN.md" w3_tool_store/README.md
+          git rm .github/workflows/w3-import-device-catalog.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Import complete device catalog source into W3 Tool Store"
+          git push origin HEAD:refs/heads/import/device-catalog-app
