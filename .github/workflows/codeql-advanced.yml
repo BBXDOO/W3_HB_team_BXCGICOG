@@ -10,7 +10,7 @@ permissions:
   security-events: write
 jobs:
   analyze:
-    name: Analyze (${{ matrix.language }})
+    name: Analyze (${{ matrix.language }}${{ matrix.scope && format('-{0}', matrix.scope) || '' }})
     strategy:
       fail-fast: false
       matrix:
@@ -18,7 +18,8 @@ jobs:
           - {language: actions, runner: ubuntu-latest, mode: none}
           - {language: javascript-typescript, runner: ubuntu-latest, mode: none}
           - {language: python, runner: ubuntu-latest, mode: none}
-          - {language: java-kotlin, runner: ubuntu-latest, mode: autobuild}
+          - {language: java-kotlin, runner: ubuntu-latest, mode: none, scope: java}
+          - {language: java-kotlin, runner: ubuntu-latest, mode: manual, scope: kotlin}
           - {language: c-cpp, runner: ubuntu-latest, mode: none}
           - {language: swift, runner: macos-15-intel, mode: manual}
     runs-on: ${{ matrix.runner }}
@@ -31,6 +32,16 @@ jobs:
           build-mode: ${{ matrix.mode }}
       - if: matrix.mode == 'autobuild'
         uses: github/codeql-action/autobuild@v4
+      - if: matrix.scope == 'kotlin'
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Build Android Kotlin modules
+        if: matrix.scope == 'kotlin'
+        working-directory: w3_tool_store/device-catalog-app
+        shell: bash
+        run: bash ./gradlew assembleDebug --no-daemon --no-build-cache
       - name: Compile Swift helpers and fixtures
         if: matrix.language == 'swift'
         shell: bash
@@ -55,11 +66,11 @@ jobs:
           done
       - uses: github/codeql-action/analyze@v4
         with:
-          category: /language:${{ matrix.language }}
+          category: /language:${{ matrix.language }}${{ matrix.scope && format('/scope:{0}', matrix.scope) || '' }}
           upload: ${{ vars.W3_CODEQL_ADVANCED_UPLOAD == 'true' && 'always' || 'never' }}
           output: sarif-results
       - uses: actions/upload-artifact@v5
         with:
-          name: codeql-${{ matrix.language }}-sarif
+          name: codeql-${{ matrix.language }}${{ matrix.scope && format('-{0}', matrix.scope) || '' }}-sarif
           path: sarif-results
           if-no-files-found: error
