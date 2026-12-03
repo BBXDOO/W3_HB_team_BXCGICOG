@@ -1,0 +1,67 @@
+name: CodeQL advanced
+on:
+  push:
+    branches: [refactor/v0.2, fix/codeql-swift-manual-probe]
+  pull_request:
+    branches: [refactor/v0.2]
+  workflow_dispatch:
+  schedule:
+    - cron: '23 4 * * 1'
+permissions:
+  contents: read
+  security-events: write
+jobs:
+  analyze:
+    name: Analyze (${{ matrix.language }})
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {language: actions, runner: ubuntu-latest, mode: none}
+          - {language: javascript-typescript, runner: ubuntu-latest, mode: none}
+          - {language: python, runner: ubuntu-latest, mode: none}
+          - {language: java-kotlin, runner: ubuntu-latest, mode: autobuild}
+          - {language: c-cpp, runner: ubuntu-latest, mode: none}
+          - {language: swift, runner: macos-15-intel, mode: manual}
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+      - uses: github/codeql-action/init@v4
+        with:
+          languages: ${{ matrix.language }}
+          build-mode: ${{ matrix.mode }}
+      - if: matrix.mode == 'autobuild'
+        uses: github/codeql-action/autobuild@v4
+      - name: Compile Swift helpers and fixtures
+        if: matrix.language == 'swift'
+        shell: bash
+        run: |
+          set -euo pipefail
+          root="$(mktemp -d)"
+          trap 'rm -rf "$root"' EXIT
+          cd w3_tool_store/xrea
+          base="$PWD/bridge"
+          ln -s "$base/native/ReaNativeUI.swift" "$root/main.swift"
+          compile() { xcrun swiftc -module-cache-path "$root/modules" "$@"; }
+          compile "$base/native/NativeUIChildren.swift" "$root/main.swift" -o "$root/observer"
+          compile "$base/process/ProcessRunTokenReader.swift" "$base/process/ProcessRunTokenReaderMain.swift" -o "$root/reader"
+          compile -emit-library tests/conformance/native/dispatch.swift -o "$root/dispatch.dylib"
+          compile "$base/native/NativeUIChildren.swift" tests/conformance/native/native-ui-children/main.swift -o "$root/children"
+          for source in tests/conformance/native/*.swift tests/conformance/swift/*.swift tests/fixtures/native-macos/archive-xml-encoding/producer.swift; do
+            [[ "$source" == */dispatch.swift ]] && continue
+            compile "$source" -o "$root/$(basename "$source" .swift)"
+          done
+          for source in tests/fixtures/processRunToken*Probe.swift; do
+            compile "$base/process/ProcessRunTokenReader.swift" "$source" -o "$root/$(basename "$source" .swift)"
+          done
+      - uses: github/codeql-action/analyze@v4
+        with:
+          category: /language:${{ matrix.language }}
+          upload: ${{ vars.W3_CODEQL_ADVANCED_UPLOAD == 'true' && 'always' || 'never' }}
+          output: sarif-results
+      - uses: actions/upload-artifact@v5
+        with:
+          name: codeql-${{ matrix.language }}-sarif
+          path: sarif-results
+          if-no-files-found: error
