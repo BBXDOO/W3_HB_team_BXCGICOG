@@ -1,7 +1,7 @@
 name: CodeQL advanced
 on:
   push:
-    branches: [refactor/v0.2, fix/codeql-swift-manual-probe]
+    branches: [refactor/v0.2]
   pull_request:
     branches: [refactor/v0.2]
   workflow_dispatch:
@@ -30,8 +30,6 @@ jobs:
         with:
           languages: ${{ matrix.language }}
           build-mode: ${{ matrix.mode }}
-      - if: matrix.mode == 'autobuild'
-        uses: github/codeql-action/autobuild@v4
       - if: matrix.scope == 'kotlin'
         uses: actions/setup-java@v4
         with:
