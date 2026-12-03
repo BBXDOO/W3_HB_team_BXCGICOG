@@ -69,3 +69,17 @@ Checkpoint ต้องเป็น **จุดเริ่มต้นที่
 - [Tests](../../tests/)
  
 บันทึกนี้ระบุสถานะเท่าที่ตรวจในบทสนทนาเมื่อ 2026-12-02; ให้ตรวจ SHA/branch และหลักฐานรุ่นใหม่ก่อนนำไปอ้างเป็น current state
+
+
+## Learning delta — 2026-12-03: กลไกสามประเภทและภาระของพื้นที่
+
+สถานะ: บันทึกความเข้าใจเฉพาะ ChatGPT; BBX19 อนุญาตให้บันทึกเพิ่มเติมในบทสนทนาวันนี้ ไม่ใช่ข้อกำหนดใหม่หรือการอนุมัติ implementation
+
+- BBX19 อธิบายกลไกสามประเภทที่ผูกเป็นเกลียวเดียวอย่างยืดหยุ่น: (1) โครงสร้างที่มีระบบตรวจสอบ เช่น MPCP, W3API, W3Lgu, Cross-X, Cross-L, E-CS; (2) รูปแบบทางเทคนิคที่ไม่ต้องมีกฎตัดสินผิด เช่น โมดูลคู่, AMS, RAMS; (3) ปรัชญา/แนวคิดที่สนับสนุนการเรียนรู้และมุมมอง เช่น 0.5, สี, สัญลักษณ์.
+- ระบบโมดูลคู่ในฐานะรูปแบบการร่วมงานสามารถลด schema และ validation ที่เกินจำเป็นโดยไม่ต้องเขียนโค้ดสำหรับรูปแบบนั้นเอง; รักษาการตรวจสอบที่จำเป็น เมื่อขยายระดับระบบใช้กลไกสนับสนุนที่เกี่ยวข้อง เช่น Orchestration, ROT, Modew. ไม่เหมารวมว่าไม่ต้องมีโค้ดตรวจสอบเลย.
+- วัฒนธรรมองค์กรค่อยก่อตัวจากการใช้กลไกในบริบทเดิมซ้ำผ่านกาลเวลา ไม่ใช่กฎกลางเพิ่มเติม. ความเข้าใจนี้ขยายจาก Organizational Culture Paper และบันทึก multidimensional cooperation.
+- CORRECTED: ChatGPT เคยตั้งเป้าความครบของ CodeQL coverage โดยไม่แยกบทบาท Tool Store ซึ่งเป็นคลังซอร์ส ต้นแบบ อะไหล่ และพื้นที่ทดลอง ไม่ใช่ production runtime ทั้งหมด. ช่องว่าง coverage ไม่ใช่รายการไฟล์ที่ต้องแก้โดยอัตโนมัติ. ประเมิน CI ตามประโยชน์ต่อพื้นที่และภาระจริง ไม่สร้างกลไกซ้ำ.
+- VERIFIED (หลักฐานที่อ่าน ไม่ใช่การรันใหม่): workflows/orchestration/README.md ระบุ support catalog, paired Origin receipt verification, return/reconciliation และขอบเขต host. การตรวจ receipt ไม่รับรองความหมายทั้งหมด. CodeQL run 47039588174 ผ่าน 7 jobs; W3 Agent CI 47039588154 และ Deploy 47039588191 ผ่านใน commit 9441d10a. ค่าใช้จ่ายจริงยังไม่ยืนยัน.
+- NEXT: ใช้ความเข้าใจนี้กับงานที่ได้รับมอบหมาย แยกกลไกที่มีจริงจากแผนงาน. IDP v3 roadmap และ Agent Work Board เป็นแผนงาน; IDP v3 ยังรอประกาศ BBX19. ไม่เพิ่ม schema, pairing enforcement หรือแก้ CI จากบันทึกนี้เอง.
+
+แหล่ง: บทสนทนา BBX19 วันที่ 2026-12-03; [Culture Paper](../../repo_events/W3_ORGANIZATIONAL_CULTURE_PAPER.md), [Orchestration](../../workflows/orchestration/README.md), [Tool Store](../../w3_tool_store/README.md), [Multidimensional cooperation](multidimensional_cooperation_working_note.md), [Selective Input](Selective_Input), [IDP v3 roadmap](../flow-lab/IDP_V3_ROADMAP_TH.md).
