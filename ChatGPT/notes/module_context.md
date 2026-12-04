@@ -192,3 +192,9 @@ END
 - [Agent Workbench](../../w3_tool_store/agent_workbench/README.md#แนวทางที่-bbx19-ยืนยัน--2026-12-02): BBX19 จัดพื้นที่ให้เอเจนท์และ AI ทดลองเครื่องมือเฉพาะทาง; ระบุชื่อ วิธีใช้ RAMS คู่มือ ตัวอย่าง ผู้มอบหมาย/ผู้ดำเนินการ และอัปเดตเอกสารเดิมทุกครั้งเมื่อสร้างหรือจัดเก็บเครื่องมือ
 - [Continuity checkpoint](2026-12-02_continuity_checkpoint_known_unknown_evidence_TH.md): ใช้ KNOWN / VERIFIED / UNKNOWN / CORRECTED / NEXT ก่อนศึกษาซ้ำ
 - [IDP v3 experimental roadmap](../flow-lab/IDP_V3_ROADMAP_TH.md): รอประกาศ BBX19; พบ [template v3 เดิม](../../repo_events/IDP_TEMPLATE.V3_TEST.md) และ resume header แล้ว ให้ศึกษาต่อยอด ไม่เริ่มสร้าง runtime ก่อนประกาศ
+
+## W3Lgu — ข้อแก้ไขจาก BBX19 (2026-12-04 เวลาไทย)
+
+BBX19 ระบุว่าไวยากรณ์ โครงสร้าง กติกา และรูปแบบเรียกใช้ที่ผู้ช่วยอธิบายจากตัวทดลองห้าบรรทัดคลาดจากแบบที่เขาเคยออกแบบ และตั้งข้อสงสัยเรื่อง PX ด้วย ให้ใช้เอกสารต้นแบบของระบบเป็นจุดเริ่มต้นเมื่อกลับมาศึกษาเจตนาการออกแบบ ส่วน parser และ MFC ในรีโปใช้ตรวจพฤติกรรมของ implementation ที่อ่านอยู่ ตัวอย่าง `route.txt` เป็นอินพุตทดลองที่ผู้ช่วยสร้างขึ้น จึงไม่มีสถานะเป็นไวยากรณ์ไลบรารีของ W3Lgu ที่ BBX19 รับรอง ตัวอย่างประกอบที่ผู้ช่วยคิดขึ้นควรระบุที่มาให้ชัดเจน
+
+อ้างอิงการตรวจ implementation: [parser](../../protocol/w3lgu/parser.py), [MFC](../../core/runtime/w3lgu_mfc_logic/README.md)
