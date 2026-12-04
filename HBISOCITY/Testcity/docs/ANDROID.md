@@ -1,0 +1,3 @@
+# Android v0.4
+
+Start backend in Termux from repo root: `python HBISOCITY/Testcity/serve.py --port 8790`. Install debug APK, open HBISOCITY, select city or repository. Keep Termux running. Build from android directory with Gradle 8.9, JDK 17 and Android SDK 35: `gradle :app:assembleDebug`. Output `app/build/outputs/apk/debug/app-debug.apk`. Debug signing only; no release key. Test offline startup, reconnect, city movement, file read, back navigation, external source links and Android system insets. Localhost is not authenticated: other local apps may access backend while running; stop when not needed. No production runtime integration. Workbench probe is browser-only and has not been run. Android build and device verification pending.
