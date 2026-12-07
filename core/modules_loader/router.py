@@ -40,6 +40,19 @@ def load_registry():
     return routing
 
 
+
+def load_service(name: str) -> dict:
+    """Resolve service metadata without assigning an agent or invoking code."""
+    registry = load_json(REGISTRY_FILE)
+    services = registry.get("services")
+    if not isinstance(services, dict) or name not in services:
+        raise RouterError(f"No service registered for '{name}'")
+    service = services[name]
+    if not isinstance(service, dict) or not isinstance(service.get("python_module"), str):
+        raise RouterError(f"Invalid service registration for '{name}'")
+    return service
+
+
 def load_manifest(module_name):
     """Load the canonical runtime manifest for a routed module."""
     path = MODULES_DIR / module_name / "module.json"

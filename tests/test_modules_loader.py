@@ -27,3 +27,17 @@ def test_router_names_manifest_as_manifest():
 def test_legacy_loader_directories_are_retired():
     assert not Path("core/module-loader").exists()
     assert not (Path("core") / ("module" + "_loader")).exists()
+
+
+def test_w3db_service_registration_and_diagnostic(capsys):
+    from importlib import import_module
+
+    from src.w3db.__main__ import main
+
+    service = router.load_service("W3DB")
+    assert callable(import_module(service["python_module"]).append_envelope_to_w3db)
+    assert "W3DB" not in router.load_registry().values()
+    assert main() == 0
+    result = json.loads(capsys.readouterr().out)
+    assert result["replay"] == "already_appended"
+    assert result["records"] == {"xiz": 1, "tuf": 1, "fbd": 1, "whb": 1, "prx": 1}

@@ -16,3 +16,5 @@ from src.w3db.config import W3DBConfig, get_config  # noqa: F401
 from src.w3db.models import XIZ, TUF, FBD, WHB, PRX  # noqa: F401
 from src.w3db.store import W3DBStore, get_store  # noqa: F401
 from src.w3db.flow import run_flow  # noqa: F401
+
+from src.w3db.append_flow import AppendEnvelope, append_envelope_to_w3db, build_append_envelope  # noqa: F401
