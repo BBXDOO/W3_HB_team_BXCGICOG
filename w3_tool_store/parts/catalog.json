@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "source_revision": "35b18f86bcd91bfc38b7dfef27fca343e766503b",
+  "parts": [
+    {
+      "id": "xrea-config",
+      "type": "template",
+      "source_path": "xrea/.gitattributes",
+      "status": "reference",
+      "use": "กฎจัดการอักขระขึ้นบรรทัดของ xrea ปรับพาธให้ตรงขอบเขตก่อนใช้",
+      "license_path": "xrea/LICENSE"
+    },
+    {
+      "id": "xrea-style",
+      "type": "template",
+      "source_path": "xrea/website/style-guide.md",
+      "status": "reference",
+      "use": "แนวทางรูปแบบเอกสารเว็บไซต์ ตรวจความเหมาะสมกับงานก่อนคัดลอก",
+      "license_path": "xrea/LICENSE"
+    },
+    {
+      "id": "xrea-logging",
+      "type": "code",
+      "source_path": "xrea/src/logger.ts",
+      "status": "candidate",
+      "use": "ตัวเลือกสำหรับศึกษาการจัดการ log ตรวจ imports และทดสอบแยกก่อนนำไปใช้",
+      "license_path": "xrea/LICENSE"
+    },
+    {
+      "id": "modew-pack",
+      "type": "template",
+      "source_path": "modew_pack_template/README.md",
+      "status": "reference",
+      "use": "ต้นแบบแพ็ก W3 ตามคู่มือต้นทาง",
+      "license_path": null
+    },
+    {
+      "id": "sandbox",
+      "type": "template",
+      "source_path": "personal_sandbox_template/README.md",
+      "status": "reference",
+      "use": "ต้นแบบ Personal Sandbox ตามคู่มือต้นทาง",
+      "license_path": null
+    },
+    {
+      "id": "screen-translator",
+      "type": "tool",
+      "source_path": "screen_translator/README.md",
+      "status": "reference",
+      "use": "แอปแปลหน้าจอ ดูวิธีใช้งานจากต้นทาง",
+      "license_path": null
+    },
+    {
+      "id": "console",
+      "type": "tool",
+      "source_path": "w3console/README.md",
+      "status": "reference",
+      "use": "คอนโซลทดลองสำหรับอ่านและสำรวจระบบ",
+      "license_path": null
+    },
+    {
+      "id": "device-catalog",
+      "type": "module",
+      "source_path": "device-catalog-app/README.md",
+      "status": "candidate",
+      "use": "แหล่งสำรวจชิ้นส่วน Android แยกขอบเขตและ dependency ก่อนตั้งเป็นโมดูล",
+      "license_path": null
+    }
+  ]
+}
