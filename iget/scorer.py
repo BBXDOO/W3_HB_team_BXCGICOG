@@ -60,11 +60,18 @@ def classify_files(
         if ".github/workflows/" in low or ".github/actions/" in low:
             workflow_files.append(f)
 
-        if (
+        previous = f.get("previous_filename") if f.get("status") == "renamed" else None
+        current_risky = (
             not low.endswith(DOC_EXT)
             and not is_test
             and any(word in low for word in RISK_WORDS)
-        ):
+        )
+        previous_risky = (
+            isinstance(previous, str)
+            and not previous.lower().endswith(DOC_EXT)
+            and any(word in previous.lower() for word in RISK_WORDS)
+        )
+        if current_risky or previous_risky:
             risky_files.append(f)
 
     result = {
