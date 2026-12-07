@@ -226,3 +226,24 @@ def test_tool_store_catalog_and_gitignore_are_configuration_changes():
     mode = detect_mode(files, classified)
     assert mode == "config_only"
     assert "เพิ่ม test coverage" not in build_recommendations(files, classified, mode, 57)
+
+
+def test_renames_and_removals_prompt_a_reference_check():
+    from iget.reporter import build_recommendations, build_summary_lines
+
+    files = [
+        {
+            "filename": "config/service.yml",
+            "previous_filename": "config/credentials.yml",
+            "status": "renamed",
+            "changes": 0,
+        },
+        {"filename": "docs/old-guide.md", "status": "removed", "changes": 10},
+    ]
+    classified = classify_files(files)
+    assert classified["risky"] == [files[0]]
+    mode = detect_mode(files, classified)
+    summary = build_summary_lines(files, classified, mode)
+    assert "- ไฟล์ย้ายหรือเปลี่ยนชื่อ: 1" in summary
+    assert "- ไฟล์ลบ: 1" in summary
+    assert any("พาธเดิม" in item for item in build_recommendations(files, classified, mode, 10))

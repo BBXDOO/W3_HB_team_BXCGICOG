@@ -56,6 +56,11 @@ def build_recommendations(
     ):
         recommend.append("เพิ่ม test coverage")
 
+    if any(f.get("status") in {"renamed", "removed"} for f in files):
+        recommend.append(
+            "ตรวจการอ้างถึงพาธเดิมใน imports, ลิงก์เอกสาร, CI และคอนฟิกก่อน merge"
+        )
+
     if total_changes > 400:
         recommend.append("ลดขนาด PR")
 
@@ -107,6 +112,11 @@ def build_summary_lines(
         f"- ไฟล์คอนฟิก: {len(classified['config'])}",
         f"- ไฟล์ทดสอบ: {len(classified['test'])}",
     ]
+
+    for status, label in (("renamed", "ย้ายหรือเปลี่ยนชื่อ"), ("removed", "ลบ")):
+        count = sum(f.get("status") == status for f in files)
+        if count:
+            lines.append(f"- ไฟล์{label}: {count}")
 
     if classified["workflow"]:
         lines.append(f"- ไฟล์ workflow: {len(classified['workflow'])}")

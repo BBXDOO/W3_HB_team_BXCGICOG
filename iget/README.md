@@ -17,6 +17,16 @@ compatibility and runtime reliability fixes.
 - Green means no important risk signal was found within IGET's detectable scope; it is not merge approval
 - `test_only` is used only when every changed file is classified as a test
 
+### How to read the PR summary
+
+- JSON, YAML, and Git configuration files such as `.gitignore` are counted as configuration rather than source code. When a PR changes only configuration and optional documentation, IGET recommends validating the configuration and its consumers.
+- IGET counts files that GitHub marks as renamed or removed and calls out references to check in imports, documentation links, CI, and configuration. It also checks the previous filename of renamed files for risk signals.
+- These findings are based on GitHub's changed-file metadata. The rename/removal note is a prompt to check references across the repository.
+
+### GitHub Actions setup
+
+On a public repository, an active Actions event policy must allow `pull_request_target` for `.github/workflows/iget.yml` for automatic reviews. Allow `workflow_dispatch` on the same path if maintainers need to run IGET manually. In W3, the **IGET workflow events** policy targets this workflow path. If a run shows `Startup failure` with no jobs, check its **Annotations** for the reason before troubleshooting Python or the scoring engine.
+
 Runtime version: `9.1`
 
 ## v10 preview — Issue Dispatch Mode
