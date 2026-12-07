@@ -7,7 +7,7 @@
 from __future__ import annotations
 
 from .config import (
-    CODE_EXT, CONFIG_EXT, DOC_EXT, RISK_WORDS,
+    CODE_EXT, CONFIG_EXT, CONFIG_FILENAMES, DOC_EXT, RISK_WORDS,
     FILES_WARN, FILES_LARGE,
     CHANGES_WARN, CHANGES_LARGE,
     SCORE_GREEN, SCORE_YELLOW,
@@ -30,8 +30,6 @@ def classify_files(
     """
     tracer = tracer or ProofTracer(enabled=False)
 
-    code_files = doc_files = test_files = []
-    risky_files = config_files = workflow_files = []
     code_files, doc_files, test_files = [], [], []
     risky_files, config_files, workflow_files = [], [], []
 
@@ -56,7 +54,7 @@ def classify_files(
         if low.endswith(DOC_EXT):
             doc_files.append(f)
 
-        if low.endswith(CONFIG_EXT):
+        if low.endswith(CONFIG_EXT) or low.rsplit("/", 1)[-1] in CONFIG_FILENAMES:
             config_files.append(f)
 
         if ".github/workflows/" in low or ".github/actions/" in low:
@@ -128,7 +126,7 @@ def detect_mode(
 ) -> str:
     """
     Detect the primary nature of the PR.
-    Returns: 'empty', 'docs_only', 'test_only', 'mixed', 'code'
+    Returns: 'empty', 'docs_only', 'test_only', 'config_only', 'mixed', 'code'
     Ontology tag: iget:detect_mode
     """
     tracer = tracer or ProofTracer(enabled=False)
@@ -141,6 +139,10 @@ def detect_mode(
         mode = "docs_only"
     elif stats["test_count"] == total:
         mode = "test_only"
+    elif classified["config"] and all(
+        f in classified["config"] or f in classified["doc"] for f in files
+    ):
+        mode = "config_only"
     elif stats["doc_count"] > 0 and stats["code_count"] > 0:
         mode = "mixed"
     else:
@@ -236,7 +238,7 @@ def compute_score(
         tracer.record("score_bonus", "+5 docs-only PR", None, "iget:score_bonus")
 
     # — bonus: small clean PR —
-    if total_files <= 3 and total_changes <= 100:
+    if total_files <= 3 and total_changes <= 100 and not stats["risky_count"]:
         score += 5
         tracer.record("score_bonus", "+5 small clean PR", None, "iget:score_bonus")
 

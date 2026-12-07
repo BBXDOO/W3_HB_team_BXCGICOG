@@ -9,12 +9,13 @@ DEFAULT_TIMEOUT = 20.0
 MAX_INLINE_COMMENTS = 5
 
 CODE_EXT = (
-    ".py", ".js", ".ts", ".tsx", ".jsx", ".json", ".yml", ".yaml",
+    ".py", ".js", ".ts", ".tsx", ".jsx",
     ".css", ".html", ".go", ".java", ".rb", ".php", ".c", ".cpp",
     ".h", ".sh", ".rs", ".swift", ".kt",
 )
 DOC_EXT = (".md", ".txt", ".rst", ".adoc")
 CONFIG_EXT = (".yml", ".yaml", ".json", ".toml", ".ini", ".cfg", ".env", ".conf")
+CONFIG_FILENAMES = {".gitignore", ".gitattributes", ".gitmodules", ".editorconfig"}
 RISK_WORDS = [
     ".env", "secret", "token", "password", "credential", "private_key",
     "apikey", "api_key", "auth_key", "access_key", "client_secret",

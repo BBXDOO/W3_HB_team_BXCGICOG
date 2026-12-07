@@ -68,6 +68,9 @@ def build_recommendations(
     if classified["workflow"]:
         recommend.append("ตรวจ workflow changes ก่อน merge")
 
+    if mode == "config_only":
+        recommend.append("ตรวจรูปแบบคอนฟิกและผลต่อเครื่องมือที่อ่านไฟล์")
+
     if not recommend:
         recommend.append("ไม่พบข้อเสนอเพิ่มจาก IGET; ให้ required checks และมนุษย์ตัดสิน merge")
 
@@ -101,6 +104,7 @@ def build_summary_lines(
         f"- บรรทัดที่เปลี่ยน: {total_changes}",
         f"- ไฟล์โค้ด: {len(classified['code'])}",
         f"- ไฟล์เอกสาร: {len(classified['doc'])}",
+        f"- ไฟล์คอนฟิก: {len(classified['config'])}",
         f"- ไฟล์ทดสอบ: {len(classified['test'])}",
     ]
 
@@ -110,6 +114,7 @@ def build_summary_lines(
     mode_labels = {
         "docs_only": "Documentation Only",
         "test_only": "Tests Only",
+        "config_only": "Configuration / Documentation",
         "mixed":     "Mixed (Code + Docs)",
         "empty":     "Empty PR",
     }

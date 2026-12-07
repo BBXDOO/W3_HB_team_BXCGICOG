@@ -210,3 +210,19 @@ class TestGetState:
     def test_red_below_threshold(self):
         assert get_state(0) == "red"
         assert get_state(59) == "red"
+
+
+def test_tool_store_catalog_and_gitignore_are_configuration_changes():
+    from iget.reporter import build_recommendations
+
+    files = [
+        {"filename": "w3_tool_store/parts/catalog.json", "changes": 50},
+        {"filename": "w3_tool_store/.gitignore", "changes": 2},
+        {"filename": "w3_tool_store/README.md", "changes": 5},
+    ]
+    classified = classify_files(files)
+    assert classified["code"] == []
+    assert classified["config"] == files[:2]
+    mode = detect_mode(files, classified)
+    assert mode == "config_only"
+    assert "เพิ่ม test coverage" not in build_recommendations(files, classified, mode, 57)
