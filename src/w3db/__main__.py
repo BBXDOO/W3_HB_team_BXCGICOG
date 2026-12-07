@@ -25,13 +25,36 @@ def main() -> int:
         payload={"diagnostic": True},
     )
     first = append_envelope_to_w3db(envelope, store=store)
+    first_records = store.stats()
     replay = append_envelope_to_w3db(envelope, store=store)
-    ok = first.appended and replay.status == "already_appended" and first.xiz_id == replay.xiz_id
-    print(json.dumps({"ok": ok, "service": "W3DB", "python_module": __package__,
-                      "backend": "memory", "append": first.status, "replay": replay.status,
-                      "records": store.stats()}, indent=2))
+    records = store.stats()
+    domains = ("xiz", "tuf", "fbd", "whb", "prx")
+    expected_records = dict.fromkeys(domains, 1)
+    checks = {
+        "append": first.appended and first.status == "appended",
+        "append_counts": first_records == expected_records,
+        "replay": not replay.appended and replay.status == "already_appended",
+        "replay_counts": records == expected_records,
+        "replay_ids": all(
+            getattr(first, f"{domain}_id") == getattr(replay, f"{domain}_id")
+            for domain in domains
+        ),
+    }
+    ok = all(checks.values())
+    result = {
+        "ok": ok,
+        "service": "W3DB",
+        "python_module": __package__,
+        "backend": "memory",
+        "append": first.status,
+        "replay": replay.status,
+        "records": records,
+        "checks": checks,
+    }
+    print(json.dumps(result, indent=2))
     return 0 if ok else 1
 
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
