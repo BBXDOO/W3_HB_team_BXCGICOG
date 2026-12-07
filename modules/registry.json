@@ -187,6 +187,13 @@
       "channel": "/codex/"
     }
   ],
+  "services": {
+    "W3DB": {
+      "python_module": "src.w3db",
+      "diagnostic_module": "src.w3db",
+      "backend": "memory"
+    }
+  },
   "health": {
     "sync_required": true,
     "daily_check": true,
