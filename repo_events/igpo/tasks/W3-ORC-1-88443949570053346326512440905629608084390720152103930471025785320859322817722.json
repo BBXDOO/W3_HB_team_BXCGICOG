@@ -1,0 +1,117 @@
+{
+  "task_id": "W3-ORC-1-88443949570053346326512440905629608084390720152103930471025785320859322817722",
+  "type": "REQUEST",
+  "priority": "NORMAL",
+  "origin": {
+    "module": "Hospitication",
+    "tier": 1
+  },
+  "payload": {
+    "request_id": "IGPO-ISSUE-349",
+    "source": "BBEX",
+    "target": "ChatGPT",
+    "intent": "IGPO folder report: list the immediate entries in ChatGPT.",
+    "payload": {
+      "operations": [
+        {
+          "action": "list",
+          "path": "ChatGPT"
+        }
+      ]
+    }
+  },
+  "source_id": "IGPO-ISSUE-349",
+  "created_at": "2026-12-09T09:03:40.638428Z",
+  "updated_at": "2026-12-09T09:03:40.707029Z",
+  "status": "COMPLETED",
+  "destination": {
+    "module": "ChatGPT"
+  },
+  "route": [
+    {
+      "destination": {
+        "module": "ChatGPT"
+      },
+      "at": "2026-12-09T09:03:40.638508Z",
+      "notification": "https://github.com/BBXDOO/W3_HB_team_BXCGICOG/issues/349"
+    }
+  ],
+  "history": [
+    {
+      "at": "2026-12-09T09:03:40.638428Z",
+      "event": "RECEIVED",
+      "actor": "Hospitication",
+      "detail": "intake"
+    },
+    {
+      "at": "2026-12-09T09:03:40.638466Z",
+      "event": "INSPECTING",
+      "actor": "Orchestration",
+      "detail": "Inspect admitted report"
+    },
+    {
+      "at": "2026-12-09T09:03:40.638475Z",
+      "event": "QUEUED",
+      "actor": "Orchestration",
+      "detail": "Queue fixed folder report"
+    },
+    {
+      "at": "2026-12-09T09:03:40.638515Z",
+      "event": "ROUTED",
+      "actor": "Orchestration",
+      "detail": "handoff delivered"
+    },
+    {
+      "at": "2026-12-09T09:03:40.638535Z",
+      "event": "ACKNOWLEDGED",
+      "actor": "Orchestration",
+      "detail": "Local route accepted"
+    },
+    {
+      "at": "2026-12-09T09:03:40.638540Z",
+      "event": "IN_PROGRESS",
+      "actor": "Orchestration",
+      "detail": "Invoke ChatGPT Origin"
+    },
+    {
+      "at": "2026-12-09T09:03:40.707015Z",
+      "event": "VERIFYING",
+      "actor": "Orchestration",
+      "detail": "Checked Origin receipt"
+    },
+    {
+      "at": "2026-12-09T09:03:40.707029Z",
+      "event": "COMPLETED",
+      "actor": "Orchestration",
+      "detail": "Folder report recorded"
+    }
+  ],
+  "evidence": [
+    {
+      "at": "2026-12-09T09:03:40.638466Z",
+      "ref": "https://github.com/BBXDOO/W3_HB_team_BXCGICOG/issues/349",
+      "actor": "Orchestration"
+    },
+    {
+      "at": "2026-12-09T09:03:40.638515Z",
+      "ref": "https://github.com/BBXDOO/W3_HB_team_BXCGICOG/issues/349",
+      "actor": "Orchestration"
+    },
+    {
+      "at": "2026-12-09T09:03:40.638535Z",
+      "ref": "repo_events/igpo/tasks/W3-ORC-1-88443949570053346326512440905629608084390720152103930471025785320859322817722.json",
+      "actor": "Orchestration"
+    },
+    {
+      "at": "2026-12-09T09:03:40.707015Z",
+      "ref": "repo_events/origin_agents/ChatGPT/logs/a27fa8c89efe4f74a880553a9b37faa5.json",
+      "actor": "Orchestration"
+    }
+  ],
+  "blocker": null,
+  "support": [],
+  "human_review_required": false,
+  "human_approval": null,
+  "mutated": false,
+  "completed_at": "2026-12-09T09:03:40.707029Z"
+}

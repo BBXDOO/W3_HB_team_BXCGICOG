@@ -1,0 +1,14 @@
+{
+  "module": "ChatGPT",
+  "task": "IGPO folder report: list the immediate entries in ChatGPT.",
+  "request_type": "origin_file_operations",
+  "source_id": "IGPO-ISSUE-349",
+  "request_sha256": "91e0363ce2228e719405da01ce9120d536323d3f071ec1ab5baf6470d49af7e0",
+  "payload_sha256": "d2cc804eeaa87f9f15fc3141dca25839bd5e19360916b840baa02331e6a71bb1",
+  "operations": [
+    {
+      "action": "list",
+      "path": "ChatGPT"
+    }
+  ]
+}

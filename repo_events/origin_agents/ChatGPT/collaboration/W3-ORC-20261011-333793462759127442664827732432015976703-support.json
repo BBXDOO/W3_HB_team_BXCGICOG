@@ -1,0 +1,23 @@
+{
+  "tool": "W3 repository tools support",
+  "owner": "ChatGPT",
+  "owner_status": "COMPLETED",
+  "owner_log": "repo_events/origin_agents/ChatGPT/logs/a27fa8c89efe4f74a880553a9b37faa5.json",
+  "checks": [
+    {
+      "check": "owner_receipt",
+      "path": "repo_events/origin_agents/ChatGPT/logs/a27fa8c89efe4f74a880553a9b37faa5.json",
+      "state": "EVIDENCED",
+      "sha256": "90950f5b58754c68a66fad637a8fe3aa78153e4454f13634deb62ce898744f4b"
+    }
+  ],
+  "findings": [],
+  "tools_used": [],
+  "owner_reason": null,
+  "resolved": true,
+  "next_steps": [],
+  "source_mutated": false,
+  "unknowns": [
+    "Checks verify recorded file outcomes, not all role semantics or external systems."
+  ]
+}

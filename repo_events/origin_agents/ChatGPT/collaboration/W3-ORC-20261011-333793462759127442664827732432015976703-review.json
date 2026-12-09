@@ -1,0 +1,85 @@
+{
+  "owner": "ChatGPT",
+  "partner": "Gemini",
+  "participants": [
+    "ChatGPT",
+    "Gemini",
+    "Orchestration"
+  ],
+  "owner_log": "repo_events/origin_agents/ChatGPT/logs/a27fa8c89efe4f74a880553a9b37faa5.json",
+  "partner_receipt": "repo_events/origin_agents/ChatGPT/collaboration/W3-ORC-20261011-333793462759127442664827732432015976703-partner.json",
+  "iget": null,
+  "findings": [],
+  "structural": false,
+  "unknowns": [],
+  "checks": [],
+  "signal": null,
+  "repair_status": "NO_REPAIR_PROPOSED",
+  "source_mutated": false,
+  "support": {
+    "resolved": true,
+    "evidence": "repo_events/origin_agents/ChatGPT/collaboration/W3-ORC-20261011-333793462759127442664827732432015976703-support.json",
+    "diagnostics": {
+      "tool": "W3 repository tools support",
+      "owner": "ChatGPT",
+      "owner_status": "COMPLETED",
+      "owner_log": "repo_events/origin_agents/ChatGPT/logs/a27fa8c89efe4f74a880553a9b37faa5.json",
+      "checks": [
+        {
+          "check": "owner_receipt",
+          "path": "repo_events/origin_agents/ChatGPT/logs/a27fa8c89efe4f74a880553a9b37faa5.json",
+          "state": "EVIDENCED",
+          "sha256": "90950f5b58754c68a66fad637a8fe3aa78153e4454f13634deb62ce898744f4b"
+        }
+      ],
+      "findings": [],
+      "tools_used": [],
+      "owner_reason": null,
+      "resolved": true,
+      "next_steps": [],
+      "source_mutated": false,
+      "unknowns": [
+        "Checks verify recorded file outcomes, not all role semantics or external systems."
+      ]
+    }
+  },
+  "support_status": "IN_PROGRESS",
+  "paired_review": {
+    "schema": "w3.paired_audit/1",
+    "start": {
+      "owner": "ChatGPT",
+      "evidence": [
+        {
+          "path": "repo_events/origin_agents/ChatGPT/intake/3e68a0ebafb545de88d72c6419387fb6.json",
+          "sha256": "003f6ce3cea0a48d6275e4f20f0c9e23a0f8f810478c06858e469e178d980fc3"
+        },
+        {
+          "path": "repo_events/origin_agents/ChatGPT/intake_pairs/62adc6f30f7d4b9bb8693d1f985b7c5d/0-6135c7b196b64a3196d36cbe108a7ed4.json",
+          "sha256": "afbecfd9f39577124e85df4f1c287c979c601b7845243e9bf1dd3c29c37ec605"
+        }
+      ]
+    },
+    "receipts": [
+      {
+        "path": "repo_events/origin_agents/ChatGPT/collaboration/paired/W3-ORC-20261011-333793462759127442664827732432015976703/0-211644aeb2b346aabc5e7a6a08a4888b.json",
+        "sha256": "4032e738e96ad59696a2919e0240fb3bf1146087bd56e3240488ccdff44380a4"
+      },
+      {
+        "path": "repo_events/origin_agents/ChatGPT/collaboration/paired/W3-ORC-20261011-333793462759127442664827732432015976703/1-bcc78f6eddbd445bba860c38ec86b2f5.json",
+        "sha256": "14d5c8d0a3c4c6543c2f8edcea237590d1a0675f2316a1b98d7c384421d76e6e"
+      }
+    ],
+    "notes": [],
+    "explanations": [],
+    "failures": [],
+    "note_review": [],
+    "explanation_requests": [],
+    "trace_verified": true,
+    "all_handoffs_accepted": true,
+    "conflicts": [],
+    "explanation_policy": "responsible owner may append what/how/why; claims do not clear evidence failures"
+  },
+  "handoff_notes": [],
+  "note_explanations": [],
+  "trace_scope": "pre-execution intake through review; legacy gaps remain explicit"
+}

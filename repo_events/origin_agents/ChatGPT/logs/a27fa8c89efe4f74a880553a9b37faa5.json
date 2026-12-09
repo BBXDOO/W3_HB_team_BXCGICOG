@@ -1,0 +1,46 @@
+{
+  "contract_version": "1.0",
+  "module": "ChatGPT",
+  "task": "IGPO folder report: list the immediate entries in ChatGPT.",
+  "capability": "origin_file_operations",
+  "status": "COMPLETED",
+  "mutated": true,
+  "traceable": true,
+  "review": false,
+  "artifacts": [],
+  "operations": [
+    {
+      "action": "list",
+      "path": "ChatGPT",
+      "mutated": false,
+      "entries": [
+        "ChatGPT/ENTRANCE.md",
+        "ChatGPT/README.md",
+        "ChatGPT/artifacts",
+        "ChatGPT/flow-lab",
+        "ChatGPT/modules",
+        "ChatGPT/notes",
+        "ChatGPT/prototypes",
+        "ChatGPT/self-review.md",
+        "ChatGPT/testcases",
+        "ChatGPT/ux-sim"
+      ]
+    }
+  ],
+  "work_start": {
+    "path": "repo_events/origin_agents/ChatGPT/intake/3e68a0ebafb545de88d72c6419387fb6.json",
+    "sha256": "003f6ce3cea0a48d6275e4f20f0c9e23a0f8f810478c06858e469e178d980fc3"
+  },
+  "handoff_notes": [],
+  "note_explanations": [],
+  "intake_handoff": {
+    "path": "repo_events/origin_agents/ChatGPT/intake_pairs/62adc6f30f7d4b9bb8693d1f985b7c5d/0-6135c7b196b64a3196d36cbe108a7ed4.json",
+    "sha256": "afbecfd9f39577124e85df4f1c287c979c601b7845243e9bf1dd3c29c37ec605"
+  },
+  "summary": "ChatGPT: origin_file_operations COMPLETED",
+  "target_mutated": false,
+  "log_mutated": true,
+  "log_path": "repo_events/origin_agents/ChatGPT/logs/a27fa8c89efe4f74a880553a9b37faa5.json",
+  "event_id": "a27fa8c89efe4f74a880553a9b37faa5",
+  "created_at": "2026-12-09T09:03:40.686943Z"
+}
