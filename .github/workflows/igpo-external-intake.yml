@@ -13,7 +13,8 @@ concurrency:
 
 jobs:
   folder-report:
-    if: github.event.issue.title == 'IGPO: ChatGPT folder report'
+    if: >-
+      github.event.issue.title == 'IGPO: ChatGPT folder report'
     runs-on: ubuntu-latest
     permissions:
       contents: write
