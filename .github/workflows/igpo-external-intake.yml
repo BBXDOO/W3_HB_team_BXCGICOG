@@ -32,7 +32,7 @@ jobs:
         run: python -m hospitication.igpo_intake
       - name: Preserve Origin evidence
         run: |
-          git add -- repo_events/origin_agents/ChatGPT
+          git add -- repo_events/origin_agents/ChatGPT repo_events/origin_agents/Gemini
           if [ -d repo_events/igpo/tasks ]; then git add -- repo_events/igpo/tasks; fi
           if git diff --cached --quiet; then exit 0; fi
           git -c user.name=igpo-intake -c user.email=igpo-intake@users.noreply.github.com commit -m 'runtime: record IGPO Origin receipt'
