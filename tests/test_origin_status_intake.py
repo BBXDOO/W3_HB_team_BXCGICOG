@@ -1,5 +1,6 @@
 import unittest
 
+from hospitication.igpo_intake import TITLE, request_from_event
 from tools.origin_cycle import intake_github
 
 
@@ -23,6 +24,17 @@ class OriginStatusIntakeTests(unittest.TestCase):
     def test_comment_status_marker_is_respected(self):
         event = self.event('historical')
         event['comment'] = {'id': 2, 'body': '<!-- w3-status-update -->\nChatGPT report only'}
+        self.assertEqual(intake_github(event, 'issue_comment'), [])
+
+    def test_igpo_folder_report_only_enters_dedicated_intake(self):
+        event = self.event('@ChatGPT folder report', action='opened')
+        event['issue']['title'] = TITLE
+        self.assertEqual(intake_github(event, 'issues'), [])
+        request = request_from_event(event, {'bbxdoo'})
+        self.assertEqual(request['request_id'], 'IGPO-ISSUE-309')
+        self.assertEqual(request['payload']['operations'], [{'action': 'list', 'path': 'ChatGPT'}])
+
+        event['comment'] = {'id': 2, 'body': '@ChatGPT report reply'}
         self.assertEqual(intake_github(event, 'issue_comment'), [])
 
     def test_non_owner_still_cannot_dispatch(self):
