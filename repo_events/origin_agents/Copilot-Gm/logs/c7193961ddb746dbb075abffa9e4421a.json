@@ -1,0 +1,37 @@
+{
+  "contract_version": "1.0",
+  "module": "Copilot-Gm",
+  "task": "Copilot-Gm: publish Thai IGPO guide\nOwner-delegated documentation delivery. Create the Thai Markdown guide at the designated path.\n\n```w3-origin\n{\n  \"operations\": [\n    {\n      \"action\": \"create\",\n      \"path\": \"docs/guides/IGPO_TH.md\",\n      \"content\": \"# คู่มือ IGPO สำหรับส่งคำขอจากภายนอก\\n\\nIGPO รับคำขอแบบจำกัดขอบเขตผ่าน GitHub Issues เพื่อให้ผู้ที่ไม่มีสิทธิ์เขียนรีโป้ส่งงานที่ระบบเปิดไว้ได้ ผู้ส่งต้องมีบัญชี GitHub และเปิด Issue ในรีโป้ได้\\n\\n## ส่งคำขอรายงานโฟลเดอร์\\n\\n1. เปิดรายการ IGPO จากหน้า W3.io หรือเปิดหน้า Issues ของรีโป้ W3\\n2. ลงชื่อเข้าใช้บัญชีที่เจ้าของรีโป้อนุญาตให้ใช้ IGPO\\n3. เปิด Issue ใหม่โดยใช้ชื่อ `IGPO: ChatGPT folder report` ตามตัวพิมพ์และช่องว่างที่กำหนด\\n4. เปิดแท็บ Actions แล้วหา workflow `IGPO external intake` ของคำขอนั้น\\n5. ตรวจผลจากบันทึกงานตามเลข Issue ใน `repo_events/igpo/tasks/` และเปิดลิงก์หลักฐานที่บันทึกไว้ในงาน\\n\\n## สิทธิ์และขอบเขต\\n\\n- บัญชีเจ้าของ `BBXDOO` ใช้งานได้ตามค่าเริ่มต้น บัญชีอื่นต้องอยู่ในตัวแปรรีโป้ `IGPO_ALLOWED_LOGINS` คั่นชื่อบัญชีด้วยจุลภาค\\n- คำขอปัจจุบันคืนรายชื่อไฟล์และโฟลเดอร์ระดับบนในพื้นที่โมดูลที่กำหนด การแก้ข้อความใน Issue ไม่เปลี่ยนพาธ ปลายทาง หรือคำสั่งของงาน\\n- การสร้างคู่มือและเขียนไฟล์ลง `docs/guides/` ใช้ช่องทางมอบหมายของเจ้าของรีโป้และสิทธิ์ของโมดูลเอกสาร งานประเภทนี้ยังไม่เปิดให้ส่งผ่าน IGPO ภายนอก\\n- ใช้ Issue ใหม่เมื่อเริ่มคำขอใหม่ เพราะ workflow รับเหตุการณ์เปิด Issue\\n\\n## ติดตามงานและตรวจปัญหา\\n\\n- งานที่รับเข้าใช้รหัส `IGPO-ISSUE-<เลข Issue>` ให้ค้นรหัสนี้ในบันทึกงาน\\n- สถานะ `COMPLETED` ในบันทึกงานยืนยันว่าทำงานเสร็จและตรวจหลักฐานแล้ว ให้เปิดหลักฐานผลลัพธ์และบันทึกของคู่ตรวจจากงานนั้น\\n- ถ้า Actions จบแต่ไม่มีบันทึกงาน ให้ตรวจชื่อ Issue และบัญชีผู้ส่ง หาก workflow ล้มเหลว ให้ดู job แรกที่ล้มเหลวใน Actions\\n\\n## ตัวอย่างที่ทดสอบแล้ว\\n\\n[Issue #349](https://github.com/BBXDOO/W3_HB_team_BXCGICOG/issues/349) จากบัญชีเจ้าของรีโป้แสดงเส้นทางจาก Issue ถึง Orchestration และการเก็บหลักฐานจริง [ผล GitHub Actions](https://github.com/BBXDOO/W3_HB_team_BXCGICOG/actions/runs/48266774078)\\n\"\n    }\n  ]\n}\n```",
+  "capability": "origin_file_operations",
+  "status": "COMPLETED",
+  "mutated": true,
+  "traceable": true,
+  "review": false,
+  "artifacts": [],
+  "operations": [
+    {
+      "action": "create",
+      "path": "docs/guides/IGPO_TH.md",
+      "mutated": true,
+      "sha256": "58b30fc28612e359f8cfb54d87892446fb95085421d4535e66fbe447fa0d9696",
+      "bytes": 3903,
+      "previous_sha256": null
+    }
+  ],
+  "work_start": {
+    "path": "repo_events/origin_agents/Copilot-Gm/intake/21ac5fa0092345ceaf398c37d7133ae3.json",
+    "sha256": "576ce5fa5af883e2f532bf6627cc11ca66eeba2132b846d91758c5353210b465"
+  },
+  "handoff_notes": [],
+  "note_explanations": [],
+  "intake_handoff": {
+    "path": "repo_events/origin_agents/Copilot-Gm/intake_pairs/0ece17680fbc47ef80bcda3dccc28636/0-565d30e3cf4c4f9e91ca813bdadf7d87.json",
+    "sha256": "b8ae9c30463b6ab1b1766eba9aa7a8e800d509975b925a50f2c56ba866b45fba"
+  },
+  "summary": "Copilot-Gm: origin_file_operations COMPLETED",
+  "target_mutated": true,
+  "log_mutated": true,
+  "log_path": "repo_events/origin_agents/Copilot-Gm/logs/c7193961ddb746dbb075abffa9e4421a.json",
+  "event_id": "c7193961ddb746dbb075abffa9e4421a",
+  "created_at": "2026-12-09T09:17:02.061729Z"
+}

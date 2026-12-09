@@ -1,0 +1,29 @@
+{
+  "contract_version": "1.0",
+  "module": "ChatGPT",
+  "task": "Copilot-Gm: publish Thai IGPO guide\nOwner-delegated documentation delivery. Create the Thai Markdown guide at the designated path.\n\n```w3-origin\n{\n  \"operations\": [\n    {\n      \"action\": \"create\",\n      \"path\": \"docs/guides/IGPO_TH.md\",\n      \"content\": \"# คู่มือ IGPO สำหรับส่งคำขอจากภายนอก\\n\\nIGPO รับคำขอแบบจำกัดขอบเขตผ่าน GitHub Issues เพื่อให้ผู้ที่ไม่มีสิทธิ์เขียนรีโป้ส่งงานที่ระบบเปิดไว้ได้ ผู้ส่งต้องมีบัญชี GitHub และเปิด Issue ในรีโป้ได้\\n\\n## ส่งคำขอรายงานโฟลเดอร์\\n\\n1. เปิดรายการ IGPO จากหน้า W3.io หรือเปิดหน้า Issues ของรีโป้ W3\\n2. ลงชื่อเข้าใช้บัญชีที่เจ้าของรีโป้อนุญาตให้ใช้ IGPO\\n3. เปิด Issue ใหม่โดยใช้ชื่อ `IGPO: ChatGPT folder report` ตามตัวพิมพ์และช่องว่างที่กำหนด\\n4. เปิดแท็บ Actions แล้วหา workflow `IGPO external intake` ของคำขอนั้น\\n5. ตรวจผลจากบันทึกงานตามเลข Issue ใน `repo_events/igpo/tasks/` และเปิดลิงก์หลักฐานที่บันทึกไว้ในงาน\\n\\n## สิทธิ์และขอบเขต\\n\\n- บัญชีเจ้าของ `BBXDOO` ใช้งานได้ตามค่าเริ่มต้น บัญชีอื่นต้องอยู่ในตัวแปรรีโป้ `IGPO_ALLOWED_LOGINS` คั่นชื่อบัญชีด้วยจุลภาค\\n- คำขอปัจจุบันคืนรายชื่อไฟล์และโฟลเดอร์ระดับบนในพื้นที่โมดูลที่กำหนด การแก้ข้อความใน Issue ไม่เปลี่ยนพาธ ปลายทาง หรือคำสั่งของงาน\\n- การสร้างคู่มือและเขียนไฟล์ลง `docs/guides/` ใช้ช่องทางมอบหมายของเจ้าของรีโป้และสิทธิ์ของโมดูลเอกสาร งานประเภทนี้ยังไม่เปิดให้ส่งผ่าน IGPO ภายนอก\\n- ใช้ Issue ใหม่เมื่อเริ่มคำขอใหม่ เพราะ workflow รับเหตุการณ์เปิด Issue\\n\\n## ติดตามงานและตรวจปัญหา\\n\\n- งานที่รับเข้าใช้รหัส `IGPO-ISSUE-<เลข Issue>` ให้ค้นรหัสนี้ในบันทึกงาน\\n- สถานะ `COMPLETED` ในบันทึกงานยืนยันว่าทำงานเสร็จและตรวจหลักฐานแล้ว ให้เปิดหลักฐานผลลัพธ์และบันทึกของคู่ตรวจจากงานนั้น\\n- ถ้า Actions จบแต่ไม่มีบันทึกงาน ให้ตรวจชื่อ Issue และบัญชีผู้ส่ง หาก workflow ล้มเหลว ให้ดู job แรกที่ล้มเหลวใน Actions\\n\\n## ตัวอย่างที่ทดสอบแล้ว\\n\\n[Issue #349](https://github.com/BBXDOO/W3_HB_team_BXCGICOG/issues/349) จากบัญชีเจ้าของรีโป้แสดงเส้นทางจาก Issue ถึง Orchestration และการเก็บหลักฐานจริง [ผล GitHub Actions](https://github.com/BBXDOO/W3_HB_team_BXCGICOG/actions/runs/48266774078)\\n\"\n    }\n  ]\n}\n```",
+  "capability": "origin_file_operations",
+  "status": "FAILED",
+  "mutated": true,
+  "traceable": true,
+  "review": true,
+  "artifacts": [],
+  "operations": [],
+  "work_start": {
+    "path": "repo_events/origin_agents/ChatGPT/intake/fcd78fc95ce840bea905c015a3de6dbf.json",
+    "sha256": "0a8adafe4c1b308bceec2d18a58ee6f26dfcd3f55ad6862c6a22374b4b7b3f3e"
+  },
+  "handoff_notes": [],
+  "note_explanations": [],
+  "intake_handoff": {
+    "path": "repo_events/origin_agents/ChatGPT/intake_pairs/4b506edbff504151a7d8b9f0f04139ec/0-b4fee2a556a948c4a8083c601f1ea44b.json",
+    "sha256": "246174cd7ec108ec59e1eda70ccefb8c2c09d9941791d2016a8ecfedd7e3a932"
+  },
+  "reason": "IDP/ENV does not grant create: docs/guides/IGPO_TH.md",
+  "summary": "Origin action stopped; completed operations remain listed.",
+  "target_mutated": false,
+  "log_mutated": true,
+  "log_path": "repo_events/origin_agents/ChatGPT/logs/f52488ae0d0749679c96ffd72f74fcfc.json",
+  "event_id": "f52488ae0d0749679c96ffd72f74fcfc",
+  "created_at": "2026-12-09T09:17:02.042044Z"
+}

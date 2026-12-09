@@ -1,0 +1,39 @@
+{
+  "accepted": true,
+  "checks": [
+    {
+      "name": "owner_receipt_present",
+      "passed": true
+    }
+  ],
+  "evidence": [
+    {
+      "path": "repo_events/origin_agents/ChatGPT/collaboration/W3-ORC-20261011-116645955092382952325852790992588535326-partner.json",
+      "sha256": "1f1654cd8946f6e905ba247dffe0723963a97a23128e0990b413b1fe1f78db6a"
+    }
+  ],
+  "explanations": [],
+  "notes": [],
+  "parent": {
+    "path": "repo_events/origin_agents/ChatGPT/collaboration/paired/W3-ORC-20261011-116645955092382952325852790992588535326/0-4fcb97cca46e47b28550ab4aef4bf021.json",
+    "sha256": "9e6f9228d2f2f62a1ac647af4d4c6ef4681cd251ca8dc3b346369f39d8d3223b"
+  },
+  "recipient": "ChatGPT",
+  "reviewer": "Gemini",
+  "schema": "w3.paired_handoff/1",
+  "sender": "Orchestration",
+  "sequence": 1,
+  "start": {
+    "evidence": [
+      {
+        "path": "repo_events/origin_agents/ChatGPT/intake/fcd78fc95ce840bea905c015a3de6dbf.json",
+        "sha256": "0a8adafe4c1b308bceec2d18a58ee6f26dfcd3f55ad6862c6a22374b4b7b3f3e"
+      },
+      {
+        "path": "repo_events/origin_agents/ChatGPT/intake_pairs/4b506edbff504151a7d8b9f0f04139ec/0-b4fee2a556a948c4a8083c601f1ea44b.json",
+        "sha256": "246174cd7ec108ec59e1eda70ccefb8c2c09d9941791d2016a8ecfedd7e3a932"
+      }
+    ],
+    "owner": "ChatGPT"
+  }
+}

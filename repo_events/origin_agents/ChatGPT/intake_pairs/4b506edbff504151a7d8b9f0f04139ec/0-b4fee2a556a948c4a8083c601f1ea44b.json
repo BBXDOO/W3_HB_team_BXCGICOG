@@ -1,0 +1,31 @@
+{
+  "accepted": true,
+  "checks": [
+    {
+      "name": "supported_origin_request",
+      "passed": true
+    }
+  ],
+  "evidence": [
+    {
+      "path": "repo_events/origin_agents/ChatGPT/intake/fcd78fc95ce840bea905c015a3de6dbf.json",
+      "sha256": "0a8adafe4c1b308bceec2d18a58ee6f26dfcd3f55ad6862c6a22374b4b7b3f3e"
+    }
+  ],
+  "explanations": [],
+  "notes": [],
+  "parent": null,
+  "recipient": "ChatGPT",
+  "reviewer": "host-origin-intake-verifier",
+  "schema": "w3.paired_handoff/1",
+  "sender": "Orchestration",
+  "sequence": 0,
+  "start": {
+    "evidence": [
+      {
+        "path": "repo_events/origin_agents/ChatGPT/intake/fcd78fc95ce840bea905c015a3de6dbf.json",
+        "sha256": "0a8adafe4c1b308bceec2d18a58ee6f26dfcd3f55ad6862c6a22374b4b7b3f3e"
+      }
+    ]
+  }
+}

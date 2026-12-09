@@ -2,7 +2,13 @@
   "interval_days": 15,
   "next_due": "2026-12-16T16:46:33.427113Z",
   "followups": [],
-  "receipts": {},
+  "receipts": {
+    "GH-issues-350-6891773093:d2e48e04d675bbf6f04d262b7064c220f02a568ad8d750eaf9de594e58a4f4e9": {
+      "at": "2026-12-09T09:17:02.059103Z",
+      "status": "COMPLETED",
+      "log": "repo_events/origin_agents/Copilot-Gm/logs/c7193961ddb746dbb075abffa9e4421a.json"
+    }
+  },
   "last_review": "2026-12-01T16:46:33.427113Z",
   "findings": [],
   "last_log": "repo_events/origin_agents/Copilot-Gm/logs/a0eb8244c6d846f0bafff9f82f4835c6.json",

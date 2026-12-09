@@ -1,0 +1,26 @@
+{
+  "tool": "W3 repository tools support",
+  "owner": "ChatGPT",
+  "owner_status": "FAILED",
+  "owner_log": "repo_events/origin_agents/ChatGPT/logs/f52488ae0d0749679c96ffd72f74fcfc.json",
+  "checks": [
+    {
+      "check": "owner_receipt",
+      "path": "repo_events/origin_agents/ChatGPT/logs/f52488ae0d0749679c96ffd72f74fcfc.json",
+      "state": "EVIDENCED",
+      "sha256": "3c99c03b44f16592a1d2558721b626401f856c86313d76db6e274132e1626cd2"
+    }
+  ],
+  "findings": [],
+  "tools_used": [],
+  "owner_reason": "IDP/ENV does not grant create: docs/guides/IGPO_TH.md",
+  "resolved": false,
+  "next_steps": [
+    "Inspect the recorded owner error and affected paths.",
+    "Return corrected work to the Origin owner; repairs from review require BBX19 selection."
+  ],
+  "source_mutated": false,
+  "unknowns": [
+    "Checks verify recorded file outcomes, not all role semantics or external systems."
+  ]
+}

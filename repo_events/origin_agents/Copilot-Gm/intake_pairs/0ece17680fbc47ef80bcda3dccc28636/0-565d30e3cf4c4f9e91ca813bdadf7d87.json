@@ -1,0 +1,31 @@
+{
+  "accepted": true,
+  "checks": [
+    {
+      "name": "supported_origin_request",
+      "passed": true
+    }
+  ],
+  "evidence": [
+    {
+      "path": "repo_events/origin_agents/Copilot-Gm/intake/21ac5fa0092345ceaf398c37d7133ae3.json",
+      "sha256": "576ce5fa5af883e2f532bf6627cc11ca66eeba2132b846d91758c5353210b465"
+    }
+  ],
+  "explanations": [],
+  "notes": [],
+  "parent": null,
+  "recipient": "Copilot-Gm",
+  "reviewer": "host-origin-intake-verifier",
+  "schema": "w3.paired_handoff/1",
+  "sender": "Orchestration",
+  "sequence": 0,
+  "start": {
+    "evidence": [
+      {
+        "path": "repo_events/origin_agents/Copilot-Gm/intake/21ac5fa0092345ceaf398c37d7133ae3.json",
+        "sha256": "576ce5fa5af883e2f532bf6627cc11ca66eeba2132b846d91758c5353210b465"
+      }
+    ]
+  }
+}
