@@ -201,6 +201,7 @@
     "result_ref": "repo_events/runtime_circuit/W3-ORC-1-8235376266004825787077647395/result-7b1bbcebcd35489ca81a70b3227bf0d6.json",
     "previous_result_ref": null,
     "verified": false,
-    "review_policy": "final"
+    "review_policy": "final",
+    "callback_reconciliation_required": true
   }
 }
