@@ -33,6 +33,7 @@ jobs:
       - name: Preserve Origin evidence
         run: |
           git add -- repo_events/origin_agents/ChatGPT
+          if [ -d repo_events/igpo/tasks ]; then git add -- repo_events/igpo/tasks; fi
           if git diff --cached --quiet; then exit 0; fi
           git -c user.name=igpo-intake -c user.email=igpo-intake@users.noreply.github.com commit -m 'runtime: record IGPO Origin receipt'
           git push origin HEAD:refactor/v0.2

@@ -30,7 +30,7 @@ def request_from_event(event, allowed_logins):
 
 
 def main():
-    from tools.origin_cycle import directed_work
+    from workflows.igpo import run_folder_report
 
     event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text(encoding="utf-8"))
     allowed = {"bbxdoo"}
@@ -38,7 +38,7 @@ def main():
     request = request_from_event(event, allowed)
     if request is None:
         return 0
-    result = directed_work(Path.cwd(), "ChatGPT", request)
+    result = run_folder_report(Path.cwd(), request)
     print(json.dumps(result, ensure_ascii=False, indent=2))
     return 0 if result["status"] in {"COMPLETED", "SKIPPED"} else 1
 
