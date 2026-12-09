@@ -1,0 +1,97 @@
+{
+  "schema": "w3.callback_receipt/1",
+  "callback_id": "894532dc4d3a2a4e8bdd10374472d213dc223670b3c93a28babfd481854b57d9",
+  "callback": {
+    "schema": "w3.human_callback/1",
+    "request_id": "RQ-BBX19-VISION-002",
+    "binding": {
+      "task_id": "W3-ORC-1-8235376266004825787077647395",
+      "request_sha256": "6951661c0c268da8c6e5fa790f7bb0973ce54f95f98c2d589732058945a8f7a5",
+      "stage_index": 0,
+      "stage_sha256": "5515ca7f27e456a302839e970fa4e74a2991bd3d024b1dd92cbfa42c9821d2ad",
+      "result_sha256": "23e71de891ed4c6dc79b812838b989b9ba2a834e4319ddecf93de10d9d3f8e49",
+      "intent_id": "BBEX-e3c7cac9b342"
+    },
+    "kind": "DECISION",
+    "decision": "APPROVE",
+    "reason": "รับทราบครับ",
+    "annotations": [
+      "ตามคำร้อง"
+    ],
+    "evidence": []
+  },
+  "authority": {
+    "authority": "BBX19",
+    "authority_class": "CREATOR_ORIGIN",
+    "verified": true,
+    "verified_by": "BBX19",
+    "delegation_evidence": null
+  },
+  "host_evidence": "https://github.com/BBXDOO/W3_HB_team_BXCGICOG/actions/runs/48201764421",
+  "intent_id": "BBEX-e3c7cac9b342",
+  "response": {
+    "contract_version": "1.0",
+    "status": "COMPLETED",
+    "module": "BBX19",
+    "task": "RQ-BBX19-VISION-002",
+    "action": "human_decision_recorded",
+    "decision": "APPROVE",
+    "decision_state": "FINAL_DECISION_RECORDED",
+    "summary": "BBX19 recorded APPROVE for 'RQ-BBX19-VISION-002'. No downstream action was executed.",
+    "reason": "รับทราบครับ",
+    "decision_record": {
+      "record_type": "w3.human_decision",
+      "decision_id": "BBX19-f56929c256c4",
+      "decision": "APPROVE",
+      "decided_by": "BBX19",
+      "task": "RQ-BBX19-VISION-002",
+      "target": "W3-ORC-1-8235376266004825787077647395:stage:0",
+      "reason": "รับทราบครับ",
+      "evidence": [
+        "https://github.com/BBXDOO/W3_HB_team_BXCGICOG/actions/runs/48201764421"
+      ],
+      "annotations": [
+        "ตามคำร้อง"
+      ],
+      "trace_id": "",
+      "intent_link": {
+        "intent_id": "BBEX-e3c7cac9b342",
+        "record_type": "w3.intent_record",
+        "state": "READY_FOR_ACTION",
+        "alignment_state": "OBSERVE",
+        "source_module": "BBEX-Core",
+        "override_applied": false
+      },
+      "authority_context": {
+        "authority_class": "CREATOR_ORIGIN",
+        "authority": "BBX19",
+        "verified_by": "BBX19"
+      },
+      "recorded_at": "2026-12-09T01:05:35.202046Z"
+    },
+    "intent_link": {
+      "intent_id": "BBEX-e3c7cac9b342",
+      "record_type": "w3.intent_record",
+      "state": "READY_FOR_ACTION",
+      "alignment_state": "OBSERVE",
+      "source_module": "BBEX-Core",
+      "override_applied": false
+    },
+    "artifacts": [
+      {
+        "kind": "w3.human_decision.inline",
+        "id": "BBX19-f56929c256c4"
+      }
+    ],
+    "mutated": false,
+    "traceable": true,
+    "review": false,
+    "execution": {
+      "allowed": true,
+      "performed": false,
+      "reason": "This adapter records authority; the authorized runtime performs the action."
+    }
+  },
+  "before_status": "WAITING_HUMAN",
+  "recorded_at": "2026-12-09T01:05:35.202078Z"
+}
