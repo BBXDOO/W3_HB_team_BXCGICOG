@@ -249,3 +249,11 @@ Cast/
 - **กลุ่ม:** W3 Governance & Knowledge Management
 - **สำรวจโดย:** Copilot (Governance Module)
 - **branch:** refactor/v0.2
+
+## การลงนามรับรองโดยผู้รับมอบหมาย
+
+- วันที่ 2026-12-09 (Asia/Bangkok)
+- ผู้มอบหมาย BBX19 ผ่านคำสั่งในแชทให้ดำเนินการลงนามเอกสารที่รอคำตอบในรีโป้
+- ผู้ตรวจและลงนาม Codex ในฐานะผู้รับมอบหมาย
+- ขอบเขต รับรองการเก็บรายงานนี้เป็นหลักฐานการสำรวจวันที่ 2026-05-08 และใช้ติดตามผลต่อ ข้อค้นพบสะท้อนช่วงเวลาที่สำรวจ
+- หลักฐานติดตาม [บันทึก QA ของ Gemini](../../Gemini/notes/qa-issues.md) และ [เหตุการณ์ตรวจคู่มือ Markdown](../../repo_events/RQ-COPILOT-GM-THAI-MARKDOWN-GUIDE-001_GEMINI_VALIDATION.md)
