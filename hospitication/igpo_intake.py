@@ -4,15 +4,26 @@ import os
 from pathlib import Path
 
 TITLE = "IGPO: ChatGPT folder report"
+GUIDE_PATH = "docs/guides/IGPO_TH.md"
+GUIDE_INTENT = "IGPO guide summary: summarize the Thai IGPO user's guide."
+
+
+def is_guide_summary_title(title):
+    return "สรุป" in title and "คู่มือ" in title and "igpo" in title.casefold()
+
+
+def is_igpo_title(title):
+    return title == TITLE or is_guide_summary_title(title)
 
 
 def request_from_event(event, allowed_logins):
     issue = event.get("issue", {})
     login = event.get("sender", {}).get("login", "").casefold()
     number = issue.get("number")
+    title = issue.get("title") or ""
     if (
         event.get("action") != "opened"
-        or issue.get("title") != TITLE
+        or not is_igpo_title(title)
         or "pull_request" in issue
         or not login
         or login not in allowed_logins
@@ -20,12 +31,13 @@ def request_from_event(event, allowed_logins):
         or number < 1
     ):
         return None
+    summary = is_guide_summary_title(title)
     return {
         "request_id": f"IGPO-ISSUE-{number}",
         "source": "BBEX",
-        "target": "ChatGPT",
-        "intent": "IGPO folder report: list the immediate entries in ChatGPT.",
-        "payload": {"operations": [{"action": "list", "path": "ChatGPT"}]},
+        "target": "Copilot-Gm" if summary else "ChatGPT",
+        "intent": GUIDE_INTENT if summary else "IGPO folder report: list the immediate entries in ChatGPT.",
+        "payload": {"operations": [{"action": "read", "path": GUIDE_PATH} if summary else {"action": "list", "path": "ChatGPT"}]},
     }
 
 
