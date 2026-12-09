@@ -1,0 +1,23 @@
+{
+  "request_id": "IGPO-CHATGPT-LIVE-20261209-001",
+  "source": "BBEX",
+  "target": "ChatGPT",
+  "intent": "IGPO live chain: list ChatGPT root folders and record the Gradation reference in ChatGPT notes.",
+  "payload": {
+    "operations": [
+      {
+        "action": "list",
+        "path": "ChatGPT"
+      },
+      {
+        "action": "create",
+        "path": "ChatGPT/notes/IGPO-CHATGPT-LIVE-20261209-001.md",
+        "content": "# IGPO-CHATGPT-LIVE-20261209-001\n\nRoot: R'ChatGPT\n\nFolders at 3f09dbec80d84fc5dc9015a202859d8b21798789: artifacts, flow-lab, modules, notes, prototypes, testcases, ux-sim.\n\nGradation pilot reference for ChatGPT/notes/: ≡ Bf4nt - ChatGPT\n\nB = folder layer, f = folder, ordinal = sorted sibling folders, nt = first and third letters of notes.\n"
+      },
+      {
+        "action": "read",
+        "path": "ChatGPT/notes/IGPO-CHATGPT-LIVE-20261209-001.md"
+      }
+    ]
+  }
+}
