@@ -18,7 +18,7 @@ from core.runtime.agents.origin_operations import ORIGINS, OriginFiles, atomic_w
 from tools.origin_collaboration import collaborate, validate_repair_selection
 from iget.structure_review import reconcile_findings
 from iget.proof import ProofTracer
-from hospitication.igpo_intake import TITLE as IGPO_FOLDER_REPORT_TITLE
+from hospitication.igpo_intake import is_igpo_title
 
 
 def iso(value):
@@ -218,7 +218,7 @@ def intake_github(event, event_name, authorized_login="BBXDOO"):
     if event.get("sender", {}).get("login", "").casefold() != authorized_login.casefold():
         return []
     issue = event.get("issue", {})
-    if issue.get("pull_request") or issue.get("title") == IGPO_FOLDER_REPORT_TITLE:
+    if issue.get("pull_request") or is_igpo_title(issue.get("title") or ""):
         return []
     content = event.get("comment", {}) if event_name == "issue_comment" else issue
     text = (content.get("title", "") + "\n" + (content.get("body") or ""))
