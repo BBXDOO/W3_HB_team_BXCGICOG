@@ -1,0 +1,49 @@
+{
+  "tool": "W3 repository tools support",
+  "owner": "ChatGPT",
+  "owner_status": "COMPLETED",
+  "owner_log": "repo_events/origin_agents/ChatGPT/logs/30aef545667a42a6b832c97356a10987.json",
+  "checks": [
+    {
+      "check": "owner_receipt",
+      "path": "repo_events/origin_agents/ChatGPT/logs/30aef545667a42a6b832c97356a10987.json",
+      "state": "EVIDENCED",
+      "sha256": "5dd768b7e7cafdfb04fecea5ba7b4f4ea88f4e5ba818092a597ef97b7ba054b9"
+    },
+    {
+      "check": "portable_path",
+      "path": "ChatGPT/notes/IGPO-CHATGPT-LIVE-20261209-001.md",
+      "state": "EVIDENCED",
+      "notes": []
+    },
+    {
+      "check": "final_file_state",
+      "path": "ChatGPT/notes/IGPO-CHATGPT-LIVE-20261209-001.md",
+      "state": "EVIDENCED",
+      "expected_sha256": "0259d0cd123379c8de263141343a541202bdd664ef731497e6896003b183f6cb",
+      "actual_sha256": "0259d0cd123379c8de263141343a541202bdd664ef731497e6896003b183f6cb"
+    }
+  ],
+  "findings": [],
+  "tools_used": [
+    {
+      "tool": "tools/check_portable_paths.py",
+      "function": "path_problems",
+      "path": "ChatGPT/notes/IGPO-CHATGPT-LIVE-20261209-001.md",
+      "purpose": "inspect output path portability"
+    },
+    {
+      "tool": "tools/validate_metadata.py",
+      "function": "validate_file",
+      "path": "ChatGPT/notes/IGPO-CHATGPT-LIVE-20261209-001.md",
+      "purpose": "check approval metadata"
+    }
+  ],
+  "owner_reason": null,
+  "resolved": true,
+  "next_steps": [],
+  "source_mutated": false,
+  "unknowns": [
+    "Checks verify recorded file outcomes, not all role semantics or external systems."
+  ]
+}

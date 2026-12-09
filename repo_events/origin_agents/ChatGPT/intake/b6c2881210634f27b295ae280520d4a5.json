@@ -1,0 +1,22 @@
+{
+  "module": "ChatGPT",
+  "task": "IGPO live chain: list ChatGPT root folders and record the Gradation reference in ChatGPT notes.",
+  "request_type": "origin_file_operations",
+  "source_id": "IGPO-CHATGPT-LIVE-20261209-001",
+  "request_sha256": "913ad37dbaedbbabc286031e35e15c06286d2617d507dca5e708b70e29ff1e7a",
+  "payload_sha256": "ae035e940de43f4374dde42fcc88cf8c456c8092f0962c1bf4fdc7e1200651f0",
+  "operations": [
+    {
+      "action": "list",
+      "path": "ChatGPT"
+    },
+    {
+      "action": "create",
+      "path": "ChatGPT/notes/IGPO-CHATGPT-LIVE-20261209-001.md"
+    },
+    {
+      "action": "read",
+      "path": "ChatGPT/notes/IGPO-CHATGPT-LIVE-20261209-001.md"
+    }
+  ]
+}

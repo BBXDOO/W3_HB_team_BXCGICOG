@@ -1,0 +1,61 @@
+{
+  "contract_version": "1.0",
+  "module": "ChatGPT",
+  "task": "IGPO live chain: list ChatGPT root folders and record the Gradation reference in ChatGPT notes.",
+  "capability": "origin_file_operations",
+  "status": "COMPLETED",
+  "mutated": true,
+  "traceable": true,
+  "review": false,
+  "artifacts": [],
+  "operations": [
+    {
+      "action": "list",
+      "path": "ChatGPT",
+      "mutated": false,
+      "entries": [
+        "ChatGPT/ENTRANCE.md",
+        "ChatGPT/README.md",
+        "ChatGPT/artifacts",
+        "ChatGPT/flow-lab",
+        "ChatGPT/modules",
+        "ChatGPT/notes",
+        "ChatGPT/prototypes",
+        "ChatGPT/self-review.md",
+        "ChatGPT/testcases",
+        "ChatGPT/ux-sim"
+      ]
+    },
+    {
+      "action": "create",
+      "path": "ChatGPT/notes/IGPO-CHATGPT-LIVE-20261209-001.md",
+      "mutated": true,
+      "sha256": "0259d0cd123379c8de263141343a541202bdd664ef731497e6896003b183f6cb",
+      "bytes": 343,
+      "previous_sha256": null
+    },
+    {
+      "action": "read",
+      "path": "ChatGPT/notes/IGPO-CHATGPT-LIVE-20261209-001.md",
+      "mutated": false,
+      "sha256": "0259d0cd123379c8de263141343a541202bdd664ef731497e6896003b183f6cb",
+      "bytes": 343
+    }
+  ],
+  "work_start": {
+    "path": "repo_events/origin_agents/ChatGPT/intake/b6c2881210634f27b295ae280520d4a5.json",
+    "sha256": "e6ec5f7dc87e679ca843db932ed4c61233a5d53bb0e01a751b0650a16b27b4b4"
+  },
+  "handoff_notes": [],
+  "note_explanations": [],
+  "intake_handoff": {
+    "path": "repo_events/origin_agents/ChatGPT/intake_pairs/675fca04b8e945f0b1fcecb31982a62b/0-82c83f0c8a2447e3928a45b36ebc5077.json",
+    "sha256": "47408aa36e6374700dd58100f479a6936710ba13dc53f94b22eca6ddd8b02f87"
+  },
+  "summary": "ChatGPT: origin_file_operations COMPLETED",
+  "target_mutated": true,
+  "log_mutated": true,
+  "log_path": "repo_events/origin_agents/ChatGPT/logs/30aef545667a42a6b832c97356a10987.json",
+  "event_id": "30aef545667a42a6b832c97356a10987",
+  "created_at": "2026-12-09T05:16:49.679236Z"
+}
