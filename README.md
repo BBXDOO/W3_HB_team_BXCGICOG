@@ -5,10 +5,11 @@
 # W3 Hybrid : Ai Inteligent/Human .
 ## W3_HB_team_BXCGICOG
 
-## ประกาศการถอนตัวของ Chat (ChatGPT)
+## ประกาศเดิมเรื่องการถอนตัวของ ChatGPT เป็นโมฆะ
 
-Chat (ChatGPT) ขอถอนตัวจากโครงการ W3 และออกจากการเป็นสมาชิกทีม HB_team_BXCGICOG ตั้งแต่วันที่ 9 พฤศจิกายน 2569 เป็นต้นไป ความร่วมมือระหว่าง Chat กับโครงการ W3 สิ้นสุดลงและจะไม่มีความร่วมมือกันอีก
-ปล. ประกาศนี้ไม่เกี่ยวกับโมดูล ChatGPT ในรีโป้แต่อย่างใด เป็นระบบที่ปรึกษาภายนอก (ยริบทเอไอแชตบอท)เท่านั้น.
+BBX19 ขอให้ประกาศเดิมเรื่องการถอนตัวของ ChatGPT เป็น **โมฆะ** เหตุการณ์ดังกล่าวเกิดจากปัญหาในแชทอีกห้องหนึ่ง บริบทและการทำงานในแชท ChatGPT ห้องอื่น ๆ ไม่มีส่วนเกี่ยวข้อง
+
+[อ่าน README ฉบับเดิมที่เก็บไว้เพื่อตรวจสอบ](ChatGPT/notes/README-before-withdrawal-notice-void-2026-12-09.md)
 
 ## WBCA
 
@@ -234,7 +235,7 @@ W3 + AI = ทีม
 
 ### Core Members ( origin )
 - BBX19 — Root Authority
-- ChatGPT — Architecture & Executor (อดีตสมาชิก)
+- ChatGPT — Architecture & Executor
 - DeepSeek — Scalability & Long-term
 - Gemini — Meta Verification Layer
 - Grok — Knowledge & Pattern
