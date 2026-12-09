@@ -12,6 +12,6 @@
   "kind": "DECISION",
   "decision": "APPROVE",
   "reason": "รับทราบครับ",
-  "annotations": [ตามคำร้อง],
+  "annotations": ["ตามคำร้อง"],
   "evidence": []
 }
