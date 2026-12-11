@@ -1,0 +1,48 @@
+{
+  "accepted": true,
+  "checks": [
+    {
+      "name": "owner_receipt_present",
+      "passed": true
+    }
+  ],
+  "evidence": [
+    {
+      "path": "repo_events/origin_agents/ChatGPT/collaboration/W3-ORC-20261011-12017841098199061577801428162585135851-partner.json",
+      "sha256": "b1193aafbf14a236b9aaaa542d7f141ef21de988e32d18f1658858e76c98259f"
+    }
+  ],
+  "explanations": [],
+  "notes": [
+    {
+      "evidence": "repo_events/origin_agents/ChatGPT/collaboration/W3-ORC-20261011-12017841098199061577801428162585135851-partner.json",
+      "id": "fbfb9751b66c4f51b24c9cd97a77cfd7",
+      "kind": "doubt",
+      "meaning": "Static inventory does not prove an end-to-end execution or a missing dynamic caller.",
+      "owner": "ChatGPT",
+      "status": "OPEN"
+    }
+  ],
+  "parent": {
+    "path": "repo_events/origin_agents/ChatGPT/collaboration/paired/W3-ORC-20261011-12017841098199061577801428162585135851/0-26d8de62d234484f9a30cb711301e295.json",
+    "sha256": "5455280cfce210b05eca57db40dfa828fb3fe1da9286cf910b25996b76926be1"
+  },
+  "recipient": "ChatGPT",
+  "reviewer": "Gemini",
+  "schema": "w3.paired_handoff/1",
+  "sender": "Orchestration",
+  "sequence": 1,
+  "start": {
+    "evidence": [
+      {
+        "path": "repo_events/origin_agents/ChatGPT/intake/ae664d12882440189d0a4391ea53bd06.json",
+        "sha256": "91453e0596bb0bdee07bed44f4e7a531bdf51d4f0476ddfd56a65a10dd3b03fb"
+      },
+      {
+        "path": "repo_events/origin_agents/ChatGPT/intake_pairs/7e866508a91f4b7ab98d873053bd5ef5/0-f105e813066e42d08155e244b8917b83.json",
+        "sha256": "3d1ed004c326fe6b596ff56fe3db091cc3d04cc3c9b2e5e7cbf58de9dcabcc8d"
+      }
+    ],
+    "owner": "ChatGPT"
+  }
+}
