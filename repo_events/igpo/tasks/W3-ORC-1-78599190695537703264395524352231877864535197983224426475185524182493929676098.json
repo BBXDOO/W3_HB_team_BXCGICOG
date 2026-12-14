@@ -1,0 +1,117 @@
+{
+  "task_id": "W3-ORC-1-78599190695537703264395524352231877864535197983224426475185524182493929676098",
+  "type": "REQUEST",
+  "priority": "NORMAL",
+  "origin": {
+    "module": "Hospitication",
+    "tier": 1
+  },
+  "payload": {
+    "request_id": "IGPO-ISSUE-353",
+    "source": "BBEX",
+    "target": "Copilot-Gm",
+    "intent": "IGPO guide summary: summarize the Thai IGPO user's guide.",
+    "payload": {
+      "operations": [
+        {
+          "action": "read",
+          "path": "docs/guides/IGPO_TH.md"
+        }
+      ]
+    }
+  },
+  "source_id": "IGPO-ISSUE-353",
+  "created_at": "2026-12-14T04:46:11.134321Z",
+  "updated_at": "2026-12-14T04:46:11.201871Z",
+  "status": "COMPLETED",
+  "destination": {
+    "module": "Copilot-Gm"
+  },
+  "route": [
+    {
+      "destination": {
+        "module": "Copilot-Gm"
+      },
+      "at": "2026-12-14T04:46:11.134408Z",
+      "notification": "https://github.com/BBXDOO/W3_HB_team_BXCGICOG/issues/353"
+    }
+  ],
+  "history": [
+    {
+      "at": "2026-12-14T04:46:11.134321Z",
+      "event": "RECEIVED",
+      "actor": "Hospitication",
+      "detail": "intake"
+    },
+    {
+      "at": "2026-12-14T04:46:11.134352Z",
+      "event": "INSPECTING",
+      "actor": "Orchestration",
+      "detail": "Inspect admitted report"
+    },
+    {
+      "at": "2026-12-14T04:46:11.134360Z",
+      "event": "QUEUED",
+      "actor": "Orchestration",
+      "detail": "Queue fixed folder report"
+    },
+    {
+      "at": "2026-12-14T04:46:11.134414Z",
+      "event": "ROUTED",
+      "actor": "Orchestration",
+      "detail": "handoff delivered"
+    },
+    {
+      "at": "2026-12-14T04:46:11.134433Z",
+      "event": "ACKNOWLEDGED",
+      "actor": "Orchestration",
+      "detail": "Local route accepted"
+    },
+    {
+      "at": "2026-12-14T04:46:11.134438Z",
+      "event": "IN_PROGRESS",
+      "actor": "Orchestration",
+      "detail": "Invoke Copilot-Gm Origin"
+    },
+    {
+      "at": "2026-12-14T04:46:11.201857Z",
+      "event": "VERIFYING",
+      "actor": "Orchestration",
+      "detail": "Checked Origin receipt"
+    },
+    {
+      "at": "2026-12-14T04:46:11.201871Z",
+      "event": "COMPLETED",
+      "actor": "Orchestration",
+      "detail": "Origin result recorded"
+    }
+  ],
+  "evidence": [
+    {
+      "at": "2026-12-14T04:46:11.134352Z",
+      "ref": "https://github.com/BBXDOO/W3_HB_team_BXCGICOG/issues/353",
+      "actor": "Orchestration"
+    },
+    {
+      "at": "2026-12-14T04:46:11.134414Z",
+      "ref": "https://github.com/BBXDOO/W3_HB_team_BXCGICOG/issues/353",
+      "actor": "Orchestration"
+    },
+    {
+      "at": "2026-12-14T04:46:11.134433Z",
+      "ref": "repo_events/igpo/tasks/W3-ORC-1-78599190695537703264395524352231877864535197983224426475185524182493929676098.json",
+      "actor": "Orchestration"
+    },
+    {
+      "at": "2026-12-14T04:46:11.201857Z",
+      "ref": "repo_events/origin_agents/Copilot-Gm/logs/35d8b9e47eb44c4f93002da6943d21fb.json",
+      "actor": "Orchestration"
+    }
+  ],
+  "blocker": null,
+  "support": [],
+  "human_review_required": false,
+  "human_approval": null,
+  "mutated": false,
+  "completed_at": "2026-12-14T04:46:11.201871Z"
+}

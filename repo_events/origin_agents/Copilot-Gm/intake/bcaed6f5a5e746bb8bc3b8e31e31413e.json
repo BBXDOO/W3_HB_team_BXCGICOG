@@ -1,0 +1,14 @@
+{
+  "module": "Copilot-Gm",
+  "task": "IGPO guide summary: summarize the Thai IGPO user's guide.",
+  "request_type": "origin_file_operations",
+  "source_id": "IGPO-ISSUE-353",
+  "request_sha256": "27c87ee962ccef506440c7760abfa9ce4d07ace8a035cc4d17382bbc83346bd9",
+  "payload_sha256": "707dcceca2a9d86fd128c68453bce6c5d36e857a0df369ceed2fc134687abee3",
+  "operations": [
+    {
+      "action": "read",
+      "path": "docs/guides/IGPO_TH.md"
+    }
+  ]
+}

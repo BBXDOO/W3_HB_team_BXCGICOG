@@ -1,0 +1,111 @@
+{
+  "owner": "Copilot-Gm",
+  "partner": "Gemini",
+  "participants": [
+    "Copilot-Gm",
+    "Gemini",
+    "Orchestration"
+  ],
+  "owner_log": "repo_events/origin_agents/Copilot-Gm/logs/35d8b9e47eb44c4f93002da6943d21fb.json",
+  "partner_receipt": "repo_events/origin_agents/Copilot-Gm/collaboration/W3-ORC-20261011-310089977791603439025716874936902813565-partner.json",
+  "iget": null,
+  "findings": [],
+  "structural": false,
+  "unknowns": [],
+  "checks": [],
+  "signal": null,
+  "repair_status": "NO_REPAIR_PROPOSED",
+  "source_mutated": false,
+  "support": {
+    "resolved": true,
+    "evidence": "repo_events/origin_agents/Copilot-Gm/collaboration/W3-ORC-20261011-310089977791603439025716874936902813565-support.json",
+    "diagnostics": {
+      "tool": "W3 repository tools support",
+      "owner": "Copilot-Gm",
+      "owner_status": "COMPLETED",
+      "owner_log": "repo_events/origin_agents/Copilot-Gm/logs/35d8b9e47eb44c4f93002da6943d21fb.json",
+      "checks": [
+        {
+          "check": "owner_receipt",
+          "path": "repo_events/origin_agents/Copilot-Gm/logs/35d8b9e47eb44c4f93002da6943d21fb.json",
+          "state": "EVIDENCED",
+          "sha256": "43ead2623fbd8139636667bac9773a782bc81a721da6b85ce96a655ef47a9d1d"
+        },
+        {
+          "check": "portable_path",
+          "path": "docs/guides/IGPO_TH.md",
+          "state": "EVIDENCED",
+          "notes": []
+        },
+        {
+          "check": "final_file_state",
+          "path": "docs/guides/IGPO_TH.md",
+          "state": "EVIDENCED",
+          "expected_sha256": "58b30fc28612e359f8cfb54d87892446fb95085421d4535e66fbe447fa0d9696",
+          "actual_sha256": "58b30fc28612e359f8cfb54d87892446fb95085421d4535e66fbe447fa0d9696"
+        }
+      ],
+      "findings": [],
+      "tools_used": [
+        {
+          "tool": "tools/check_portable_paths.py",
+          "function": "path_problems",
+          "path": "docs/guides/IGPO_TH.md",
+          "purpose": "inspect output path portability"
+        },
+        {
+          "tool": "tools/validate_metadata.py",
+          "function": "validate_file",
+          "path": "docs/guides/IGPO_TH.md",
+          "purpose": "check approval metadata"
+        }
+      ],
+      "owner_reason": null,
+      "resolved": true,
+      "next_steps": [],
+      "source_mutated": false,
+      "unknowns": [
+        "Checks verify recorded file outcomes, not all role semantics or external systems."
+      ]
+    }
+  },
+  "support_status": "IN_PROGRESS",
+  "paired_review": {
+    "schema": "w3.paired_audit/1",
+    "start": {
+      "owner": "Copilot-Gm",
+      "evidence": [
+        {
+          "path": "repo_events/origin_agents/Copilot-Gm/intake/bcaed6f5a5e746bb8bc3b8e31e31413e.json",
+          "sha256": "87d72c9ee18426d77a96de56ea798d5ddee403ddad1471996b46cceef6fb5d82"
+        },
+        {
+          "path": "repo_events/origin_agents/Copilot-Gm/intake_pairs/4d8849b4c73c4c2989738f795054d2c1/0-c2a6bdd37b8f420b81fcfac5b2f9ae09.json",
+          "sha256": "2e9b75ff45e63ee7b93a42f0c5dcb9812144eabc4e53a10362de2a8aa1341b0b"
+        }
+      ]
+    },
+    "receipts": [
+      {
+        "path": "repo_events/origin_agents/Copilot-Gm/collaboration/paired/W3-ORC-20261011-310089977791603439025716874936902813565/0-ff3cf6c807564a76be768c71081234c1.json",
+        "sha256": "2b25ff2ff974ef7948c548982336805aceea65dfd09c7b421858527ccd44f7fe"
+      },
+      {
+        "path": "repo_events/origin_agents/Copilot-Gm/collaboration/paired/W3-ORC-20261011-310089977791603439025716874936902813565/1-10c6305bf10c49df993a6fd90282d2b3.json",
+        "sha256": "30d0e2f3852a9c731e65ce5ca9125fd4c975de01589f549023fe4342ad070347"
+      }
+    ],
+    "notes": [],
+    "explanations": [],
+    "failures": [],
+    "note_review": [],
+    "explanation_requests": [],
+    "trace_verified": true,
+    "all_handoffs_accepted": true,
+    "conflicts": [],
+    "explanation_policy": "responsible owner may append what/how/why; claims do not clear evidence failures"
+  },
+  "handoff_notes": [],
+  "note_explanations": [],
+  "trace_scope": "pre-execution intake through review; legacy gaps remain explicit"
+}

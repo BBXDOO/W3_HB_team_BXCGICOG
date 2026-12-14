@@ -1,0 +1,36 @@
+{
+  "contract_version": "1.0",
+  "module": "Copilot-Gm",
+  "task": "IGPO guide summary: summarize the Thai IGPO user's guide.",
+  "capability": "origin_file_operations",
+  "status": "COMPLETED",
+  "mutated": true,
+  "traceable": true,
+  "review": false,
+  "artifacts": [],
+  "operations": [
+    {
+      "action": "read",
+      "path": "docs/guides/IGPO_TH.md",
+      "mutated": false,
+      "sha256": "58b30fc28612e359f8cfb54d87892446fb95085421d4535e66fbe447fa0d9696",
+      "bytes": 3903
+    }
+  ],
+  "work_start": {
+    "path": "repo_events/origin_agents/Copilot-Gm/intake/bcaed6f5a5e746bb8bc3b8e31e31413e.json",
+    "sha256": "87d72c9ee18426d77a96de56ea798d5ddee403ddad1471996b46cceef6fb5d82"
+  },
+  "handoff_notes": [],
+  "note_explanations": [],
+  "intake_handoff": {
+    "path": "repo_events/origin_agents/Copilot-Gm/intake_pairs/4d8849b4c73c4c2989738f795054d2c1/0-c2a6bdd37b8f420b81fcfac5b2f9ae09.json",
+    "sha256": "2e9b75ff45e63ee7b93a42f0c5dcb9812144eabc4e53a10362de2a8aa1341b0b"
+  },
+  "summary": "Copilot-Gm: origin_file_operations COMPLETED",
+  "target_mutated": false,
+  "log_mutated": true,
+  "log_path": "repo_events/origin_agents/Copilot-Gm/logs/35d8b9e47eb44c4f93002da6943d21fb.json",
+  "event_id": "35d8b9e47eb44c4f93002da6943d21fb",
+  "created_at": "2026-12-14T04:46:11.180372Z"
+}

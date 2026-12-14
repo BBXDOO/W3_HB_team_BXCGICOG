@@ -1,0 +1,49 @@
+{
+  "tool": "W3 repository tools support",
+  "owner": "Copilot-Gm",
+  "owner_status": "COMPLETED",
+  "owner_log": "repo_events/origin_agents/Copilot-Gm/logs/35d8b9e47eb44c4f93002da6943d21fb.json",
+  "checks": [
+    {
+      "check": "owner_receipt",
+      "path": "repo_events/origin_agents/Copilot-Gm/logs/35d8b9e47eb44c4f93002da6943d21fb.json",
+      "state": "EVIDENCED",
+      "sha256": "43ead2623fbd8139636667bac9773a782bc81a721da6b85ce96a655ef47a9d1d"
+    },
+    {
+      "check": "portable_path",
+      "path": "docs/guides/IGPO_TH.md",
+      "state": "EVIDENCED",
+      "notes": []
+    },
+    {
+      "check": "final_file_state",
+      "path": "docs/guides/IGPO_TH.md",
+      "state": "EVIDENCED",
+      "expected_sha256": "58b30fc28612e359f8cfb54d87892446fb95085421d4535e66fbe447fa0d9696",
+      "actual_sha256": "58b30fc28612e359f8cfb54d87892446fb95085421d4535e66fbe447fa0d9696"
+    }
+  ],
+  "findings": [],
+  "tools_used": [
+    {
+      "tool": "tools/check_portable_paths.py",
+      "function": "path_problems",
+      "path": "docs/guides/IGPO_TH.md",
+      "purpose": "inspect output path portability"
+    },
+    {
+      "tool": "tools/validate_metadata.py",
+      "function": "validate_file",
+      "path": "docs/guides/IGPO_TH.md",
+      "purpose": "check approval metadata"
+    }
+  ],
+  "owner_reason": null,
+  "resolved": true,
+  "next_steps": [],
+  "source_mutated": false,
+  "unknowns": [
+    "Checks verify recorded file outcomes, not all role semantics or external systems."
+  ]
+}
