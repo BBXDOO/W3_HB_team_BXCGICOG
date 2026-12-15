@@ -19,7 +19,7 @@ on:
         type: string
         required: true
       reply:
-        description: Reviewed reply to publish
+        description: Original agent message (forwarded verbatim)
         type: string
         required: true
       publish:
@@ -39,7 +39,7 @@ jobs:
     permissions:
       discussions: write
     steps:
-      - name: Relay the reviewed reply
+      - name: Relay the original message
         uses: actions/github-script@v7
         env:
           DISCUSSION: ${{ inputs.discussion }}
@@ -53,11 +53,11 @@ jobs:
             const { DISCUSSION, ORIGIN, SOURCE, REPLY, PUBLISH } = process.env;
             const number = Number(DISCUSSION);
             const source = SOURCE.trim();
-            const reply = REPLY.trim();
+            const reply = REPLY;
             if (!Number.isInteger(number) || number < 1 || number > 2147483647) {
               throw new Error('Supply a positive Discussion number.');
             }
-            if (!['Gemini', 'DeepSeek'].includes(ORIGIN) || !source || !reply) {
+            if (!['Gemini', 'DeepSeek'].includes(ORIGIN) || !source || !reply.trim()) {
               throw new Error('Supply a recognized origin, source reference, and reply.');
             }
             if (/[\r\n]/.test(source) || source.length > 300 || reply.length > 10000) {
@@ -79,10 +79,13 @@ jobs:
             const digest = createHash('sha256')
               .update(JSON.stringify([ORIGIN, source, reply])).digest('hex');
             const marker = '<!-- w3agent-relay:' + digest + ' -->';
+            const fenceLength = Math.max(3, ...(reply.match(/`+/g) || []).map(run => run.length + 1));
+            const fence = '`'.repeat(fenceLength);
+            const payload = fence + '\n' + reply + '\n' + fence;
             const body = [
-              '### ข้อเสนอจาก ' + ORIGIN + ' ส่งต่อโดย W3Agent',
+              '### ข้อความต้นฉบับจาก ' + ORIGIN + ' ส่งต่อโดย W3Agent',
               'อ้างอิงต้นทาง: ' + source,
-              reply,
+              payload,
               marker
             ].join('\n\n');
 
