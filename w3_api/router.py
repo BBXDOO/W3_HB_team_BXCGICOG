@@ -2,10 +2,18 @@
 
 from __future__ import annotations
 
+import json
+import os
+from hmac import compare_digest
+from urllib.error import HTTPError, URLError
+from urllib.request import Request, urlopen
+
 from datetime import datetime, timezone
 from uuid import uuid4
 
-from fastapi import APIRouter
+from fastapi import APIRouter, HTTPException, Security
+from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
+from pydantic import BaseModel, Field
 
 from core.runtime.process_layer import run_w3lgu_packet_process_layer
 from croll.cross_l_dispatcher import dispatch_workset
@@ -84,3 +92,77 @@ def cross_plan(req: W3CrossPlanRequest) -> W3CrossPlanResponse:
         enable_box_suggestion=req.include_box_suggestion,
     )
     return W3CrossPlanResponse(**plan)
+
+
+_DISCUSSION_RELAY_URL = (
+    "https://api.github.com/repos/BBXDOO/W3_HB_team_BXCGICOG/actions/workflows/"
+    "w3agent-discussion-relay.yml/dispatches"
+)
+_RELAY_ORIGINS = {
+    "Gemini": "W3_RELAY_GEMINI_TOKEN",
+    "DeepSeek": "W3_RELAY_DEEPSEEK_TOKEN",
+}
+_relay_bearer = HTTPBearer(auto_error=False)
+
+
+class W3DiscussionReply(BaseModel):
+    source: str = Field(min_length=1, max_length=300, pattern=r"^[a-zA-Z0-9][a-zA-Z0-9._:/-]*$")
+    reply: str = Field(min_length=1, max_length=10000)
+
+
+@router.post("/community/discussions/354/replies", status_code=202)
+def relay_discussion_reply(
+    message: W3DiscussionReply,
+    credentials: HTTPAuthorizationCredentials | None = Security(_relay_bearer),
+):
+    """Queue an authenticated origin's original message for W3Agent to post."""
+    if credentials is None:
+        raise HTTPException(status_code=401, detail="Origin token required.")
+    supplied_token = credentials.credentials.encode()
+    matching_origins = [
+        origin
+        for origin, env_name in _RELAY_ORIGINS.items()
+        if (token := os.getenv(env_name)) and compare_digest(token.encode(), supplied_token)
+    ]
+    if len(matching_origins) != 1:
+        raise HTTPException(status_code=401, detail="Invalid origin token.")
+    origin = matching_origins[0]
+    if not message.reply.strip() or "\x00" in message.reply:
+        raise HTTPException(status_code=422, detail="Reply must be nonblank and contain no NUL.")
+
+    github_token = os.getenv("W3_RELAY_GITHUB_TOKEN")
+    if not github_token:
+        raise HTTPException(status_code=503, detail="W3Agent dispatch is not configured.")
+    request = Request(
+        _DISCUSSION_RELAY_URL,
+        data=json.dumps({
+            "ref": "refactor/v0.2",
+            "inputs": {
+                "discussion": 354,
+                "origin": origin,
+                "source": message.source,
+                "reply": message.reply,
+                "publish": True,
+            },
+        }, ensure_ascii=False).encode(),
+        headers={
+            "Authorization": f"Bearer {github_token}",
+            "Accept": "application/vnd.github+json",
+            "Content-Type": "application/json",
+            "X-GitHub-Api-Version": "2026-03-10",
+        },
+        method="POST",
+    )
+    try:
+        with urlopen(request, timeout=10) as result:
+            dispatch = json.load(result) if result.status == 200 else {}
+    except (HTTPError, URLError, TimeoutError, ValueError) as exc:
+        raise HTTPException(status_code=502, detail="W3Agent dispatch could not be confirmed.") from exc
+
+    return {
+        "status": "queued",
+        "origin": origin,
+        "discussion": 354,
+        "source": message.source,
+        "run_url": dispatch.get("html_url"),
+    }
