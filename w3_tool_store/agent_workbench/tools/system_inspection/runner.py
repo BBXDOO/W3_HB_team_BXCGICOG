@@ -23,7 +23,12 @@ import xml.etree.ElementTree as ET
 from core.runtime.agents.origin_operations import atomic_write
 
 CATALOG = (
-    ('MPCP', 'protocol/mpcp/runtime/README.md', ('tests/test_mpcp_agent_sandbox.py', 'tests/test_mpcp_paper_runtime.py', 'tests/test_mpcp_condien_equipment.py')),
+    ('MPCP', 'protocol/mpcp/runtime/README.md', (
+        'tests/test_mpcp_agent_sandbox.py',
+        'tests/test_mpcp_paper_runtime.py',
+        'tests/test_mpcp_condien_equipment.py',
+        'w3_tool_store/agent_workbench/experiments/ep_signal_mpcp/test_probe.py',
+    )),
     ('E-CS', 'ecs/event_chain_system.py', ('tests/test_ecs_native_inspection.py', 'tests/test_event_chain.py')),
     ('W3Lgu', 'core/runtime/w3lgu_mfc_logic/psp2_mfc_logic.py', ('tests/test_w3lgu_mfc_logic.py', 'tests/test_w3lgu_operational.py')),
     ('Cross-X', 'cross_x/core.py', ('tests/test_cross_x_config.py',)),
