@@ -33,3 +33,11 @@
 - [File.void](../../protocol/Files.void/README.md) · [Modew Dynamic Capability Paper](../../protocol/mpcp/MODEW_DYNAMIC_CAPABILITY_PAPER/MODEW_DYNAMIC_CAPABILITY_PAPER.md)
 - [ผลทดลอง MPCP / EP_SIGNAL และคู่พาร์ทเนอร์](../../w3_tool_store/agent_workbench/experiments/ep_signal_mpcp/TEST_RESULTS.md)
 - [รายงาน AMS ของ System Inspection](../../system_observations/W3_SYSTEM_INSPECTION_20261217_TH.md)
+
+## สำรวจเพิ่มเติม — การเรียกช่วงกลับข้ามโพรเซส
+
+ลองบันทึกตัวแทนสัญญาณ 205 บิตพร้อมบริบทลง CondienStore ชั่วคราว แล้วให้ Python อีกโพรเซสโหลด snapshot revision 1 และอ่านผ่านขอบเขต Condien ของ MPCP โดยอนุญาตชั้น A และปิดชั้น B ผลคือเห็นเฉพาะ A และถอดกลับได้ตรงครบ 205 บิต รันชุดเกี่ยวข้องของ Condien, PX/W3DB, W3Lgu Operational และ EP_SIGNAL/Rytm ร่วมด้วยได้ 40 ผ่าน ทั้งหมดอยู่ในแซนด์บ็อกซ์และยังไม่ได้วัดต้นทุนค้น Histry จริง
+
+ข้อสังเกตสำหรับรอบถัดไปคือให้ตัวอ้างอิงชี้ revision ที่ระบุได้เมื่อความหมายของบริบทต้องคงเดิมข้ามรอบ และทดลองกรณีบริบทเปลี่ยนหลังบันทึกเพื่อวัดว่าควรอ่าน snapshot เดิมหรือจำแนกใหม่ ส่วน LRC2 มีจุดบันทึกตัวตนและเส้นทางเพื่อใช้อ้างอิงประวัติของเหตุการณ์ จุด checkpoint ใน MFC ที่อ่านเป็น preview แนวคิดด้านความต่อเนื่องของสัญญาณมีอธิบายใน Paper ของ EP_SIGNAL
+
+[CondienStore](../../src/core/condien_store.py) · [LRC2 MFC](../../core/runtime/w3lgu_mfc_logic/lrc2_mfc_logic.py) · [Continuity Memory Model](../../protocol/EP_SIGNAL/CONTINUITY_MEMORY_MODEL.md)
