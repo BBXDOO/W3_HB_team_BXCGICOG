@@ -1,0 +1,121 @@
+name: W3Agent Discussion Relay
+
+on:
+  workflow_dispatch:
+    inputs:
+      discussion:
+        description: Discussion number in this repository
+        type: number
+        required: true
+      origin:
+        description: Origin model that supplied the reply
+        type: choice
+        options:
+          - Gemini
+          - DeepSeek
+        required: true
+      source:
+        description: Reference to the original reply (no private chat URL)
+        type: string
+        required: true
+      reply:
+        description: Original agent message (forwarded verbatim)
+        type: string
+        required: true
+      publish:
+        description: Publish to GitHub Discussions
+        type: boolean
+        default: false
+
+permissions: {}
+
+concurrency:
+  group: w3agent-discussion-relay-${{ inputs.discussion }}
+  cancel-in-progress: false
+
+jobs:
+  relay:
+    runs-on: ubuntu-latest
+    permissions:
+      discussions: write
+    steps:
+      - name: Relay the original message
+        uses: actions/github-script@v7
+        env:
+          DISCUSSION: ${{ inputs.discussion }}
+          ORIGIN: ${{ inputs.origin }}
+          SOURCE: ${{ inputs.source }}
+          REPLY: ${{ inputs.reply }}
+          PUBLISH: ${{ inputs.publish }}
+        with:
+          script: |
+            const { createHash } = require('node:crypto');
+            const { DISCUSSION, ORIGIN, SOURCE, REPLY, PUBLISH } = process.env;
+            const number = Number(DISCUSSION);
+            const source = SOURCE.trim();
+            const reply = REPLY;
+            if (!Number.isInteger(number) || number < 1 || number > 2147483647) {
+              throw new Error('Supply a positive Discussion number.');
+            }
+            if (!['Gemini', 'DeepSeek'].includes(ORIGIN) || !source || !reply.trim()) {
+              throw new Error('Supply a recognized origin, source reference, and reply.');
+            }
+            if (/[\r\n]/.test(source) || source.length > 300 || reply.length > 10000) {
+              throw new Error('Supply a single-line reference and a reply up to 10,000 characters.');
+            }
+
+            const { owner, repo } = context.repo;
+            const query = `query($owner: String!, $repo: String!, $number: Int!, $cursor: String) {
+              repository(owner: $owner, name: $repo) {
+                discussion(number: $number) {
+                  id url locked
+                  comments(first: 100, after: $cursor) {
+                    nodes { body url author { login } }
+                    pageInfo { hasNextPage endCursor }
+                  }
+                }
+              }
+            }`;
+            const digest = createHash('sha256')
+              .update(JSON.stringify([ORIGIN, source, reply])).digest('hex');
+            const marker = '<!-- w3agent-relay:' + digest + ' -->';
+            const fenceLength = Math.max(3, ...(reply.match(/`+/g) || []).map(run => run.length + 1));
+            const fence = '`'.repeat(fenceLength);
+            const payload = fence + '\n' + reply + '\n' + fence;
+            const body = [
+              '### ข้อความต้นฉบับจาก ' + ORIGIN + ' ส่งต่อโดย W3Agent',
+              'อ้างอิงต้นทาง: ' + source,
+              payload,
+              marker
+            ].join('\n\n');
+
+            let cursor = null;
+            let discussion;
+            do {
+              const result = await github.graphql(query, { owner, repo, number, cursor });
+              discussion = result.repository?.discussion;
+              if (!discussion) throw new Error('Discussion not found in this repository.');
+              if (PUBLISH !== 'true') {
+                core.notice('Preview only: ' + discussion.url);
+                return;
+              }
+              if (discussion.locked) throw new Error('Discussion is locked.');
+              const prior = discussion.comments.nodes.find(comment =>
+                comment.author?.login === 'github-actions[bot]' && comment.body.endsWith(marker));
+              if (prior) {
+                core.notice('Already relayed: ' + prior.url);
+                return;
+              }
+              const page = discussion.comments.pageInfo;
+              cursor = page.hasNextPage ? page.endCursor : null;
+            } while (cursor);
+
+            const result = await github.graphql(
+              `mutation($id: ID!, $body: String!) {
+                addDiscussionComment(input: { discussionId: $id, body: $body }) {
+                  comment { url }
+                }
+              }`,
+              { id: discussion.id, body }
+            );
+            core.notice('Published: ' + result.addDiscussionComment.comment.url);
