@@ -1,0 +1,40 @@
+{
+  "accepted": true,
+  "checks": [
+    {
+      "name": "partner_verified_owner_receipt",
+      "passed": true
+    }
+  ],
+  "evidence": [
+    {
+      "path": "repo_events/origin_agents/Copilot-Gm/collaboration/W3-ORC-20261011-154461375823570241590561789597087101112-partner.json",
+      "sha256": "b8b017f3114b124bcb6c819c64d188b2e41ac40d38d65ceca1ad0a5467b780b8"
+    },
+    {
+      "path": "repo_events/origin_agents/Copilot-Gm/logs/b304192192a54ae1aaead5262d672f26.json",
+      "sha256": "4837fd6f2dea06dd4573169fc80101f29f3222b4a27720d925a56b2fd3bcfb38"
+    }
+  ],
+  "explanations": [],
+  "notes": [],
+  "parent": null,
+  "recipient": "Orchestration",
+  "reviewer": "Gemini",
+  "schema": "w3.paired_handoff/1",
+  "sender": "Copilot-Gm",
+  "sequence": 0,
+  "start": {
+    "evidence": [
+      {
+        "path": "repo_events/origin_agents/Copilot-Gm/intake/5fc24fad68a2496382a27c14519019d2.json",
+        "sha256": "c39848e3e487dcebff0efc8fd53a8e5098d7315e5b323ffae91f576933eef2fd"
+      },
+      {
+        "path": "repo_events/origin_agents/Copilot-Gm/intake_pairs/21ca84a2fb714f599d49efc9bfecd39c/0-83b6b15c2eef417bb0d4a3be32d97f15.json",
+        "sha256": "e3f4d33455fd71029e07901ab161645f0cde5ab823c2845143c3a3b2386c5ee7"
+      }
+    ],
+    "owner": "Copilot-Gm"
+  }
+}

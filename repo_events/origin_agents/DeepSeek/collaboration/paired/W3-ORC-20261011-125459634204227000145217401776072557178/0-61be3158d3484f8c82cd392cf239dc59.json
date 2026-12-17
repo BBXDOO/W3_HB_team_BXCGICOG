@@ -1,0 +1,40 @@
+{
+  "accepted": true,
+  "checks": [
+    {
+      "name": "partner_verified_owner_receipt",
+      "passed": true
+    }
+  ],
+  "evidence": [
+    {
+      "path": "repo_events/origin_agents/DeepSeek/collaboration/W3-ORC-20261011-125459634204227000145217401776072557178-partner.json",
+      "sha256": "645aa6341bb67e00f9f6a11f34195953f9983da2902bd23fd80997e307b5d22a"
+    },
+    {
+      "path": "repo_events/origin_agents/DeepSeek/logs/003a93b8ed324648b5ba8039c3c027e0.json",
+      "sha256": "0927841d89ac8711a7f3bc18349666896127dab627deb21d1537e0040a7503ec"
+    }
+  ],
+  "explanations": [],
+  "notes": [],
+  "parent": null,
+  "recipient": "Orchestration",
+  "reviewer": "Gemini",
+  "schema": "w3.paired_handoff/1",
+  "sender": "DeepSeek",
+  "sequence": 0,
+  "start": {
+    "evidence": [
+      {
+        "path": "repo_events/origin_agents/DeepSeek/intake/00cc74cde9f7496abd59c74a467b6e86.json",
+        "sha256": "62f736d2cd180f61dc34c6565211673d6bef7b80896d158b89ef408e94648cc7"
+      },
+      {
+        "path": "repo_events/origin_agents/DeepSeek/intake_pairs/00eef0a93f8240b7887394f2e5d1028c/0-ef8a5b950c9b455bb14ef26c1a62b380.json",
+        "sha256": "9d259d440cfa204e37af3b45be4c83f017a47cbf420ee58cd7e7bcc7077d9e3e"
+      }
+    ],
+    "owner": "DeepSeek"
+  }
+}

@@ -1,6 +1,6 @@
 {
   "interval_days": 15,
-  "next_due": "2026-12-16T16:46:33.427113Z",
+  "next_due": "2027-01-01T06:44:02.294427Z",
   "followups": [],
   "receipts": {
     "GH-issues-350-6891773093:d2e48e04d675bbf6f04d262b7064c220f02a568ad8d750eaf9de594e58a4f4e9": {
@@ -14,9 +14,9 @@
       "log": "repo_events/origin_agents/Copilot-Gm/logs/35d8b9e47eb44c4f93002da6943d21fb.json"
     }
   },
-  "last_review": "2026-12-01T16:46:33.427113Z",
+  "last_review": "2026-12-17T06:44:02.294427Z",
   "findings": [],
-  "last_log": "repo_events/origin_agents/Copilot-Gm/logs/a0eb8244c6d846f0bafff9f82f4835c6.json",
-  "last_report": "repo_events/origin_agents/Copilot-Gm/reports/6cf1b01fb23e4dc48576cb0c74ebee79.md",
+  "last_log": "repo_events/origin_agents/Copilot-Gm/logs/b304192192a54ae1aaead5262d672f26.json",
+  "last_report": "repo_events/origin_agents/Copilot-Gm/reports/cb8af155fc7d4d5991b93186938a3fc8.md",
   "review_findings": []
 }
