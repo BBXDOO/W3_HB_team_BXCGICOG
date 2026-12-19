@@ -1,6 +1,6 @@
 {
   "interval_days": 7,
-  "next_due": "2026-12-18T15:54:48.010944Z",
+  "next_due": "2026-12-26T05:48:29.700385Z",
   "followups": [
     {
       "request_id": "GH-issues-306-6027051219",
@@ -116,9 +116,9 @@
       "log": "repo_events/origin_agents/ChatGPT/logs/f52488ae0d0749679c96ffd72f74fcfc.json"
     }
   },
-  "last_review": "2026-12-11T15:54:48.010944Z",
+  "last_review": "2026-12-19T05:48:29.700385Z",
   "findings": [],
-  "last_log": "repo_events/origin_agents/ChatGPT/logs/feccd1376cd2435493ae1c7a8c86e423.json",
-  "last_report": "repo_events/origin_agents/ChatGPT/reports/8113a3b9f82d4cb1acbd9f981f669c44.md",
+  "last_log": "repo_events/origin_agents/ChatGPT/logs/ef5d2e8f22c74d4cbec39e0a33690483.json",
+  "last_report": "repo_events/origin_agents/ChatGPT/reports/6d91223a4d3048b4baece65964d7e700.md",
   "review_findings": []
 }
