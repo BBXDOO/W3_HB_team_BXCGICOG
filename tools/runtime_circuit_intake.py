@@ -130,6 +130,9 @@ def make_runtime(root, *, executors=None, verifiers=None):
         capability = agent.get('capability')
         if capability == 'system_inspection':
             checks = inspection_checks(agent)
+        elif capability == 'signal_roundtrip':
+            from core.runtime.agents.chatgpt_signal import signal_roundtrip_checks
+            checks = signal_roundtrip_checks(stage, result)
         elif capability == 'system_inspection_verified':
             checks = inspection_checks(agent['checked_agent_result'])
             checks.append({'name': 'gemini_verified', 'passed': agent.get('decision') == 'VERIFIED'})

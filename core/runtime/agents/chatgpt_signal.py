@@ -92,5 +92,59 @@ def compare_signal_routes(task, context, payload):
         if not passed:
             return {**result, "status": "FAILED", "summary": "A route returned different bits."}
         if sum(receipt["status"] == "PASS" for receipt in receipts) == 2:
-            return {**result, "status": "COMPLETED", "summary": "Two routes reproduced the input exactly."}
+            return {**result, "status": "COMPLETED", "review": False,
+                    "summary": "Two routes reproduced the input exactly."}
     return {**result, "summary": "Fewer than two usable routes were available."}
+
+
+def signal_roundtrip_checks(stage, result):
+    """Check the saved result against the planned input without rerunning it."""
+    payload = stage["request"].get("payload", {})
+    agent = result["agent_result"]
+    bits = payload.get("bits")
+    excluded = payload.get("excluded_routes", [])
+    if (
+        stage["task"] != "design"
+        or stage["module"] != "ChatGPT"
+        or payload.get("operation") != "signal_roundtrip"
+        or not isinstance(bits, str)
+        or not 1 <= len(bits) <= 65536
+        or set(bits) - {"0", "1"}
+        or not isinstance(excluded, list)
+        or any(not isinstance(route, str) or route not in ROUTES for route in excluded)
+    ):
+        return [{"name": "signal_request", "passed": False}]
+
+    expected = sha256(bits.encode("ascii")).hexdigest()
+    candidates = [route for route in ROUTES if route not in excluded]
+    receipts = agent.get("receipts")
+    if not isinstance(receipts, list) or any(not isinstance(item, dict) for item in receipts):
+        return [{"name": "signal_receipts", "passed": False}]
+    visited = [item.get("route") for item in receipts]
+    passed = [item for item in receipts if item.get("status") == "PASS"]
+    return [
+        {"name": "signal_result_identity", "passed": (
+            result.get("module") == agent.get("module") == "ChatGPT"
+            and result.get("task") == agent.get("task") == "design"
+            and result.get("status") == agent.get("status") == "COMPLETED"
+            and bool(result.get("trace_id"))
+            and result.get("trace_id") == agent.get("trace_id")
+        )},
+        {"name": "signal_input_matches_request", "passed": (
+            agent.get("input_sha256") == expected and agent.get("input_bits") == len(bits)
+        )},
+        {"name": "signal_routes_match_plan", "passed": (
+            agent.get("plan") == {
+                "goal": "exact_binary_roundtrip", "candidates": candidates, "excluded": excluded,
+            }
+            and visited == candidates[:len(visited)]
+            and all(item.get("source") == ROUTES[item["route"]][0] for item in receipts)
+            and all(item.get("status") in ("PASS", "UNAVAILABLE") for item in receipts)
+        )},
+        {"name": "two_exact_signal_roundtrips", "passed": (
+            len(passed) == 2
+            and receipts[-1]["status"] == "PASS"
+            and all(item.get("output_sha256") == expected for item in passed)
+            and all(item.get("state") == "RELEASED" for item in passed if item.get("route") == "file_void")
+        )},
+    ]

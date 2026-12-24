@@ -102,3 +102,11 @@ ChatGPT Module ทำหน้าที่เป็น “ผู้ออกแ�
 - ใส่ `"excluded_routes": ["ep_signal"]` เพื่อจำลองการงดเส้นทาง EP_SIGNAL โดยตรง โมดูลจะเลือก Rytm คู่กับ File.void ซึ่งทำหน้าที่อ้างอิงบิตดิบ หากงดทั้งสองเส้นทางสัญญาณ ให้ระบุทั้ง `ep_signal` และ `rytm`
 - ผลรายเส้นทางอยู่ใน `agent_result.receipts` พร้อมพาธโค้ดและ SHA-256 ของผลที่แปลงกลับ หากตรวจได้ไม่ครบสองเส้นทาง โมดูลส่ง `REVIEW_REQUIRED` หากบิตต่างจากต้นทาง ส่ง `FAILED`
 - การเลือกเส้นทางรอบนี้ทำตามกติกาสำหรับโจทย์ `signal_roundtrip` โดยเฉพาะ รองรับชุดบิตสังเคราะห์ขนาด 1 ถึง 65,536 บิต
+
+สำหรับใบงานจริง ให้ใช้ `request_type: runtime_circuit` และวางขั้นนี้ในบล็อก `w3-circuit` ของใบงาน
+
+```json
+{"stages":[{"task":"design","module":"ChatGPT","request":{"payload":{"operation":"signal_roundtrip","bits":"000010111","excluded_routes":["ep_signal"]}}}]}
+```
+
+Orchestration เก็บใบส่ง ผล และหลักฐานตรวจใน `repo_events/runtime_circuit/` ตัวตรวจเปรียบเทียบหลักฐานกับบิตที่ระบุในใบงานโดยไม่รันโมดูลซ้ำ เมื่อใบงานกำหนด `final_signoff_required: true` ผลที่ผ่านจะรอตรวจรับผ่าน Human Callback ตามวงจรเดิม

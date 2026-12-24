@@ -34,3 +34,47 @@ def test_chatgpt_selects_and_runs_signal_workers(monkeypatch, excluded, routes, 
         assert receipt["output_sha256"] == agent["input_sha256"]
     if "file_void" in routes:
         assert agent["receipts"][-1]["state"] == "RELEASED"
+
+
+@pytest.mark.parametrize("tamper", [False, True])
+def test_signal_request_reaches_human_gate_and_reuses_result(monkeypatch, tmp_path, tamper):
+    import json
+
+    from tests.test_runtime_circuit_intake import configure
+    from tools import request_cycle
+
+    configure(monkeypatch, tmp_path)
+    request = tmp_path / "requests/RQ-SIGNAL-ROUNDTRIP.md"
+    request.parent.mkdir()
+    stage = {"task": "design", "module": "ChatGPT", "request": {"payload": {
+        "operation": "signal_roundtrip", "bits": "000010111", "excluded_routes": ["ep_signal"],
+    }}}
+    request.write_text(
+        "---\nrequest_id: RQ-SIGNAL-ROUNDTRIP\nrequest_type: runtime_circuit\n"
+        "task_keyword: design\ntarget_module: ChatGPT\nrequester: BBX19\n"
+        "final_signoff_required: true\n---\n\n```w3-circuit\n"
+        + json.dumps({"stages": [stage]}) + "\n```\n",
+        encoding="utf-8",
+    )
+
+    outcome = request_cycle.process(request)["runtime_result"]
+    assert outcome["status"] == "WAITING_HUMAN"
+    assert outcome["callback_path"]
+    task = json.loads((tmp_path / outcome["orchestration_evidence"]).read_text())
+    state = task["runtime_circuit"]
+    assert state["verified"]
+    assert [r["route"] for r in outcome["agent_result"]["receipts"]] == ["rytm", "file_void"]
+    circuit = make_runtime(tmp_path)
+    if tamper:
+        result_path = tmp_path / state["result_ref"]
+        result = json.loads(result_path.read_text())
+        result["agent_result"]["receipts"][0]["output_sha256"] = "incorrect"
+        result_path.write_text(json.dumps(result))
+        with pytest.raises(ValueError, match="postcondition not verified"):
+            circuit.review_stage(task, state["stages"][0], human="BBX19", evidence="sandbox fixture")
+        assert task["status"] == "WAITING_HUMAN"
+    else:
+        circuit.review_stage(task, state["stages"][0], human="BBX19", evidence="sandbox fixture")
+        closed = request_cycle.process(request)
+        assert closed["closed"] and closed["runtime_result"]["status"] == "COMPLETED"
+        assert len(closed["runtime_result"]["stage_results"]) == 1
