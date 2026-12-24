@@ -8,6 +8,7 @@ from uuid import uuid4
 from core.runtime.agents.origin_operations import OriginFiles, ORIGINS, atomic_write
 from core.runtime.agents import get_agent
 from tools.check_portable_paths import path_problems, case_collisions
+from tools.github_discussion_catalog import category_adapter
 from tools.validate_metadata import validate_file
 from workflows.support_catalog import Adapter, SupportCatalog, FlowCatalog, tool_inventory
 
@@ -38,6 +39,7 @@ def default_catalog(root, *, authority_context=None):
     # Authority supplied by host only. A request cannot widen an Origin's scope.
     authority['repo_root'] = str(root)
     catalog = SupportCatalog()
+    catalog.register(category_adapter())
     def diagnostic(capability, context):
         paths = context['request'].get('paths')
         if not isinstance(paths, list) or not paths or any(not isinstance(p, str) or not p for p in paths):

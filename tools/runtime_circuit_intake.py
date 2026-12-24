@@ -179,7 +179,8 @@ def run_request(*, request, repo_root, target_module=None, executors=None, verif
         if 'runtime_circuit' not in task and (task['status'] != 'RECEIVED' or task['evidence'] or task.get('destination')):
             raise ValueError('uninitialized task has activity; explicit reconciliation required')
     if task is not None and 'runtime_circuit' in task:
-        circuit.continue_work(task)
+        if task['status'] != 'RETURNED':
+            circuit.continue_work(task)
     else:
         spec = parse_spec(request)
         # Fully validate every requested route before input snapshots or execution.

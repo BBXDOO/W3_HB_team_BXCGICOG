@@ -135,6 +135,12 @@
         ]
       },
       {
+        "path": "full_moon_analysis/W3_GROUP_C_PLATFORM_INVENTORY_20261224_TH.md",
+        "operations": [
+          "read"
+        ]
+      },
+      {
         "path": "tests",
         "operations": [
           "read",
