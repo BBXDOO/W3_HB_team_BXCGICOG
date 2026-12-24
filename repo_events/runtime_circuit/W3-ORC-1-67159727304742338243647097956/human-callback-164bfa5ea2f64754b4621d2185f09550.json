@@ -1,0 +1,97 @@
+{
+  "schema": "w3.callback_receipt/1",
+  "callback_id": "5bbaacfca426a5ea99b15edd8374fb0d3eeb7ac35343c9faa2366a1620612216",
+  "callback": {
+    "schema": "w3.human_callback/1",
+    "request_id": "RQ-W3-GROUP-A-SUMMARY-20261224-001",
+    "binding": {
+      "task_id": "W3-ORC-1-67159727304742338243647097956",
+      "request_sha256": "7cceb813163658250fe095c17eee15476c4e37148b9451513febbbe7e213b423",
+      "stage_index": 0,
+      "stage_sha256": "d7b4a13cf67c1f5fc01d23ca7a0fc28a67489c0fa3e2e267718f3af1146aa1ba",
+      "result_sha256": "88868f8117136ab91a7e87849d69871afcf3656a8f63ad4e1e576ae796685fd4",
+      "intent_id": "BBEX-3f6fbf5af653"
+    },
+    "kind": "DECISION",
+    "decision": "APPROVE",
+    "reason": "รับผลรายงานครับ",
+    "annotations": [
+      "รับรายงานสรุปผลตรวจกลุ่ม A รายเคส"
+    ],
+    "evidence": []
+  },
+  "authority": {
+    "authority": "BBX19",
+    "authority_class": "CREATOR_ORIGIN",
+    "verified": true,
+    "verified_by": "BBX19",
+    "delegation_evidence": null
+  },
+  "host_evidence": "https://github.com/BBXDOO/W3_HB_team_BXCGICOG/actions/runs/51520731070",
+  "intent_id": "BBEX-3f6fbf5af653",
+  "response": {
+    "contract_version": "1.0",
+    "status": "COMPLETED",
+    "module": "BBX19",
+    "task": "RQ-W3-GROUP-A-SUMMARY-20261224-001",
+    "action": "human_decision_recorded",
+    "decision": "APPROVE",
+    "decision_state": "FINAL_DECISION_RECORDED",
+    "summary": "BBX19 recorded APPROVE for 'RQ-W3-GROUP-A-SUMMARY-20261224-001'. No downstream action was executed.",
+    "reason": "รับผลรายงานครับ",
+    "decision_record": {
+      "record_type": "w3.human_decision",
+      "decision_id": "BBX19-2905d2c1f942",
+      "decision": "APPROVE",
+      "decided_by": "BBX19",
+      "task": "RQ-W3-GROUP-A-SUMMARY-20261224-001",
+      "target": "W3-ORC-1-67159727304742338243647097956:stage:0",
+      "reason": "รับผลรายงานครับ",
+      "evidence": [
+        "https://github.com/BBXDOO/W3_HB_team_BXCGICOG/actions/runs/51520731070"
+      ],
+      "annotations": [
+        "รับรายงานสรุปผลตรวจกลุ่ม A รายเคส"
+      ],
+      "trace_id": "",
+      "intent_link": {
+        "intent_id": "BBEX-3f6fbf5af653",
+        "record_type": "w3.intent_record",
+        "state": "READY_FOR_ACTION",
+        "alignment_state": "OBSERVE",
+        "source_module": "BBEX-Core",
+        "override_applied": false
+      },
+      "authority_context": {
+        "authority_class": "CREATOR_ORIGIN",
+        "authority": "BBX19",
+        "verified_by": "BBX19"
+      },
+      "recorded_at": "2026-12-24T05:47:47.534532Z"
+    },
+    "intent_link": {
+      "intent_id": "BBEX-3f6fbf5af653",
+      "record_type": "w3.intent_record",
+      "state": "READY_FOR_ACTION",
+      "alignment_state": "OBSERVE",
+      "source_module": "BBEX-Core",
+      "override_applied": false
+    },
+    "artifacts": [
+      {
+        "kind": "w3.human_decision.inline",
+        "id": "BBX19-2905d2c1f942"
+      }
+    ],
+    "mutated": false,
+    "traceable": true,
+    "review": false,
+    "execution": {
+      "allowed": true,
+      "performed": false,
+      "reason": "This adapter records authority; the authorized runtime performs the action."
+    }
+  },
+  "before_status": "WAITING_HUMAN",
+  "recorded_at": "2026-12-24T05:47:47.534566Z"
+}
