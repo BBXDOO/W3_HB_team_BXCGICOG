@@ -1,12 +1,12 @@
 # รายงาน RQ-W3-GROUP-A-SUMMARY-20261224-001
 
-- สถานะ: `WAITING_HUMAN`
+- สถานะ: `COMPLETED`
 - [ใบงานต้นทาง](../RQ-W3-GROUP-A-SUMMARY-20261224-001.md)
 - [ผลแบบ JSON](RQ-W3-GROUP-A-SUMMARY-20261224-001_RESULT.json)
 
 ## ผลที่บันทึกไว้
 
-Request RQ-W3-GROUP-A-SUMMARY-20261224-001: WAITING_HUMAN; 1 executor result(s), 1 file artifact(s).
+Request RQ-W3-GROUP-A-SUMMARY-20261224-001: COMPLETED; 1 executor result(s), 1 file artifact(s).
 
 ## ผลงานและหลักฐาน
 
@@ -19,7 +19,6 @@ Request RQ-W3-GROUP-A-SUMMARY-20261224-001: WAITING_HUMAN; 1 executor result(s),
 
 ### ตอบกลับรายงาน
 
-สถานะ `WAITING_HUMAN` — ตอบโดยอ้างอิงใบงาน `RQ-W3-GROUP-A-SUMMARY-20261224-001`
+วงจรนี้จบที่ `COMPLETED` แล้ว ไม่ต้องตรวจรับซ้ำ
 
-- [📝 เปิดฟอร์มตอบรายงานนี้](../../BBEX-Core/private/callback/responses/W3-ORC-1-67159727304742338243647097956-c1959e8b30d6.json)
 - [📑 วิธีตอบและความหมายของคำตอบ](../../BBEX-Core/private/callback/README.md)

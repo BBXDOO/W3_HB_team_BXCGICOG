@@ -62,8 +62,9 @@
       },
       "callbacks": {
         "5bbaacfca426a5ea99b15edd8374fb0d3eeb7ac35343c9faa2366a1620612216": {
-          "state": "PENDING",
-          "receipt": "repo_events/runtime_circuit/W3-ORC-1-67159727304742338243647097956/human-callback-164bfa5ea2f64754b4621d2185f09550.json"
+          "state": "APPLIED",
+          "receipt": "repo_events/runtime_circuit/W3-ORC-1-67159727304742338243647097956/human-callback-164bfa5ea2f64754b4621d2185f09550.json",
+          "after_status": "COMPLETED"
         }
       },
       "response_path": "BBEX-Core/private/callback/responses/W3-ORC-1-67159727304742338243647097956-c1959e8b30d6.json"
@@ -71,8 +72,8 @@
   },
   "source_id": "RQ-W3-GROUP-A-SUMMARY-20261224-001",
   "created_at": "2026-12-24T05:43:53.338420Z",
-  "updated_at": "2026-12-24T05:43:53.387024Z",
-  "status": "WAITING_HUMAN",
+  "updated_at": "2026-12-24T05:47:49.570320Z",
+  "status": "COMPLETED",
   "destination": {
     "module": "Copilot-Gm",
     "task": "governance"
@@ -135,6 +136,18 @@
       "event": "WAITING_HUMAN",
       "actor": "Orchestration",
       "detail": "human review of verified stage"
+    },
+    {
+      "at": "2026-12-24T05:47:49.569300Z",
+      "event": "VERIFYING",
+      "actor": "trusted-verifier",
+      "detail": "reviewed stage postcondition verified"
+    },
+    {
+      "at": "2026-12-24T05:47:49.570320Z",
+      "event": "COMPLETED",
+      "actor": "Orchestration",
+      "detail": "all explicit stages verified"
     }
   ],
   "evidence": [
@@ -162,14 +175,33 @@
       "at": "2026-12-24T05:43:53.386118Z",
       "ref": "repo_events/runtime_circuit/W3-ORC-1-67159727304742338243647097956/verification-e84aa5112d884b7f8ad1fd174009e294.json",
       "actor": "trusted-verifier"
+    },
+    {
+      "at": "2026-12-24T05:47:49.569300Z",
+      "ref": "repo_events/runtime_circuit/W3-ORC-1-67159727304742338243647097956/verification-462167b124414f85bb2741265e073418.json",
+      "actor": "trusted-verifier"
+    },
+    {
+      "at": "2026-12-24T05:47:49.569325Z",
+      "actor": "BBX19",
+      "ref": "repo_events/runtime_circuit/W3-ORC-1-67159727304742338243647097956/human-callback-164bfa5ea2f64754b4621d2185f09550.json"
+    },
+    {
+      "at": "2026-12-24T05:47:49.571187Z",
+      "actor": "human-callback",
+      "ref": "repo_events/runtime_circuit/W3-ORC-1-67159727304742338243647097956/human-callback-164bfa5ea2f64754b4621d2185f09550.json"
     }
   ],
   "blocker": null,
   "support": [],
   "human_review_required": true,
-  "human_approval": null,
+  "human_approval": {
+    "human": "BBX19",
+    "evidence": "repo_events/runtime_circuit/W3-ORC-1-67159727304742338243647097956/human-callback-164bfa5ea2f64754b4621d2185f09550.json",
+    "at": "2026-12-24T05:47:49.569322Z"
+  },
   "mutated": true,
-  "completed_at": null,
+  "completed_at": "2026-12-24T05:47:49.570320Z",
   "runtime_circuit": {
     "version": 1,
     "stages": [

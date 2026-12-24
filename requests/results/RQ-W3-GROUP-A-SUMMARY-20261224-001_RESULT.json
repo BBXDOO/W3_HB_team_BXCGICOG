@@ -9,10 +9,10 @@
   "substitution": false,
   "task_keyword": "governance",
   "runtime_result": {
-    "status": "WAITING_HUMAN",
+    "status": "COMPLETED",
     "task": "runtime_circuit",
     "module": "Copilot-Gm",
-    "output": "Request RQ-W3-GROUP-A-SUMMARY-20261224-001: WAITING_HUMAN; 1 executor result(s), 1 file artifact(s).",
+    "output": "Request RQ-W3-GROUP-A-SUMMARY-20261224-001: COMPLETED; 1 executor result(s), 1 file artifact(s).",
     "agent_result": {
       "contract_version": "1.0",
       "module": "Copilot-Gm",
@@ -87,13 +87,13 @@
     ],
     "mutated": true,
     "orchestration_evidence": "repo_events/runtime_circuit/tasks/W3-ORC-1-67159727304742338243647097956.json",
-    "review": true,
-    "closed": false,
-    "callback_path": "BBEX-Core/private/callback/responses/W3-ORC-1-67159727304742338243647097956-c1959e8b30d6.json",
+    "review": false,
+    "closed": true,
+    "callback_path": null,
     "intent_id": "BBEX-3f6fbf5af653",
     "trace_id": "3a08ad908b7f4126bef1143f0a2d261d",
-    "time": "2026-12-24T05:43:53Z",
-    "circuit_revision": "ea8f6834abbca9b0827b060bb14659c9ee8b52884d366a63c48171c82c4c29b3"
+    "time": "2026-12-24T05:47:49Z",
+    "circuit_revision": "e7e5e690e3698a252458f96787388146724c1109bc9d4d27c4746a729ceef886"
   },
   "artifact_paths": [
     {
@@ -106,16 +106,16 @@
   "artifact_sha256": null,
   "gemini_validation_event": null,
   "orchestration_evidence": "repo_events/runtime_circuit/tasks/W3-ORC-1-67159727304742338243647097956.json",
-  "callback_path": "BBEX-Core/private/callback/responses/W3-ORC-1-67159727304742338243647097956-c1959e8b30d6.json",
+  "callback_path": null,
   "intent_id": "BBEX-3f6fbf5af653",
   "checkin": {
     "doc_id": "CID_@R000A2",
-    "entry_no": 5,
+    "entry_no": 1,
     "path": "logs/check-in/CID_@R000A2.md"
   },
   "request_log": "logs/request_cycle/RQ-W3-GROUP-A-SUMMARY-20261224-001.md",
   "final_signoff_required": true,
-  "closed": false,
+  "closed": true,
   "mutated": true,
   "review": true,
   "report_path": "requests/results/RQ-W3-GROUP-A-SUMMARY-20261224-001_REPORT.md",

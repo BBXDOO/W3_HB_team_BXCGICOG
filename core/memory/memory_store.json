@@ -1961,6 +1961,20 @@
         "review_required"
       ],
       "score": 1
+    },
+    {
+      "id": "d627761f-f58f-4026-ac25-a1fdd255040f",
+      "timestamp": "2026-12-24T05:47:49.576292Z",
+      "type": "runtime_result",
+      "source": "Copilot-Gm",
+      "topic": "governance",
+      "content": "{\"agent_result\": {\"artifacts\": [{\"kind\": \"w3.inspection.cases.markdown\", \"path\": \"system_observations/W3_SYSTEM_INSPECTION_a5afce18c1584ae99b8200312be5024b_CASES_TH.md\", \"sha256\": \"77e24cf18818dcb3d6f81477d21f625ceb9216f15904b88e8639f923d8799abe\"}], \"capability\": \"inspection_case_summary\", \"contract_version\": \"1.0\", \"module\": \"Copilot-Gm\", \"mutated\": true, \"review\": false, \"status\": \"COMPLETED\", \"summary\": \"สร้างรายงานรายเคสภาษาไทยจากหลักฐานที่ Gemini ตรวจแล้ว\", \"task\": \"governance\", \"traceable\": true}, \"artifacts\": [{\"kind\": \"w3.inspection.cases.markdown\", \"path\": \"system_observations/W3_SYSTEM_INSPECTION_a5afce18c1584ae99b8200312be5024b_CASES_TH.md\", \"sha256\": \"77e24cf18818dcb3d6f81477d21f625ceb9216f15904b88e8639f923d8799abe\"}], \"callback_path\": null, \"circuit_revision\": \"e7e5e690e3698a252458f96787388146724c1109bc9d4d27c4746a729ceef886\", \"closed\": true, \"intent_id\": \"BBEX-3f6fbf5af653\", \"module\": \"Copilot-Gm\", \"mutated\": true, \"orchestration_evidence\": \"repo_events/runtime_circuit/tasks/W3-ORC-1-67159727304742338243647097956.json\", \"output\": \"Request RQ-W3-GROUP-A-SUMMARY-20261224-001: COMPLETED; 1 executor result(s), 1 file artifact(s).\", \"review\": false, \"stage_results\": [{\"agent_result\": {\"artifacts\": [{\"kind\": \"w3.inspection.cases.markdown\", \"path\": \"system_observations/W3_SYSTEM_INSPECTION_a5afce18c1584ae99b8200312be5024b_CASES_TH.md\", \"sha256\": \"77e24cf18818dcb3d6f81477d21f625ceb9216f15904b88e8639f923d8799abe\"}], \"capability\": \"inspection_case_summary\", \"contract_version\": \"1.0\", \"module\": \"Copilot-Gm\", \"mutated\": true, \"review\": false, \"status\": \"COMPLETED\", \"summary\": \"สร้างรายงานรายเคสภาษาไทยจากหลักฐานที่ Gemini ตรวจแล้ว\", \"task\": \"governance\", \"traceable\": true}, \"artifacts\": [{\"kind\": \"w3.inspection.cases.markdown\", \"path\": \"system_observations/W3_SYSTEM_INSPECTION_a5afce18c1584ae99b8200312be5024b_CASES_TH.md\", \"sha256\": \"77e24cf18818dcb3d6f81477d21f625ceb9216f15904b88e8639f923d8799abe\"}], \"latency_ms\": 25, \"module\": \"Copilot-Gm\", \"output\": \"สร้างรายงานรายเคสภาษาไทยจากหลักฐานที่ Gemini ตรวจแล้ว\", \"result_validation\": {\"blocking_status\": null, \"identity_missing_fields\": [], \"invalid_fields\": [], \"missing_fields\": [], \"module\": \"Copilot-Gm\", \"mutated\": true, \"review\": false, \"status\": \"valid\", \"traceable\": true}, \"status\": \"COMPLETED\", \"task\": \"governance\", \"time\": \"2026-12-24T05:43:53Z\", \"trace_id\": \"3a08ad908b7f4126bef1143f0a2d261d\"}], \"status\": \"COMPLETED\", \"task\": \"runtime_circuit\", \"time\": \"2026-12-24T05:47:49Z\", \"trace_id\": \"3a08ad908b7f4126bef1143f0a2d261d\"}",
+      "tags": [
+        "runtime",
+        "request_cycle",
+        "completed"
+      ],
+      "score": 5
     }
   ],
   "runtime": {
