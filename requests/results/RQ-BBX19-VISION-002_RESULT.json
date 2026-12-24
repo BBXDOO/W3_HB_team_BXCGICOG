@@ -14,8 +14,8 @@
     "module": "BBX19",
     "error": "reconcile prior side effects before another action",
     "artifacts": [],
-    "time": "2026-12-24T05:43:53Z",
-    "trace_id": "61f628b3432c4945b8c0a01e9bf2332e",
+    "time": "2026-12-24T05:45:24Z",
+    "trace_id": "526747f5aeb6483b89f795e1cf606844",
     "reconciliation_required": true,
     "preserved_result": {
       "reported_result": null
