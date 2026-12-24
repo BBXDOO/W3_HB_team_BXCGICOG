@@ -8,11 +8,11 @@
 - preferred route: `ChatGPT`
 - substitution: `false`
 - task: `design`
-- status: `WAITING_HUMAN`
+- status: `COMPLETED`
 - trace_id: `a5ac8a442159448c97129c3bcd2384a4`
 - result: `requests/results/RQ-CHATGPT-SIGNAL-ROUNDTRIP-20261224-001_RESULT.json`
 - final_signoff_required: `true`
-- closed: `false`
+- closed: `true`
 
 <!-- w3-human-response-links -->
 
@@ -20,7 +20,6 @@
 
 ### ตอบกลับรายงาน
 
-สถานะ `WAITING_HUMAN` — ตอบโดยอ้างอิงใบงาน `RQ-CHATGPT-SIGNAL-ROUNDTRIP-20261224-001`
+วงจรนี้จบที่ `COMPLETED` แล้ว ไม่ต้องตรวจรับซ้ำ
 
-- [📝 เปิดฟอร์มตอบรายงานนี้](../BBEX-Core/private/callback/responses/W3-ORC-1-29484706792779613381829596885-4304c77510e5.json)
 - [📑 วิธีตอบและความหมายของคำตอบ](../BBEX-Core/private/callback/README.md)
