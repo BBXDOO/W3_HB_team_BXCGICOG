@@ -60,7 +60,12 @@
           "reason": "BBEX perceives and preserves intent; BBX19 owns contextual decision and action."
         }
       },
-      "callbacks": {},
+      "callbacks": {
+        "b39662f440ac7beeacdb3d02015bdfdd16ba7d7e7bfdf9390818a71212389e24": {
+          "state": "PENDING",
+          "receipt": "repo_events/runtime_circuit/W3-ORC-1-50590133646452485480276521606/human-callback-57900a837e47446496f7e86a56b8a47c.json"
+        }
+      },
       "response_path": "BBEX-Core/private/callback/responses/W3-ORC-1-50590133646452485480276521606-eb441187abfc.json"
     }
   },

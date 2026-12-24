@@ -1,0 +1,97 @@
+{
+  "schema": "w3.callback_receipt/1",
+  "callback_id": "b39662f440ac7beeacdb3d02015bdfdd16ba7d7e7bfdf9390818a71212389e24",
+  "callback": {
+    "schema": "w3.human_callback/1",
+    "request_id": "RQ-W3-SYSTEM-INSPECTION-A-20261224-001",
+    "binding": {
+      "task_id": "W3-ORC-1-50590133646452485480276521606",
+      "request_sha256": "7b0fc689f14db10f21902405b38db6b99e16ebacf6b7b1e5a8ef102739d78bc8",
+      "stage_index": 1,
+      "stage_sha256": "daddc9f69e60765f3e238e13ce51037817d3b7fd6eaffb83cebb180203b99a06",
+      "result_sha256": "fe4186dc5a7acc7833a343b525fdfdabdac6e51ea2d9170c9d1f4cdc2966160d",
+      "intent_id": "BBEX-d93d96475625"
+    },
+    "kind": "DECISION",
+    "decision": "APPROVE",
+    "reason": "ตรวจผลแล้ว รับผล System Inspection รอบนี้",
+    "annotations": [
+      "รับผลการตรวจ 7 ระบบในรอบนี้"
+    ],
+    "evidence": []
+  },
+  "authority": {
+    "authority": "BBX19",
+    "authority_class": "CREATOR_ORIGIN",
+    "verified": true,
+    "verified_by": "BBX19",
+    "delegation_evidence": null
+  },
+  "host_evidence": "https://github.com/BBXDOO/W3_HB_team_BXCGICOG/actions/runs/51518311930",
+  "intent_id": "BBEX-d93d96475625",
+  "response": {
+    "contract_version": "1.0",
+    "status": "COMPLETED",
+    "module": "BBX19",
+    "task": "RQ-W3-SYSTEM-INSPECTION-A-20261224-001",
+    "action": "human_decision_recorded",
+    "decision": "APPROVE",
+    "decision_state": "FINAL_DECISION_RECORDED",
+    "summary": "BBX19 recorded APPROVE for 'RQ-W3-SYSTEM-INSPECTION-A-20261224-001'. No downstream action was executed.",
+    "reason": "ตรวจผลแล้ว รับผล System Inspection รอบนี้",
+    "decision_record": {
+      "record_type": "w3.human_decision",
+      "decision_id": "BBX19-a196a368e551",
+      "decision": "APPROVE",
+      "decided_by": "BBX19",
+      "task": "RQ-W3-SYSTEM-INSPECTION-A-20261224-001",
+      "target": "W3-ORC-1-50590133646452485480276521606:stage:1",
+      "reason": "ตรวจผลแล้ว รับผล System Inspection รอบนี้",
+      "evidence": [
+        "https://github.com/BBXDOO/W3_HB_team_BXCGICOG/actions/runs/51518311930"
+      ],
+      "annotations": [
+        "รับผลการตรวจ 7 ระบบในรอบนี้"
+      ],
+      "trace_id": "",
+      "intent_link": {
+        "intent_id": "BBEX-d93d96475625",
+        "record_type": "w3.intent_record",
+        "state": "READY_FOR_ACTION",
+        "alignment_state": "OBSERVE",
+        "source_module": "BBEX-Core",
+        "override_applied": false
+      },
+      "authority_context": {
+        "authority_class": "CREATOR_ORIGIN",
+        "authority": "BBX19",
+        "verified_by": "BBX19"
+      },
+      "recorded_at": "2026-12-24T05:31:09.757964Z"
+    },
+    "intent_link": {
+      "intent_id": "BBEX-d93d96475625",
+      "record_type": "w3.intent_record",
+      "state": "READY_FOR_ACTION",
+      "alignment_state": "OBSERVE",
+      "source_module": "BBEX-Core",
+      "override_applied": false
+    },
+    "artifacts": [
+      {
+        "kind": "w3.human_decision.inline",
+        "id": "BBX19-a196a368e551"
+      }
+    ],
+    "mutated": false,
+    "traceable": true,
+    "review": false,
+    "execution": {
+      "allowed": true,
+      "performed": false,
+      "reason": "This adapter records authority; the authorized runtime performs the action."
+    }
+  },
+  "before_status": "WAITING_HUMAN",
+  "recorded_at": "2026-12-24T05:31:09.757998Z"
+}
