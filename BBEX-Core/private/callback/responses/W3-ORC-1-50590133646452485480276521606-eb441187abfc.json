@@ -10,8 +10,8 @@
     "intent_id": "BBEX-d93d96475625"
   },
   "kind": "DECISION",
-  "decision": "",
-  "reason": "",
+  "decision": "APPROV",
+  "reason": "ตรวจผลแล้ว รับผล System Inspection รอบนี้",
   "annotations": [],
   "evidence": []
 }
