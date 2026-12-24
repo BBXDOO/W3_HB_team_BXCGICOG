@@ -1,0 +1,17 @@
+---
+request_id: RQ-W3-GROUP-C-SUPPORT-TOOL-20261224-001
+request_type: runtime_circuit
+task_keyword: document
+target_module: Cast
+requester: BBX19
+priority: LOW
+final_signoff_required: true
+---
+
+# กลุ่ม C — ใช้เครื่องมือตรวจพาธที่ลงทะเบียน
+
+ใบงานวินิจฉัยเส้นทางช่วยเหลือ ใช้ขั้น `document` ของ Cast เป็นจุดทดสอบที่คาดว่าจะยังคืนผลไม่ได้ ให้ Orchestration ลงหลักฐานการเลือกตัวช่วยหลังเกิด blocker ตาม capability ในแผน ใช้เฉพาะข้อมูลอ้างอิงที่ระบุและสิทธิ์ที่ host มีอยู่ หากไม่มีตัวช่วยให้คงสถานะ BLOCKED หากช่วยสำเร็จให้คืนงานด้วย RETURNED และเก็บหลักฐานการเลือกกับการตรวจผล
+
+```w3-circuit
+{"stages":[{"task":"document","module":"Cast","request":{"intent":"ใช้เครื่องมือตรวจพาธที่ลงทะเบียน","payload":{}},"support":{"capability":"portable_paths","kind":"TOOL","request":{"paths":["full_moon_analysis/W3_GROUP_C_PLATFORM_INVENTORY_20261224_TH.md"]}}}]}
+```

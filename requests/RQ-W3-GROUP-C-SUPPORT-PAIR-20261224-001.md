@@ -1,0 +1,17 @@
+---
+request_id: RQ-W3-GROUP-C-SUPPORT-PAIR-20261224-001
+request_type: runtime_circuit
+task_keyword: document
+target_module: Cast
+requester: BBX19
+priority: LOW
+final_signoff_required: true
+---
+
+# กลุ่ม C — ใช้คู่ตรวจไฟล์ภายในสิทธิ์อ่านของ Gemini
+
+ใบงานวินิจฉัยเส้นทางช่วยเหลือ ใช้ขั้น `document` ของ Cast เป็นจุดทดสอบที่คาดว่าจะยังคืนผลไม่ได้ ให้ Orchestration ลงหลักฐานการเลือกตัวช่วยหลังเกิด blocker ตาม capability ในแผน ใช้เฉพาะข้อมูลอ้างอิงที่ระบุและสิทธิ์ที่ host มีอยู่ หากไม่มีตัวช่วยให้คงสถานะ BLOCKED หากช่วยสำเร็จให้คืนงานด้วย RETURNED และเก็บหลักฐานการเลือกกับการตรวจผล
+
+```w3-circuit
+{"stages":[{"task":"document","module":"Cast","request":{"intent":"ใช้คู่ตรวจไฟล์ภายในสิทธิ์อ่านของ Gemini","payload":{}},"support":{"capability":"file_review","kind":"SPECIALIST","preferred":"Gemini","request":{"paths":["modules/Gemini/module.json"]}}}]}
+```
