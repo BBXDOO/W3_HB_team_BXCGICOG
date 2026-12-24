@@ -14,12 +14,10 @@ from .base import RuntimeAgent
 
 
 class ChatGPTAgent(RuntimeAgent):
-    """Local, review-first flow-artifact executor for the ChatGPT role.
+    """Local executor for ChatGPT flow design and registered workloads.
 
     This class does not claim to call an external model.  Its local capability
-    is deliberately concrete: turn the routed task plus supplied request
-    context into a traceable Markdown flow artifact inside the ChatGPT module
-    workspace.
+    can run registered W3 workers and draft traceable flows for routed tasks.
     """
 
     module_name = "ChatGPT"
@@ -47,6 +45,17 @@ class ChatGPTAgent(RuntimeAgent):
         origin_result = self.execute_origin(task, plan, context)
         if origin_result is not None:
             return origin_result
+
+        payload = self.resolve_context_value(context, "payload")
+        if (
+            task == "design"
+            and isinstance(payload, dict)
+            and payload.get("operation") == "signal_roundtrip"
+        ):
+            from .chatgpt_signal import compare_signal_routes
+
+            return compare_signal_routes(task, context, payload)
+
         normalized_task = str(task).strip()
         if not normalized_task:
             return {
