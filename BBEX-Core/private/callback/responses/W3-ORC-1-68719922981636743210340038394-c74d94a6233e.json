@@ -10,8 +10,8 @@
     "intent_id": "BBEX-c5b9e4077cf4"
   },
   "kind": "DECISION",
-  "decision": "",
-  "reason": "",
-  "annotations": [],
+  "decision": "APPROVE",
+  "reason": "รับรายงานครับ",
+  "annotations": ["รับผลรายงานครับ"],
   "evidence": []
 }
