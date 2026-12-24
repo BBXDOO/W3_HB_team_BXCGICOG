@@ -1,0 +1,96 @@
+{
+  "repository": "BBXDOO/W3_HB_team_BXCGICOG",
+  "task_id": "W3-ORC-1-18790329946130643424475812363",
+  "resolved": true,
+  "mutated": false,
+  "categories": [
+    {
+      "id": "DIC_kwDOQTMxss4Cx4m7",
+      "name": "Announcements",
+      "slug": "announcements"
+    },
+    {
+      "id": "DIC_kwDOQTMxss4Cx4m8",
+      "name": "General",
+      "slug": "general"
+    },
+    {
+      "id": "DIC_kwDOQTMxss4Cx4m-",
+      "name": "Ideas",
+      "slug": "ideas"
+    },
+    {
+      "id": "DIC_kwDOQTMxss4Cx4nA",
+      "name": "Polls",
+      "slug": "polls"
+    },
+    {
+      "id": "DIC_kwDOQTMxss4Cx4m9",
+      "name": "Q&A",
+      "slug": "q-a"
+    },
+    {
+      "id": "DIC_kwDOQTMxss4Cx4m_",
+      "name": "Show and tell",
+      "slug": "show-and-tell"
+    }
+  ],
+  "evidence": "repo_events/runtime_circuit/W3-ORC-1-18790329946130643424475812363/support-selection-6d69fd714b8e4e5eb3eda2355fbeee4e.json",
+  "selection": {
+    "capability": "github_discussion_catalog_read",
+    "preferred": null,
+    "owner": "Cast",
+    "selected": "tools/github_discussion_catalog.py",
+    "rejected": []
+  },
+  "verification": {
+    "passed": true
+  },
+  "support_receipt": {
+    "adapter": "tools/github_discussion_catalog.py",
+    "module": null,
+    "capability": "github_discussion_catalog_read",
+    "owner": "Cast",
+    "result": {
+      "repository": "BBXDOO/W3_HB_team_BXCGICOG",
+      "task_id": "W3-ORC-1-18790329946130643424475812363",
+      "resolved": true,
+      "mutated": false,
+      "categories": [
+        {
+          "id": "DIC_kwDOQTMxss4Cx4m7",
+          "name": "Announcements",
+          "slug": "announcements"
+        },
+        {
+          "id": "DIC_kwDOQTMxss4Cx4m8",
+          "name": "General",
+          "slug": "general"
+        },
+        {
+          "id": "DIC_kwDOQTMxss4Cx4m-",
+          "name": "Ideas",
+          "slug": "ideas"
+        },
+        {
+          "id": "DIC_kwDOQTMxss4Cx4nA",
+          "name": "Polls",
+          "slug": "polls"
+        },
+        {
+          "id": "DIC_kwDOQTMxss4Cx4m9",
+          "name": "Q&A",
+          "slug": "q-a"
+        },
+        {
+          "id": "DIC_kwDOQTMxss4Cx4m_",
+          "name": "Show and tell",
+          "slug": "show-and-tell"
+        }
+      ]
+    },
+    "verification": {
+      "passed": true
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "status": "UNAVAILABLE",
+  "task": "document",
+  "module": "Cast",
+  "output": "Cast has no local executor registered for 'document'. No task was completed and no artifact was created.",
+  "agent_result": {
+    "contract_version": "1.0",
+    "status": "UNAVAILABLE",
+    "module": "Cast",
+    "task": "document",
+    "action": "no_local_executor",
+    "summary": "Cast has no local executor registered for 'document'. No task was completed and no artifact was created.",
+    "reason": "Implement a module-specific execute() method before this task can report COMPLETED.",
+    "artifacts": [],
+    "mutated": false,
+    "traceable": true,
+    "review": true
+  },
+  "result_validation": {
+    "status": "valid",
+    "module": "Cast",
+    "missing_fields": [],
+    "invalid_fields": [],
+    "identity_missing_fields": [],
+    "blocking_status": null,
+    "mutated": false,
+    "traceable": true,
+    "review": true
+  },
+  "artifacts": [],
+  "latency_ms": 2,
+  "time": "2026-12-24T07:26:43Z",
+  "trace_id": "f972383210a446ffaa41c01d05620c61"
+}

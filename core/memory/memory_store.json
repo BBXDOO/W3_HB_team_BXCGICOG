@@ -2236,6 +2236,88 @@
         "returned"
       ],
       "score": 1
+    },
+    {
+      "id": "3ef7d9a1-6cad-4493-a394-f18f2e9bf3c4",
+      "timestamp": "2026-12-24T07:26:43.279001Z",
+      "type": "runtime_result",
+      "source": "BBX19",
+      "topic": "vision",
+      "content": "{\"artifacts\": [], \"error\": \"reconcile prior side effects before another action\", \"module\": \"BBX19\", \"mutated\": false, \"orchestration_evidence\": \"repo_events/runtime_circuit/tasks/W3-ORC-1-8235376266004825787077647395.json\", \"preserved_result\": {\"reported_result\": null}, \"reconciliation_required\": true, \"status\": \"BLOCKED\", \"task\": \"vision\", \"time\": \"2026-12-24T07:26:43Z\", \"trace_id\": \"35b9c3a764b44f46ad5b82c8e578fdfd\"}",
+      "tags": [
+        "runtime",
+        "request_cycle",
+        "blocked"
+      ],
+      "score": 1
+    },
+    {
+      "id": "36d70c40-9c16-40f4-8eb0-0e74e11dba05",
+      "timestamp": "2026-12-24T07:26:43.289999Z",
+      "type": "runtime_result",
+      "source": "Copilot-Gm",
+      "topic": "structural_review",
+      "content": "{\"action\": \"governance_concept_coverage_review\", \"artifacts\": [], \"authority\": {\"decision_allowed\": false, \"merge_allowed\": false, \"truth_mutation_allowed\": false}, \"continuity\": {\"next_step\": \"Governance review requires explicit document text or supporting evidence.\", \"persisted\": false, \"persistence_owner\": \"dispatcher_or_storage_layer\", \"progress_entry\": {\"module\": \"Copilot-Gm\", \"mutated\": false, \"status\": \"REVIEW_REQUIRED\", \"task\": \"structural_review\"}, \"reflection_entry\": {\"insight\": \"Copilot-Gm did not complete the governance coverage review.\", \"module\": \"Copilot-Gm\", \"next_attention\": \"verify missing evidence and continue iteration\", \"status\": \"REVIEW_REQUIRED\", \"task\": \"structural_review\"}}, \"contract_version\": \"1.2\", \"decision\": \"missing_governance_evidence\", \"details\": {\"authority_granted\": false, \"evidence_supplied\": false, \"evidence_type\": \"none\", \"governance_scope\": \"concept_coverage_only\", \"merge_performed\": false}, \"evidence\": [{\"evidence_class\": \"execution_trace\", \"label\": \"Copilot-Gm summary\", \"type\": \"summary\", \"value\": \"Copilot-Gm did not complete the governance coverage review.\"}, {\"evidence_class\": \"execution_trace\", \"label\": \"Copilot-Gm status\", \"type\": \"status\", \"value\": \"REVIEW_REQUIRED\"}], \"module\": \"Copilot-Gm\", \"mutated\": false, \"preload\": {\"context_valid\": true, \"decisions_count\": 0, \"expectations_count\": 0, \"has_progress\": false, \"notes_count\": 0}, \"reason\": \"Governance review requires explicit document text or supporting evidence.\", \"reflection\": {\"insight\": \"Copilot-Gm did not complete the governance coverage review.\", \"module\": \"Copilot-Gm\", \"next_attention\": \"verify missing evidence and continue iteration\", \"status\": \"REVIEW_REQUIRED\", \"task\": \"structural_review\"}, \"result\": {\"coverage_ratio\": 0.0, \"found_terms\": [], \"min_coverage\": 0.5, \"missing_terms\": [\"governance\", \"policy\", \"compliance\", \"structural consistency\"], \"required_terms\": [\"governance\", \"policy\", \"compliance\", \"structural consistency\"]}, \"review\": true, \"role\": \"governance\", \"status\": \"REVIEW_REQUIRED\", \"summary\": \"Copilot-Gm did not complete the governance coverage review.\", \"task\": \"structural_review\", \"traceable\": true}",
+      "tags": [
+        "runtime",
+        "request_cycle",
+        "review_required"
+      ],
+      "score": 1
+    },
+    {
+      "id": "febd00ec-b516-43ae-a513-2c8c072543e8",
+      "timestamp": "2026-12-24T07:26:43.315285Z",
+      "type": "runtime_result",
+      "source": "Cast",
+      "topic": "document",
+      "content": "{\"action\": \"no_local_executor\", \"artifacts\": [], \"contract_version\": \"1.0\", \"module\": \"Cast\", \"mutated\": false, \"reason\": \"Implement a module-specific execute() method before this task can report COMPLETED.\", \"reported_status\": \"UNAVAILABLE\", \"result_validation\": {\"blocking_status\": null, \"identity_missing_fields\": [], \"invalid_fields\": [], \"missing_fields\": [], \"module\": \"Cast\", \"mutated\": false, \"review\": true, \"status\": \"valid\", \"traceable\": true}, \"review\": true, \"source_id\": \"RQ-W3-GROUP-C-SUPPORT-DISC-20261224-002\", \"status\": \"UNAVAILABLE\", \"summary\": \"Cast has no local executor registered for 'document'. No task was completed and no artifact was created.\", \"task\": \"document\", \"task_id\": \"W3-ORC-1-18790329946130643424475812363\", \"trace_id\": \"f972383210a446ffaa41c01d05620c61\", \"traceable\": true}",
+      "tags": [
+        "runtime",
+        "unavailable"
+      ],
+      "score": 1
+    },
+    {
+      "id": "65a62b85-bfeb-442e-91bb-c65bd1230ecf",
+      "timestamp": "2026-12-24T07:26:43.634730Z",
+      "type": "runtime_result",
+      "source": "Cast",
+      "topic": "document",
+      "content": "{\"agent_result\": {\"action\": \"no_local_executor\", \"artifacts\": [], \"contract_version\": \"1.0\", \"module\": \"Cast\", \"mutated\": false, \"reason\": \"Implement a module-specific execute() method before this task can report COMPLETED.\", \"review\": true, \"status\": \"UNAVAILABLE\", \"summary\": \"Cast has no local executor registered for 'document'. No task was completed and no artifact was created.\", \"task\": \"document\", \"traceable\": true}, \"artifacts\": [], \"callback_path\": null, \"circuit_revision\": \"5d632ad194cbc3073db84dc601ff60e2ed10f48e9d48a8eadbdbeaeebb2d924a\", \"closed\": false, \"intent_id\": \"BBEX-f7e426049392\", \"module\": \"Cast\", \"mutated\": false, \"orchestration_evidence\": \"repo_events/runtime_circuit/tasks/W3-ORC-1-18790329946130643424475812363.json\", \"output\": \"Request RQ-W3-GROUP-C-SUPPORT-DISC-20261224-002: RETURNED; 1 executor result(s), 0 file artifact(s).\", \"review\": true, \"stage_results\": [{\"agent_result\": {\"action\": \"no_local_executor\", \"artifacts\": [], \"contract_version\": \"1.0\", \"module\": \"Cast\", \"mutated\": false, \"reason\": \"Implement a module-specific execute() method before this task can report COMPLETED.\", \"review\": true, \"status\": \"UNAVAILABLE\", \"summary\": \"Cast has no local executor registered for 'document'. No task was completed and no artifact was created.\", \"task\": \"document\", \"traceable\": true}, \"artifacts\": [], \"latency_ms\": 2, \"module\": \"Cast\", \"output\": \"Cast has no local executor registered for 'document'. No task was completed and no artifact was created.\", \"result_validation\": {\"blocking_status\": null, \"identity_missing_fields\": [], \"invalid_fields\": [], \"missing_fields\": [], \"module\": \"Cast\", \"mutated\": false, \"review\": true, \"status\": \"valid\", \"traceable\": true}, \"status\": \"UNAVAILABLE\", \"task\": \"document\", \"time\": \"2026-12-24T07:26:43Z\", \"trace_id\": \"f972383210a446ffaa41c01d05620c61\"}], \"status\": \"RETURNED\", \"task\": \"runtime_circuit\", \"time\": \"2026-12-24T07:26:43Z\", \"trace_id\": \"f972383210a446ffaa41c01d05620c61\"}",
+      "tags": [
+        "runtime",
+        "request_cycle",
+        "returned"
+      ],
+      "score": 1
+    },
+    {
+      "id": "22945f0e-d2dd-4ae3-a233-1cf7714adef8",
+      "timestamp": "2026-12-24T07:26:43.651489Z",
+      "type": "runtime_result",
+      "source": "Cast",
+      "topic": "document",
+      "content": "{\"action\": \"no_local_executor\", \"artifacts\": [], \"contract_version\": \"1.0\", \"module\": \"Cast\", \"mutated\": false, \"reason\": \"Implement a module-specific execute() method before this task can report COMPLETED.\", \"reported_status\": \"UNAVAILABLE\", \"result_validation\": {\"blocking_status\": null, \"identity_missing_fields\": [], \"invalid_fields\": [], \"missing_fields\": [], \"module\": \"Cast\", \"mutated\": false, \"review\": true, \"status\": \"valid\", \"traceable\": true}, \"review\": true, \"source_id\": \"RQ-W3-GROUP-C-SUPPORT-SCOPE-20261224-002\", \"status\": \"UNAVAILABLE\", \"summary\": \"Cast has no local executor registered for 'document'. No task was completed and no artifact was created.\", \"task\": \"document\", \"task_id\": \"W3-ORC-1-58737860031548098686567646728\", \"trace_id\": \"f81e5495fcca428ebc3251125604170b\", \"traceable\": true}",
+      "tags": [
+        "runtime",
+        "unavailable"
+      ],
+      "score": 1
+    },
+    {
+      "id": "165789ba-84b0-485e-b985-5af26fb3c604",
+      "timestamp": "2026-12-24T07:26:43.671263Z",
+      "type": "runtime_result",
+      "source": "Cast",
+      "topic": "document",
+      "content": "{\"agent_result\": {\"action\": \"no_local_executor\", \"artifacts\": [], \"contract_version\": \"1.0\", \"module\": \"Cast\", \"mutated\": false, \"reason\": \"Implement a module-specific execute() method before this task can report COMPLETED.\", \"review\": true, \"status\": \"UNAVAILABLE\", \"summary\": \"Cast has no local executor registered for 'document'. No task was completed and no artifact was created.\", \"task\": \"document\", \"traceable\": true}, \"artifacts\": [], \"callback_path\": null, \"circuit_revision\": \"fb1df791375988618b1ba6468548f30d20985f4770225cd2dd927115d9c87a35\", \"closed\": false, \"intent_id\": \"BBEX-2b435177c68b\", \"module\": \"Cast\", \"mutated\": true, \"orchestration_evidence\": \"repo_events/runtime_circuit/tasks/W3-ORC-1-58737860031548098686567646728.json\", \"output\": \"Request RQ-W3-GROUP-C-SUPPORT-SCOPE-20261224-002: RETURNED; 1 executor result(s), 0 file artifact(s).\", \"review\": true, \"stage_results\": [{\"agent_result\": {\"action\": \"no_local_executor\", \"artifacts\": [], \"contract_version\": \"1.0\", \"module\": \"Cast\", \"mutated\": false, \"reason\": \"Implement a module-specific execute() method before this task can report COMPLETED.\", \"review\": true, \"status\": \"UNAVAILABLE\", \"summary\": \"Cast has no local executor registered for 'document'. No task was completed and no artifact was created.\", \"task\": \"document\", \"traceable\": true}, \"artifacts\": [], \"latency_ms\": 2, \"module\": \"Cast\", \"output\": \"Cast has no local executor registered for 'document'. No task was completed and no artifact was created.\", \"result_validation\": {\"blocking_status\": null, \"identity_missing_fields\": [], \"invalid_fields\": [], \"missing_fields\": [], \"module\": \"Cast\", \"mutated\": false, \"review\": true, \"status\": \"valid\", \"traceable\": true}, \"status\": \"UNAVAILABLE\", \"task\": \"document\", \"time\": \"2026-12-24T07:26:43Z\", \"trace_id\": \"f81e5495fcca428ebc3251125604170b\"}], \"status\": \"RETURNED\", \"task\": \"runtime_circuit\", \"time\": \"2026-12-24T07:26:43Z\", \"trace_id\": \"f81e5495fcca428ebc3251125604170b\"}",
+      "tags": [
+        "runtime",
+        "request_cycle",
+        "returned"
+      ],
+      "score": 1
     }
   ],
   "runtime": {

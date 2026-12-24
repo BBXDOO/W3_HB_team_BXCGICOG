@@ -1,0 +1,141 @@
+{
+  "task_id": "W3-ORC-1-58737860031548098686567646728",
+  "source_id": "RQ-W3-GROUP-C-SUPPORT-SCOPE-20261224-002",
+  "destination": {
+    "module": "Cast",
+    "task": "document"
+  },
+  "payload": {
+    "request_id": "RQ-W3-GROUP-C-SUPPORT-SCOPE-20261224-002",
+    "source_request": "requests/RQ-W3-GROUP-C-SUPPORT-SCOPE-20261224-002.md",
+    "request_sha256": "c425a4ad8e3df6b8c395fc885656ca7a870e423e6a957a50b0c8789f564db206",
+    "human_cycle": {
+      "version": 1,
+      "intent": {
+        "contract_version": "1.1",
+        "record_type": "w3.intent_record",
+        "record_profile": "perception_memory_alignment",
+        "intent_id": "BBEX-2b435177c68b",
+        "record_id": "BBEX-2b435177c68b-Rbfe8e8ce",
+        "module": "BBEX-Core",
+        "role": "perceptive_intent_anchor",
+        "state": "READY_FOR_ACTION",
+        "source": "BBX19",
+        "target": "W3",
+        "task": "RQ-W3-GROUP-C-SUPPORT-SCOPE-20261224-002",
+        "intent": "---\nrequest_id: RQ-W3-GROUP-C-SUPPORT-SCOPE-20261224-002\nrequest_type: runtime_circuit\ntask_keyword: document\ntarget_module: Cast\nrequester: BBX19\npriority: LOW\nfinal_signoff_required: true\n---\n\n# ตรวจเส้นทางช่วยเหลือกลุ่ม C หลังเชื่อมความสามารถ\n\nให้ Orchestration ทดลองค้นและเรียกตัวช่วยตามทะเบียนเมื่อขั้น document ของ Cast คืนผลไม่ได้ บันทึกการเลือก การตรวจผล และการคืนงานให้ Cast ตามสิทธิ์ที่ host จัดไว้\n\n```w3-circuit\n{\"stages\":[{\"task\":\"document\",\"module\":\"Cast\",\"request\":{\"intent\":\"ทดสอบเส้นทางช่วยเหลือกลุ่ม C หลังแก้ไข\"},\"support\":{\"kind\":\"SPECIALIST\",\"capability\":\"file_review\",\"preferred\":\"Gemini\",\"request\":{\"paths\":[\"full_moon_analysis/W3_GROUP_C_PLATFORM_INVENTORY_20261224_TH.md\"]}}}]}\n```",
+        "desired_outcome": "ผลตามคำร้องต้นทาง ผ่านการตรวจผลของแต่ละขั้น และเงื่อนไขตรวจรับที่ระบุ",
+        "constraints": [],
+        "non_goals": [],
+        "evidence": [
+          "requests/RQ-W3-GROUP-C-SUPPORT-SCOPE-20261224-002.md"
+        ],
+        "memory": {
+          "observations": [
+            "Outcome basis: source request and declared stage verification contract"
+          ],
+          "support_signals": [],
+          "drift_signals": [],
+          "append_only_intent": true
+        },
+        "alignment": {
+          "state": "OBSERVE",
+          "basis": "declared_signals_only",
+          "decision": false
+        },
+        "communication": {
+          "mode": "CONSULTATION",
+          "counterpart": "BBX19",
+          "structural_options": [],
+          "direct_operational_answer": false,
+          "feedback_question": "What outcome would show that this intent was preserved?"
+        },
+        "missing": [],
+        "reflection_question": "What outcome would show that this intent was preserved?",
+        "created_at": "2026-12-24T07:26:43.643996Z",
+        "execution": {
+          "allowed": false,
+          "performed": false,
+          "reason": "BBEX perceives and preserves intent; BBX19 owns contextual decision and action."
+        }
+      },
+      "callbacks": {}
+    }
+  },
+  "stage": {
+    "task": "document",
+    "module": "Cast",
+    "request": {
+      "intent": "ทดสอบเส้นทางช่วยเหลือกลุ่ม C หลังแก้ไข",
+      "request_text": "---\nrequest_id: RQ-W3-GROUP-C-SUPPORT-SCOPE-20261224-002\nrequest_type: runtime_circuit\ntask_keyword: document\ntarget_module: Cast\nrequester: BBX19\npriority: LOW\nfinal_signoff_required: true\n---\n\n# ตรวจเส้นทางช่วยเหลือกลุ่ม C หลังเชื่อมความสามารถ\n\nให้ Orchestration ทดลองค้นและเรียกตัวช่วยตามทะเบียนเมื่อขั้น document ของ Cast คืนผลไม่ได้ บันทึกการเลือก การตรวจผล และการคืนงานให้ Cast ตามสิทธิ์ที่ host จัดไว้\n\n```w3-circuit\n{\"stages\":[{\"task\":\"document\",\"module\":\"Cast\",\"request\":{\"intent\":\"ทดสอบเส้นทางช่วยเหลือกลุ่ม C หลังแก้ไข\"},\"support\":{\"kind\":\"SPECIALIST\",\"capability\":\"file_review\",\"preferred\":\"Gemini\",\"request\":{\"paths\":[\"full_moon_analysis/W3_GROUP_C_PLATFORM_INVENTORY_20261224_TH.md\"]}}}]}\n```\n",
+      "_request_file": "requests/RQ-W3-GROUP-C-SUPPORT-SCOPE-20261224-002.md",
+      "payload": {
+        "request_id": "RQ-W3-GROUP-C-SUPPORT-SCOPE-20261224-002",
+        "source_request": "requests/RQ-W3-GROUP-C-SUPPORT-SCOPE-20261224-002.md",
+        "request_sha256": "c425a4ad8e3df6b8c395fc885656ca7a870e423e6a957a50b0c8789f564db206",
+        "human_cycle": {
+          "version": 1,
+          "intent": {
+            "contract_version": "1.1",
+            "record_type": "w3.intent_record",
+            "record_profile": "perception_memory_alignment",
+            "intent_id": "BBEX-2b435177c68b",
+            "record_id": "BBEX-2b435177c68b-Rbfe8e8ce",
+            "module": "BBEX-Core",
+            "role": "perceptive_intent_anchor",
+            "state": "READY_FOR_ACTION",
+            "source": "BBX19",
+            "target": "W3",
+            "task": "RQ-W3-GROUP-C-SUPPORT-SCOPE-20261224-002",
+            "intent": "---\nrequest_id: RQ-W3-GROUP-C-SUPPORT-SCOPE-20261224-002\nrequest_type: runtime_circuit\ntask_keyword: document\ntarget_module: Cast\nrequester: BBX19\npriority: LOW\nfinal_signoff_required: true\n---\n\n# ตรวจเส้นทางช่วยเหลือกลุ่ม C หลังเชื่อมความสามารถ\n\nให้ Orchestration ทดลองค้นและเรียกตัวช่วยตามทะเบียนเมื่อขั้น document ของ Cast คืนผลไม่ได้ บันทึกการเลือก การตรวจผล และการคืนงานให้ Cast ตามสิทธิ์ที่ host จัดไว้\n\n```w3-circuit\n{\"stages\":[{\"task\":\"document\",\"module\":\"Cast\",\"request\":{\"intent\":\"ทดสอบเส้นทางช่วยเหลือกลุ่ม C หลังแก้ไข\"},\"support\":{\"kind\":\"SPECIALIST\",\"capability\":\"file_review\",\"preferred\":\"Gemini\",\"request\":{\"paths\":[\"full_moon_analysis/W3_GROUP_C_PLATFORM_INVENTORY_20261224_TH.md\"]}}}]}\n```",
+            "desired_outcome": "ผลตามคำร้องต้นทาง ผ่านการตรวจผลของแต่ละขั้น และเงื่อนไขตรวจรับที่ระบุ",
+            "constraints": [],
+            "non_goals": [],
+            "evidence": [
+              "requests/RQ-W3-GROUP-C-SUPPORT-SCOPE-20261224-002.md"
+            ],
+            "memory": {
+              "observations": [
+                "Outcome basis: source request and declared stage verification contract"
+              ],
+              "support_signals": [],
+              "drift_signals": [],
+              "append_only_intent": true
+            },
+            "alignment": {
+              "state": "OBSERVE",
+              "basis": "declared_signals_only",
+              "decision": false
+            },
+            "communication": {
+              "mode": "CONSULTATION",
+              "counterpart": "BBX19",
+              "structural_options": [],
+              "direct_operational_answer": false,
+              "feedback_question": "What outcome would show that this intent was preserved?"
+            },
+            "missing": [],
+            "reflection_question": "What outcome would show that this intent was preserved?",
+            "created_at": "2026-12-24T07:26:43.643996Z",
+            "execution": {
+              "allowed": false,
+              "performed": false,
+              "reason": "BBEX perceives and preserves intent; BBX19 owns contextual decision and action."
+            }
+          },
+          "callbacks": {}
+        }
+      }
+    },
+    "support": {
+      "kind": "SPECIALIST",
+      "capability": "file_review",
+      "preferred": "Gemini",
+      "request": {
+        "paths": [
+          "full_moon_analysis/W3_GROUP_C_PLATFORM_INVENTORY_20261224_TH.md"
+        ]
+      }
+    }
+  }
+}
