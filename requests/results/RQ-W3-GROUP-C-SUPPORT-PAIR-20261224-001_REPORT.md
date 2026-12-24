@@ -1,0 +1,24 @@
+# รายงาน RQ-W3-GROUP-C-SUPPORT-PAIR-20261224-001
+
+- สถานะ: `RETURNED`
+- [ใบงานต้นทาง](../RQ-W3-GROUP-C-SUPPORT-PAIR-20261224-001.md)
+- [ผลแบบ JSON](RQ-W3-GROUP-C-SUPPORT-PAIR-20261224-001_RESULT.json)
+
+## ผลที่บันทึกไว้
+
+Request RQ-W3-GROUP-C-SUPPORT-PAIR-20261224-001: RETURNED; 1 executor result(s), 0 file artifact(s).
+
+## ผลงานและหลักฐาน
+
+- [ประวัติวงจรงาน](../../repo_events/runtime_circuit/tasks/W3-ORC-1-75470970298620475137241755903.json)
+
+<!-- w3-human-response-links -->
+
+---
+
+### ตอบกลับรายงาน
+
+สถานะ `RETURNED` — ตอบโดยอ้างอิงใบงาน `RQ-W3-GROUP-C-SUPPORT-PAIR-20261224-001`
+
+- ฟอร์มยังไม่ถูกเตรียม ใช้ --prepare ตามคู่มือด้านล่าง
+- [📑 วิธีตอบและความหมายของคำตอบ](../../BBEX-Core/private/callback/README.md)

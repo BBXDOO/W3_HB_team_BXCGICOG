@@ -1,0 +1,58 @@
+{
+  "resolved": true,
+  "mutated": true,
+  "report": "repo_events/orchestration_support/b701f2f1ee694f0099a1311052b6f755.json",
+  "report_sha256": "f50fc57e9e836ad5198185d598b46a236fb2b89d4c10a349c52b5088ffc50cf9",
+  "diagnostics": {
+    "capability": "portable_paths",
+    "inputs": [
+      {
+        "path": "full_moon_analysis/W3_GROUP_C_PLATFORM_INVENTORY_20261224_TH.md",
+        "sha256": "0421d309a85a363ce09dad5897e24f6b4d2b61a139a2a1b8b0944c42c9c39d6b"
+      }
+    ],
+    "findings": [],
+    "task_id": "W3-ORC-1-27131878882029131431307459985",
+    "resolved": true,
+    "coverage": "path portability"
+  },
+  "evidence": "repo_events/runtime_circuit/W3-ORC-1-27131878882029131431307459985/support-selection-fcbe254196d145408adeb326ea98d642.json",
+  "selection": {
+    "capability": "portable_paths",
+    "preferred": null,
+    "owner": "Cast",
+    "selected": "tools/check_portable_paths.py",
+    "rejected": []
+  },
+  "verification": {
+    "passed": true
+  },
+  "support_receipt": {
+    "adapter": "tools/check_portable_paths.py",
+    "module": null,
+    "capability": "portable_paths",
+    "owner": "Cast",
+    "result": {
+      "resolved": true,
+      "mutated": true,
+      "report": "repo_events/orchestration_support/b701f2f1ee694f0099a1311052b6f755.json",
+      "report_sha256": "f50fc57e9e836ad5198185d598b46a236fb2b89d4c10a349c52b5088ffc50cf9",
+      "diagnostics": {
+        "capability": "portable_paths",
+        "inputs": [
+          {
+            "path": "full_moon_analysis/W3_GROUP_C_PLATFORM_INVENTORY_20261224_TH.md",
+            "sha256": "0421d309a85a363ce09dad5897e24f6b4d2b61a139a2a1b8b0944c42c9c39d6b"
+          }
+        ],
+        "findings": [],
+        "task_id": "W3-ORC-1-27131878882029131431307459985",
+        "resolved": true,
+        "coverage": "path portability"
+      }
+    },
+    "verification": {
+      "passed": true
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "capability": "file_review",
+  "preferred": "Gemini",
+  "owner": "Cast",
+  "selected": "origin-review:Gemini",
+  "rejected": [
+    {
+      "adapter": "origin-review:ChatGPT",
+      "reason": "availability or input/scope check failed"
+    },
+    {
+      "adapter": "origin-review:Grok",
+      "reason": "availability or input/scope check failed"
+    },
+    {
+      "adapter": "origin-review:DeepSeek",
+      "reason": "availability or input/scope check failed"
+    },
+    {
+      "adapter": "origin-review:Copilot-Gm",
+      "reason": "availability or input/scope check failed"
+    }
+  ]
+}

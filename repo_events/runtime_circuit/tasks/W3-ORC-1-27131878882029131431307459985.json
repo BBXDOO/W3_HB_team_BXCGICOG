@@ -1,0 +1,302 @@
+{
+  "task_id": "W3-ORC-1-27131878882029131431307459985",
+  "type": "REQUEST",
+  "priority": "LOW",
+  "origin": {
+    "module": "BBX19",
+    "tier": 0
+  },
+  "payload": {
+    "request_id": "RQ-W3-GROUP-C-SUPPORT-TOOL-20261224-001",
+    "source_request": "requests/RQ-W3-GROUP-C-SUPPORT-TOOL-20261224-001.md",
+    "request_sha256": "6d9746c316859528420661d598da25c7d83bcb5656f5f43a042d21d2228bdf8a",
+    "human_cycle": {
+      "version": 1,
+      "intent": {
+        "contract_version": "1.1",
+        "record_type": "w3.intent_record",
+        "record_profile": "perception_memory_alignment",
+        "intent_id": "BBEX-93e6334e0a95",
+        "record_id": "BBEX-93e6334e0a95-R002fa0d2",
+        "module": "BBEX-Core",
+        "role": "perceptive_intent_anchor",
+        "state": "READY_FOR_ACTION",
+        "source": "BBX19",
+        "target": "W3",
+        "task": "RQ-W3-GROUP-C-SUPPORT-TOOL-20261224-001",
+        "intent": "---\nrequest_id: RQ-W3-GROUP-C-SUPPORT-TOOL-20261224-001\nrequest_type: runtime_circuit\ntask_keyword: document\ntarget_module: Cast\nrequester: BBX19\npriority: LOW\nfinal_signoff_required: true\n---\n\n# กลุ่ม C — ใช้เครื่องมือตรวจพาธที่ลงทะเบียน\n\nใบงานวินิจฉัยเส้นทางช่วยเหลือ ใช้ขั้น `document` ของ Cast เป็นจุดทดสอบที่คาดว่าจะยังคืนผลไม่ได้ ให้ Orchestration ลงหลักฐานการเลือกตัวช่วยหลังเกิด blocker ตาม capability ในแผน ใช้เฉพาะข้อมูลอ้างอิงที่ระบุและสิทธิ์ที่ host มีอยู่ หากไม่มีตัวช่วยให้คงสถานะ BLOCKED หากช่วยสำเร็จให้คืนงานด้วย RETURNED และเก็บหลักฐานการเลือกกับการตรวจผล\n\n```w3-circuit\n{\"stages\":[{\"task\":\"document\",\"module\":\"Cast\",\"request\":{\"intent\":\"ใช้เครื่องมือตรวจพาธที่ลงทะเบียน\",\"payload\":{}},\"support\":{\"capability\":\"portable_paths\",\"kind\":\"TOOL\",\"request\":{\"paths\":[\"full_moon_analysis/W3_GROUP_C_PLATFORM_INVENTORY_20261224_TH.md\"]}}}]}\n```",
+        "desired_outcome": "ผลตามคำร้องต้นทาง ผ่านการตรวจผลของแต่ละขั้น และเงื่อนไขตรวจรับที่ระบุ",
+        "constraints": [],
+        "non_goals": [],
+        "evidence": [
+          "requests/RQ-W3-GROUP-C-SUPPORT-TOOL-20261224-001.md"
+        ],
+        "memory": {
+          "observations": [
+            "Outcome basis: source request and declared stage verification contract"
+          ],
+          "support_signals": [],
+          "drift_signals": [],
+          "append_only_intent": true
+        },
+        "alignment": {
+          "state": "OBSERVE",
+          "basis": "declared_signals_only",
+          "decision": false
+        },
+        "communication": {
+          "mode": "CONSULTATION",
+          "counterpart": "BBX19",
+          "structural_options": [],
+          "direct_operational_answer": false,
+          "feedback_question": "What outcome would show that this intent was preserved?"
+        },
+        "missing": [],
+        "reflection_question": "What outcome would show that this intent was preserved?",
+        "created_at": "2026-12-24T07:21:17.155671Z",
+        "execution": {
+          "allowed": false,
+          "performed": false,
+          "reason": "BBEX perceives and preserves intent; BBX19 owns contextual decision and action."
+        }
+      },
+      "callbacks": {}
+    }
+  },
+  "source_id": "RQ-W3-GROUP-C-SUPPORT-TOOL-20261224-001",
+  "created_at": "2026-12-24T07:21:17.155615Z",
+  "updated_at": "2026-12-24T07:21:17.172457Z",
+  "status": "RETURNED",
+  "destination": {
+    "module": "Cast",
+    "task": "document"
+  },
+  "route": [
+    {
+      "destination": {
+        "module": "Cast",
+        "task": "document"
+      },
+      "at": "2026-12-24T07:21:17.157629Z",
+      "notification": "repo_events/runtime_circuit/W3-ORC-1-27131878882029131431307459985/handoff-264e844dc560475bb2dc0a9f40a7e39e.json"
+    }
+  ],
+  "history": [
+    {
+      "at": "2026-12-24T07:21:17.155615Z",
+      "event": "RECEIVED",
+      "actor": "BBX19",
+      "detail": "intake"
+    },
+    {
+      "at": "2026-12-24T07:21:17.157057Z",
+      "event": "INSPECTING",
+      "actor": "Orchestration",
+      "detail": "explicit stage inspected"
+    },
+    {
+      "at": "2026-12-24T07:21:17.157066Z",
+      "event": "QUEUED",
+      "actor": "Orchestration",
+      "detail": "stage ready"
+    },
+    {
+      "at": "2026-12-24T07:21:17.157643Z",
+      "event": "ROUTED",
+      "actor": "Orchestration",
+      "detail": "handoff delivered"
+    },
+    {
+      "at": "2026-12-24T07:21:17.158039Z",
+      "event": "ACKNOWLEDGED",
+      "actor": "local-runtime",
+      "detail": "local invocation accepted; not an external AI acknowledgement"
+    },
+    {
+      "at": "2026-12-24T07:21:17.158047Z",
+      "event": "IN_PROGRESS",
+      "actor": "Cast",
+      "detail": "executor starting"
+    },
+    {
+      "at": "2026-12-24T07:21:17.167702Z",
+      "event": "BLOCKED",
+      "actor": "Orchestration",
+      "detail": "executor did not produce a usable result"
+    },
+    {
+      "at": "2026-12-24T07:21:17.170907Z",
+      "event": "ASSISTING",
+      "actor": "Orchestration",
+      "detail": "TOOL:tools/check_portable_paths.py"
+    },
+    {
+      "at": "2026-12-24T07:21:17.172457Z",
+      "event": "RETURNED",
+      "actor": "Orchestration",
+      "detail": "support returned to owner"
+    }
+  ],
+  "evidence": [
+    {
+      "at": "2026-12-24T07:21:17.156370Z",
+      "actor": "pipeline-plan",
+      "ref": "repo_events/runtime_circuit/W3-ORC-1-27131878882029131431307459985/pipeline-2c405e3bd9114690868873a920f8ec45.json"
+    },
+    {
+      "at": "2026-12-24T07:21:17.157643Z",
+      "ref": "repo_events/runtime_circuit/W3-ORC-1-27131878882029131431307459985/handoff-264e844dc560475bb2dc0a9f40a7e39e.json",
+      "actor": "Orchestration"
+    },
+    {
+      "at": "2026-12-24T07:21:17.158039Z",
+      "ref": "repo_events/runtime_circuit/W3-ORC-1-27131878882029131431307459985/ack-0bba911bcafd4d9ebf95ca1ddf55d469.json",
+      "actor": "local-runtime"
+    },
+    {
+      "at": "2026-12-24T07:21:17.166963Z",
+      "actor": "runtime-result",
+      "ref": "repo_events/runtime_circuit/W3-ORC-1-27131878882029131431307459985/result-726105a95dae455a86daf9930530f324.json"
+    },
+    {
+      "at": "2026-12-24T07:21:17.167702Z",
+      "ref": "repo_events/runtime_circuit/W3-ORC-1-27131878882029131431307459985/result-726105a95dae455a86daf9930530f324.json",
+      "actor": "Orchestration"
+    },
+    {
+      "at": "2026-12-24T07:21:17.168996Z",
+      "actor": "support-selection",
+      "ref": "repo_events/runtime_circuit/W3-ORC-1-27131878882029131431307459985/support-selection-fcbe254196d145408adeb326ea98d642.json"
+    },
+    {
+      "at": "2026-12-24T07:21:17.172457Z",
+      "ref": "repo_events/runtime_circuit/W3-ORC-1-27131878882029131431307459985/support-57b0afe70aee4e03831ee8de9d75515d.json",
+      "actor": "Orchestration"
+    }
+  ],
+  "blocker": null,
+  "support": [
+    {
+      "kind": "TOOL",
+      "name": "tools/check_portable_paths.py",
+      "result": {
+        "resolved": true,
+        "mutated": true,
+        "report": "repo_events/orchestration_support/b701f2f1ee694f0099a1311052b6f755.json",
+        "report_sha256": "f50fc57e9e836ad5198185d598b46a236fb2b89d4c10a349c52b5088ffc50cf9",
+        "diagnostics": {
+          "capability": "portable_paths",
+          "inputs": [
+            {
+              "path": "full_moon_analysis/W3_GROUP_C_PLATFORM_INVENTORY_20261224_TH.md",
+              "sha256": "0421d309a85a363ce09dad5897e24f6b4d2b61a139a2a1b8b0944c42c9c39d6b"
+            }
+          ],
+          "findings": [],
+          "task_id": "W3-ORC-1-27131878882029131431307459985",
+          "resolved": true,
+          "coverage": "path portability"
+        },
+        "evidence": "repo_events/runtime_circuit/W3-ORC-1-27131878882029131431307459985/support-57b0afe70aee4e03831ee8de9d75515d.json",
+        "selection": {
+          "capability": "portable_paths",
+          "preferred": null,
+          "owner": "Cast",
+          "selected": "tools/check_portable_paths.py",
+          "rejected": []
+        },
+        "verification": {
+          "passed": true
+        },
+        "support_receipt": {
+          "adapter": "tools/check_portable_paths.py",
+          "module": null,
+          "capability": "portable_paths",
+          "owner": "Cast",
+          "result": {
+            "resolved": true,
+            "mutated": true,
+            "report": "repo_events/orchestration_support/b701f2f1ee694f0099a1311052b6f755.json",
+            "report_sha256": "f50fc57e9e836ad5198185d598b46a236fb2b89d4c10a349c52b5088ffc50cf9",
+            "diagnostics": {
+              "capability": "portable_paths",
+              "inputs": [
+                {
+                  "path": "full_moon_analysis/W3_GROUP_C_PLATFORM_INVENTORY_20261224_TH.md",
+                  "sha256": "0421d309a85a363ce09dad5897e24f6b4d2b61a139a2a1b8b0944c42c9c39d6b"
+                }
+              ],
+              "findings": [],
+              "task_id": "W3-ORC-1-27131878882029131431307459985",
+              "resolved": true,
+              "coverage": "path portability"
+            }
+          },
+          "verification": {
+            "passed": true
+          }
+        },
+        "support_attempt_id": "a5f3b6432b464cb5adbd11a7b1b05065"
+      },
+      "at": "2026-12-24T07:21:17.172440Z"
+    }
+  ],
+  "human_review_required": true,
+  "human_approval": null,
+  "mutated": true,
+  "completed_at": null,
+  "runtime_circuit": {
+    "version": 1,
+    "stages": [
+      {
+        "task": "document",
+        "module": "Cast",
+        "request": {
+          "intent": "ใช้เครื่องมือตรวจพาธที่ลงทะเบียน",
+          "payload": {},
+          "request_text": "---\nrequest_id: RQ-W3-GROUP-C-SUPPORT-TOOL-20261224-001\nrequest_type: runtime_circuit\ntask_keyword: document\ntarget_module: Cast\nrequester: BBX19\npriority: LOW\nfinal_signoff_required: true\n---\n\n# กลุ่ม C — ใช้เครื่องมือตรวจพาธที่ลงทะเบียน\n\nใบงานวินิจฉัยเส้นทางช่วยเหลือ ใช้ขั้น `document` ของ Cast เป็นจุดทดสอบที่คาดว่าจะยังคืนผลไม่ได้ ให้ Orchestration ลงหลักฐานการเลือกตัวช่วยหลังเกิด blocker ตาม capability ในแผน ใช้เฉพาะข้อมูลอ้างอิงที่ระบุและสิทธิ์ที่ host มีอยู่ หากไม่มีตัวช่วยให้คงสถานะ BLOCKED หากช่วยสำเร็จให้คืนงานด้วย RETURNED และเก็บหลักฐานการเลือกกับการตรวจผล\n\n```w3-circuit\n{\"stages\":[{\"task\":\"document\",\"module\":\"Cast\",\"request\":{\"intent\":\"ใช้เครื่องมือตรวจพาธที่ลงทะเบียน\",\"payload\":{}},\"support\":{\"capability\":\"portable_paths\",\"kind\":\"TOOL\",\"request\":{\"paths\":[\"full_moon_analysis/W3_GROUP_C_PLATFORM_INVENTORY_20261224_TH.md\"]}}}]}\n```\n",
+          "_request_file": "requests/RQ-W3-GROUP-C-SUPPORT-TOOL-20261224-001.md"
+        },
+        "support": {
+          "capability": "portable_paths",
+          "kind": "TOOL",
+          "request": {
+            "paths": [
+              "full_moon_analysis/W3_GROUP_C_PLATFORM_INVENTORY_20261224_TH.md"
+            ]
+          }
+        }
+      }
+    ],
+    "index": 0,
+    "effective_stage": {
+      "task": "document",
+      "module": "Cast",
+      "request": {
+        "intent": "ใช้เครื่องมือตรวจพาธที่ลงทะเบียน",
+        "payload": {},
+        "request_text": "---\nrequest_id: RQ-W3-GROUP-C-SUPPORT-TOOL-20261224-001\nrequest_type: runtime_circuit\ntask_keyword: document\ntarget_module: Cast\nrequester: BBX19\npriority: LOW\nfinal_signoff_required: true\n---\n\n# กลุ่ม C — ใช้เครื่องมือตรวจพาธที่ลงทะเบียน\n\nใบงานวินิจฉัยเส้นทางช่วยเหลือ ใช้ขั้น `document` ของ Cast เป็นจุดทดสอบที่คาดว่าจะยังคืนผลไม่ได้ ให้ Orchestration ลงหลักฐานการเลือกตัวช่วยหลังเกิด blocker ตาม capability ในแผน ใช้เฉพาะข้อมูลอ้างอิงที่ระบุและสิทธิ์ที่ host มีอยู่ หากไม่มีตัวช่วยให้คงสถานะ BLOCKED หากช่วยสำเร็จให้คืนงานด้วย RETURNED และเก็บหลักฐานการเลือกกับการตรวจผล\n\n```w3-circuit\n{\"stages\":[{\"task\":\"document\",\"module\":\"Cast\",\"request\":{\"intent\":\"ใช้เครื่องมือตรวจพาธที่ลงทะเบียน\",\"payload\":{}},\"support\":{\"capability\":\"portable_paths\",\"kind\":\"TOOL\",\"request\":{\"paths\":[\"full_moon_analysis/W3_GROUP_C_PLATFORM_INVENTORY_20261224_TH.md\"]}}}]}\n```\n",
+        "_request_file": "requests/RQ-W3-GROUP-C-SUPPORT-TOOL-20261224-001.md"
+      },
+      "support": {
+        "capability": "portable_paths",
+        "kind": "TOOL",
+        "request": {
+          "paths": [
+            "full_moon_analysis/W3_GROUP_C_PLATFORM_INVENTORY_20261224_TH.md"
+          ]
+        }
+      }
+    },
+    "result_ref": "repo_events/runtime_circuit/W3-ORC-1-27131878882029131431307459985/result-726105a95dae455a86daf9930530f324.json",
+    "previous_result_ref": null,
+    "verified": false,
+    "review_policy": "final",
+    "reconciliation_required": false,
+    "pending_support": {
+      "kind": "TOOL",
+      "name": "tools/check_portable_paths.py",
+      "attempt_id": "a5f3b6432b464cb5adbd11a7b1b05065"
+    }
+  }
+}

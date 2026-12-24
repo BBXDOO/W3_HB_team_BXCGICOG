@@ -1,0 +1,17 @@
+{
+  "schema": "w3.human_callback/1",
+  "request_id": "RQ-W3-GROUP-C-SUPPORT-DISC-20261224-001",
+  "binding": {
+    "task_id": "W3-ORC-1-33530382846880548075888165991",
+    "request_sha256": "67ff4634413a7f6e690fa2e0a6eb7730a814f0d7253064f75a754534168e9125",
+    "stage_index": 0,
+    "stage_sha256": "7a7ff8e4f816b11384c580f4a15f55f52f4203dc6adb8b3e6b4c0a9ce027537c",
+    "result_sha256": "4315bd1d4601b3f9552ee148970d636d06fda4978e428087a0d341bccc18e677",
+    "intent_id": "BBEX-41c8acd5c87a"
+  },
+  "kind": "DECISION",
+  "decision": "",
+  "reason": "",
+  "annotations": [],
+  "evidence": []
+}

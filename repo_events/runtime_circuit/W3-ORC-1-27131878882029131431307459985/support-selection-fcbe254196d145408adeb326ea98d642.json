@@ -1,0 +1,7 @@
+{
+  "capability": "portable_paths",
+  "preferred": null,
+  "owner": "Cast",
+  "selected": "tools/check_portable_paths.py",
+  "rejected": []
+}

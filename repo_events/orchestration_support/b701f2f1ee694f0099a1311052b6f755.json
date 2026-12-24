@@ -1,0 +1,13 @@
+{
+  "capability": "portable_paths",
+  "inputs": [
+    {
+      "path": "full_moon_analysis/W3_GROUP_C_PLATFORM_INVENTORY_20261224_TH.md",
+      "sha256": "0421d309a85a363ce09dad5897e24f6b4d2b61a139a2a1b8b0944c42c9c39d6b"
+    }
+  ],
+  "findings": [],
+  "task_id": "W3-ORC-1-27131878882029131431307459985",
+  "resolved": true,
+  "coverage": "path portability"
+}

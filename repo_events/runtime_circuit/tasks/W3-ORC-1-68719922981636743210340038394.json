@@ -1,0 +1,220 @@
+{
+  "task_id": "W3-ORC-1-68719922981636743210340038394",
+  "type": "REQUEST",
+  "priority": "LOW",
+  "origin": {
+    "module": "BBX19",
+    "tier": 0
+  },
+  "payload": {
+    "request_id": "RQ-W3-GROUP-C-SUPPORT-SCOPE-20261224-001",
+    "source_request": "requests/RQ-W3-GROUP-C-SUPPORT-SCOPE-20261224-001.md",
+    "request_sha256": "4ad1c6d27c8cf6be73f186da5ee49b7dd9767335163f93a067af7bd411e30d39",
+    "human_cycle": {
+      "version": 1,
+      "intent": {
+        "contract_version": "1.1",
+        "record_type": "w3.intent_record",
+        "record_profile": "perception_memory_alignment",
+        "intent_id": "BBEX-c5b9e4077cf4",
+        "record_id": "BBEX-c5b9e4077cf4-R2e608524",
+        "module": "BBEX-Core",
+        "role": "perceptive_intent_anchor",
+        "state": "READY_FOR_ACTION",
+        "source": "BBX19",
+        "target": "W3",
+        "task": "RQ-W3-GROUP-C-SUPPORT-SCOPE-20261224-001",
+        "intent": "---\nrequest_id: RQ-W3-GROUP-C-SUPPORT-SCOPE-20261224-001\nrequest_type: runtime_circuit\ntask_keyword: document\ntarget_module: Cast\nrequester: BBX19\npriority: LOW\nfinal_signoff_required: true\n---\n\n# กลุ่ม C — ทดสอบพาธรายงานนอกขอบเขตสิทธิ์ของคู่ตรวจไฟล์\n\nใบงานวินิจฉัยเส้นทางช่วยเหลือ ใช้ขั้น `document` ของ Cast เป็นจุดทดสอบที่คาดว่าจะยังคืนผลไม่ได้ ให้ Orchestration ลงหลักฐานการเลือกตัวช่วยหลังเกิด blocker ตาม capability ในแผน ใช้เฉพาะข้อมูลอ้างอิงที่ระบุและสิทธิ์ที่ host มีอยู่ หากไม่มีตัวช่วยให้คงสถานะ BLOCKED หากช่วยสำเร็จให้คืนงานด้วย RETURNED และเก็บหลักฐานการเลือกกับการตรวจผล\n\n```w3-circuit\n{\"stages\":[{\"task\":\"document\",\"module\":\"Cast\",\"request\":{\"intent\":\"ทดสอบพาธรายงานนอกขอบเขตสิทธิ์ของคู่ตรวจไฟล์\",\"payload\":{}},\"support\":{\"capability\":\"file_review\",\"kind\":\"SPECIALIST\",\"preferred\":\"Gemini\",\"request\":{\"paths\":[\"full_moon_analysis/W3_GROUP_C_PLATFORM_INVENTORY_20261224_TH.md\"]}}}]}\n```",
+        "desired_outcome": "ผลตามคำร้องต้นทาง ผ่านการตรวจผลของแต่ละขั้น และเงื่อนไขตรวจรับที่ระบุ",
+        "constraints": [],
+        "non_goals": [],
+        "evidence": [
+          "requests/RQ-W3-GROUP-C-SUPPORT-SCOPE-20261224-001.md"
+        ],
+        "memory": {
+          "observations": [
+            "Outcome basis: source request and declared stage verification contract"
+          ],
+          "support_signals": [],
+          "drift_signals": [],
+          "append_only_intent": true
+        },
+        "alignment": {
+          "state": "OBSERVE",
+          "basis": "declared_signals_only",
+          "decision": false
+        },
+        "communication": {
+          "mode": "CONSULTATION",
+          "counterpart": "BBX19",
+          "structural_options": [],
+          "direct_operational_answer": false,
+          "feedback_question": "What outcome would show that this intent was preserved?"
+        },
+        "missing": [],
+        "reflection_question": "What outcome would show that this intent was preserved?",
+        "created_at": "2026-12-24T07:21:17.128456Z",
+        "execution": {
+          "allowed": false,
+          "performed": false,
+          "reason": "BBEX perceives and preserves intent; BBX19 owns contextual decision and action."
+        }
+      },
+      "callbacks": {},
+      "response_path": "BBEX-Core/private/callback/responses/W3-ORC-1-68719922981636743210340038394-c74d94a6233e.json"
+    }
+  },
+  "source_id": "RQ-W3-GROUP-C-SUPPORT-SCOPE-20261224-001",
+  "created_at": "2026-12-24T07:21:17.128401Z",
+  "updated_at": "2026-12-24T07:21:17.140747Z",
+  "status": "BLOCKED",
+  "destination": {
+    "module": "Cast",
+    "task": "document"
+  },
+  "route": [
+    {
+      "destination": {
+        "module": "Cast",
+        "task": "document"
+      },
+      "at": "2026-12-24T07:21:17.130670Z",
+      "notification": "repo_events/runtime_circuit/W3-ORC-1-68719922981636743210340038394/handoff-d45491f7d20140469f3297e2d4ca9c72.json"
+    }
+  ],
+  "history": [
+    {
+      "at": "2026-12-24T07:21:17.128401Z",
+      "event": "RECEIVED",
+      "actor": "BBX19",
+      "detail": "intake"
+    },
+    {
+      "at": "2026-12-24T07:21:17.129903Z",
+      "event": "INSPECTING",
+      "actor": "Orchestration",
+      "detail": "explicit stage inspected"
+    },
+    {
+      "at": "2026-12-24T07:21:17.129913Z",
+      "event": "QUEUED",
+      "actor": "Orchestration",
+      "detail": "stage ready"
+    },
+    {
+      "at": "2026-12-24T07:21:17.130684Z",
+      "event": "ROUTED",
+      "actor": "Orchestration",
+      "detail": "handoff delivered"
+    },
+    {
+      "at": "2026-12-24T07:21:17.131095Z",
+      "event": "ACKNOWLEDGED",
+      "actor": "local-runtime",
+      "detail": "local invocation accepted; not an external AI acknowledgement"
+    },
+    {
+      "at": "2026-12-24T07:21:17.131103Z",
+      "event": "IN_PROGRESS",
+      "actor": "Cast",
+      "detail": "executor starting"
+    },
+    {
+      "at": "2026-12-24T07:21:17.140747Z",
+      "event": "BLOCKED",
+      "actor": "Orchestration",
+      "detail": "executor did not produce a usable result"
+    }
+  ],
+  "evidence": [
+    {
+      "at": "2026-12-24T07:21:17.129156Z",
+      "actor": "pipeline-plan",
+      "ref": "repo_events/runtime_circuit/W3-ORC-1-68719922981636743210340038394/pipeline-ee153d5f795c49feb21c725b03fc6cd6.json"
+    },
+    {
+      "at": "2026-12-24T07:21:17.130684Z",
+      "ref": "repo_events/runtime_circuit/W3-ORC-1-68719922981636743210340038394/handoff-d45491f7d20140469f3297e2d4ca9c72.json",
+      "actor": "Orchestration"
+    },
+    {
+      "at": "2026-12-24T07:21:17.131095Z",
+      "ref": "repo_events/runtime_circuit/W3-ORC-1-68719922981636743210340038394/ack-91abf3f7b0cd416da14b81b8975f3f87.json",
+      "actor": "local-runtime"
+    },
+    {
+      "at": "2026-12-24T07:21:17.139941Z",
+      "actor": "runtime-result",
+      "ref": "repo_events/runtime_circuit/W3-ORC-1-68719922981636743210340038394/result-fa3f48c3cf6c4ac5aad2932a18a06a5b.json"
+    },
+    {
+      "at": "2026-12-24T07:21:17.140747Z",
+      "ref": "repo_events/runtime_circuit/W3-ORC-1-68719922981636743210340038394/result-fa3f48c3cf6c4ac5aad2932a18a06a5b.json",
+      "actor": "Orchestration"
+    },
+    {
+      "at": "2026-12-24T07:21:17.145115Z",
+      "actor": "support-selection",
+      "ref": "repo_events/runtime_circuit/W3-ORC-1-68719922981636743210340038394/support-selection-78cf45b2f251437682502bfadb5a8b54.json"
+    }
+  ],
+  "blocker": {
+    "reason": "executor did not produce a usable result",
+    "evidence": "repo_events/runtime_circuit/W3-ORC-1-68719922981636743210340038394/result-fa3f48c3cf6c4ac5aad2932a18a06a5b.json"
+  },
+  "support": [],
+  "human_review_required": true,
+  "human_approval": null,
+  "mutated": false,
+  "completed_at": null,
+  "runtime_circuit": {
+    "version": 1,
+    "stages": [
+      {
+        "task": "document",
+        "module": "Cast",
+        "request": {
+          "intent": "ทดสอบพาธรายงานนอกขอบเขตสิทธิ์ของคู่ตรวจไฟล์",
+          "payload": {},
+          "request_text": "---\nrequest_id: RQ-W3-GROUP-C-SUPPORT-SCOPE-20261224-001\nrequest_type: runtime_circuit\ntask_keyword: document\ntarget_module: Cast\nrequester: BBX19\npriority: LOW\nfinal_signoff_required: true\n---\n\n# กลุ่ม C — ทดสอบพาธรายงานนอกขอบเขตสิทธิ์ของคู่ตรวจไฟล์\n\nใบงานวินิจฉัยเส้นทางช่วยเหลือ ใช้ขั้น `document` ของ Cast เป็นจุดทดสอบที่คาดว่าจะยังคืนผลไม่ได้ ให้ Orchestration ลงหลักฐานการเลือกตัวช่วยหลังเกิด blocker ตาม capability ในแผน ใช้เฉพาะข้อมูลอ้างอิงที่ระบุและสิทธิ์ที่ host มีอยู่ หากไม่มีตัวช่วยให้คงสถานะ BLOCKED หากช่วยสำเร็จให้คืนงานด้วย RETURNED และเก็บหลักฐานการเลือกกับการตรวจผล\n\n```w3-circuit\n{\"stages\":[{\"task\":\"document\",\"module\":\"Cast\",\"request\":{\"intent\":\"ทดสอบพาธรายงานนอกขอบเขตสิทธิ์ของคู่ตรวจไฟล์\",\"payload\":{}},\"support\":{\"capability\":\"file_review\",\"kind\":\"SPECIALIST\",\"preferred\":\"Gemini\",\"request\":{\"paths\":[\"full_moon_analysis/W3_GROUP_C_PLATFORM_INVENTORY_20261224_TH.md\"]}}}]}\n```\n",
+          "_request_file": "requests/RQ-W3-GROUP-C-SUPPORT-SCOPE-20261224-001.md"
+        },
+        "support": {
+          "capability": "file_review",
+          "kind": "SPECIALIST",
+          "preferred": "Gemini",
+          "request": {
+            "paths": [
+              "full_moon_analysis/W3_GROUP_C_PLATFORM_INVENTORY_20261224_TH.md"
+            ]
+          }
+        }
+      }
+    ],
+    "index": 0,
+    "effective_stage": {
+      "task": "document",
+      "module": "Cast",
+      "request": {
+        "intent": "ทดสอบพาธรายงานนอกขอบเขตสิทธิ์ของคู่ตรวจไฟล์",
+        "payload": {},
+        "request_text": "---\nrequest_id: RQ-W3-GROUP-C-SUPPORT-SCOPE-20261224-001\nrequest_type: runtime_circuit\ntask_keyword: document\ntarget_module: Cast\nrequester: BBX19\npriority: LOW\nfinal_signoff_required: true\n---\n\n# กลุ่ม C — ทดสอบพาธรายงานนอกขอบเขตสิทธิ์ของคู่ตรวจไฟล์\n\nใบงานวินิจฉัยเส้นทางช่วยเหลือ ใช้ขั้น `document` ของ Cast เป็นจุดทดสอบที่คาดว่าจะยังคืนผลไม่ได้ ให้ Orchestration ลงหลักฐานการเลือกตัวช่วยหลังเกิด blocker ตาม capability ในแผน ใช้เฉพาะข้อมูลอ้างอิงที่ระบุและสิทธิ์ที่ host มีอยู่ หากไม่มีตัวช่วยให้คงสถานะ BLOCKED หากช่วยสำเร็จให้คืนงานด้วย RETURNED และเก็บหลักฐานการเลือกกับการตรวจผล\n\n```w3-circuit\n{\"stages\":[{\"task\":\"document\",\"module\":\"Cast\",\"request\":{\"intent\":\"ทดสอบพาธรายงานนอกขอบเขตสิทธิ์ของคู่ตรวจไฟล์\",\"payload\":{}},\"support\":{\"capability\":\"file_review\",\"kind\":\"SPECIALIST\",\"preferred\":\"Gemini\",\"request\":{\"paths\":[\"full_moon_analysis/W3_GROUP_C_PLATFORM_INVENTORY_20261224_TH.md\"]}}}]}\n```\n",
+        "_request_file": "requests/RQ-W3-GROUP-C-SUPPORT-SCOPE-20261224-001.md"
+      },
+      "support": {
+        "capability": "file_review",
+        "kind": "SPECIALIST",
+        "preferred": "Gemini",
+        "request": {
+          "paths": [
+            "full_moon_analysis/W3_GROUP_C_PLATFORM_INVENTORY_20261224_TH.md"
+          ]
+        }
+      }
+    },
+    "result_ref": "repo_events/runtime_circuit/W3-ORC-1-68719922981636743210340038394/result-fa3f48c3cf6c4ac5aad2932a18a06a5b.json",
+    "previous_result_ref": null,
+    "verified": false,
+    "review_policy": "final"
+  }
+}

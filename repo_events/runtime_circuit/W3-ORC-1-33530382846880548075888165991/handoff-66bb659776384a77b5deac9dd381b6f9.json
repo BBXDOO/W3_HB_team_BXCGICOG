@@ -1,0 +1,82 @@
+{
+  "task_id": "W3-ORC-1-33530382846880548075888165991",
+  "source_id": "RQ-W3-GROUP-C-SUPPORT-DISC-20261224-001",
+  "destination": {
+    "module": "Cast",
+    "task": "document"
+  },
+  "payload": {
+    "request_id": "RQ-W3-GROUP-C-SUPPORT-DISC-20261224-001",
+    "source_request": "requests/RQ-W3-GROUP-C-SUPPORT-DISC-20261224-001.md",
+    "request_sha256": "67ff4634413a7f6e690fa2e0a6eb7730a814f0d7253064f75a754534168e9125",
+    "human_cycle": {
+      "version": 1,
+      "intent": {
+        "contract_version": "1.1",
+        "record_type": "w3.intent_record",
+        "record_profile": "perception_memory_alignment",
+        "intent_id": "BBEX-41c8acd5c87a",
+        "record_id": "BBEX-41c8acd5c87a-R358df5e4",
+        "module": "BBEX-Core",
+        "role": "perceptive_intent_anchor",
+        "state": "READY_FOR_ACTION",
+        "source": "BBX19",
+        "target": "W3",
+        "task": "RQ-W3-GROUP-C-SUPPORT-DISC-20261224-001",
+        "intent": "---\nrequest_id: RQ-W3-GROUP-C-SUPPORT-DISC-20261224-001\nrequest_type: runtime_circuit\ntask_keyword: document\ntarget_module: Cast\nrequester: BBX19\npriority: LOW\nfinal_signoff_required: true\n---\n\n# กลุ่ม C — ทดสอบการค้นหาตัวช่วยสำหรับอ่านหมวด GitHub Discussions\n\nใบงานวินิจฉัยเส้นทางช่วยเหลือ ใช้ขั้น `document` ของ Cast เป็นจุดทดสอบที่คาดว่าจะยังคืนผลไม่ได้ ให้ Orchestration ลงหลักฐานการเลือกตัวช่วยหลังเกิด blocker ตาม capability ในแผน ใช้เฉพาะข้อมูลอ้างอิงที่ระบุและสิทธิ์ที่ host มีอยู่ หากไม่มีตัวช่วยให้คงสถานะ BLOCKED หากช่วยสำเร็จให้คืนงานด้วย RETURNED และเก็บหลักฐานการเลือกกับการตรวจผล\n\n```w3-circuit\n{\"stages\":[{\"task\":\"document\",\"module\":\"Cast\",\"request\":{\"intent\":\"ทดสอบการค้นหาตัวช่วยสำหรับอ่านหมวด GitHub Discussions\",\"payload\":{}},\"support\":{\"capability\":\"github_discussion_catalog_read\",\"kind\":\"TOOL\",\"request\":{\"repository\":\"BBXDOO/W3_HB_team_BXCGICOG\"}}}]}\n```",
+        "desired_outcome": "ผลตามคำร้องต้นทาง ผ่านการตรวจผลของแต่ละขั้น และเงื่อนไขตรวจรับที่ระบุ",
+        "constraints": [],
+        "non_goals": [],
+        "evidence": [
+          "requests/RQ-W3-GROUP-C-SUPPORT-DISC-20261224-001.md"
+        ],
+        "memory": {
+          "observations": [
+            "Outcome basis: source request and declared stage verification contract"
+          ],
+          "support_signals": [],
+          "drift_signals": [],
+          "append_only_intent": true
+        },
+        "alignment": {
+          "state": "OBSERVE",
+          "basis": "declared_signals_only",
+          "decision": false
+        },
+        "communication": {
+          "mode": "CONSULTATION",
+          "counterpart": "BBX19",
+          "structural_options": [],
+          "direct_operational_answer": false,
+          "feedback_question": "What outcome would show that this intent was preserved?"
+        },
+        "missing": [],
+        "reflection_question": "What outcome would show that this intent was preserved?",
+        "created_at": "2026-12-24T07:21:17.036927Z",
+        "execution": {
+          "allowed": false,
+          "performed": false,
+          "reason": "BBEX perceives and preserves intent; BBX19 owns contextual decision and action."
+        }
+      },
+      "callbacks": {}
+    }
+  },
+  "stage": {
+    "task": "document",
+    "module": "Cast",
+    "request": {
+      "intent": "ทดสอบการค้นหาตัวช่วยสำหรับอ่านหมวด GitHub Discussions",
+      "payload": {},
+      "request_text": "---\nrequest_id: RQ-W3-GROUP-C-SUPPORT-DISC-20261224-001\nrequest_type: runtime_circuit\ntask_keyword: document\ntarget_module: Cast\nrequester: BBX19\npriority: LOW\nfinal_signoff_required: true\n---\n\n# กลุ่ม C — ทดสอบการค้นหาตัวช่วยสำหรับอ่านหมวด GitHub Discussions\n\nใบงานวินิจฉัยเส้นทางช่วยเหลือ ใช้ขั้น `document` ของ Cast เป็นจุดทดสอบที่คาดว่าจะยังคืนผลไม่ได้ ให้ Orchestration ลงหลักฐานการเลือกตัวช่วยหลังเกิด blocker ตาม capability ในแผน ใช้เฉพาะข้อมูลอ้างอิงที่ระบุและสิทธิ์ที่ host มีอยู่ หากไม่มีตัวช่วยให้คงสถานะ BLOCKED หากช่วยสำเร็จให้คืนงานด้วย RETURNED และเก็บหลักฐานการเลือกกับการตรวจผล\n\n```w3-circuit\n{\"stages\":[{\"task\":\"document\",\"module\":\"Cast\",\"request\":{\"intent\":\"ทดสอบการค้นหาตัวช่วยสำหรับอ่านหมวด GitHub Discussions\",\"payload\":{}},\"support\":{\"capability\":\"github_discussion_catalog_read\",\"kind\":\"TOOL\",\"request\":{\"repository\":\"BBXDOO/W3_HB_team_BXCGICOG\"}}}]}\n```\n",
+      "_request_file": "requests/RQ-W3-GROUP-C-SUPPORT-DISC-20261224-001.md"
+    },
+    "support": {
+      "capability": "github_discussion_catalog_read",
+      "kind": "TOOL",
+      "request": {
+        "repository": "BBXDOO/W3_HB_team_BXCGICOG"
+      }
+    }
+  }
+}
