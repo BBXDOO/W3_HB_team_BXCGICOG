@@ -1,0 +1,45 @@
+{
+  "status": "COMPLETED",
+  "task": "design",
+  "module": "ChatGPT",
+  "output": "Inspected 7 systems; listed_checks=PASS; 0 separate follow-ups. Not a production chain certification.",
+  "agent_result": {
+    "contract_version": "1.0",
+    "module": "ChatGPT",
+    "task": "design",
+    "status": "COMPLETED",
+    "capability": "system_inspection",
+    "review": false,
+    "traceable": true,
+    "mutated": true,
+    "summary": "Inspected 7 systems; listed_checks=PASS; 0 separate follow-ups. Not a production chain certification.",
+    "artifacts": [
+      {
+        "path": "repo_events/system_inspections/runs/a5afce18c1584ae99b8200312be5024b/report.json",
+        "sha256": "d449f263987eec2bf4eff2c3fc4d6a60e2ba02f9878b2fc03e2f70abe982e2c6",
+        "kind": "w3.system_inspection.json"
+      }
+    ]
+  },
+  "result_validation": {
+    "status": "valid",
+    "module": "ChatGPT",
+    "missing_fields": [],
+    "invalid_fields": [],
+    "identity_missing_fields": [],
+    "blocking_status": null,
+    "mutated": true,
+    "traceable": true,
+    "review": false
+  },
+  "artifacts": [
+    {
+      "path": "repo_events/system_inspections/runs/a5afce18c1584ae99b8200312be5024b/report.json",
+      "sha256": "d449f263987eec2bf4eff2c3fc4d6a60e2ba02f9878b2fc03e2f70abe982e2c6",
+      "kind": "w3.system_inspection.json"
+    }
+  ],
+  "latency_ms": 7337,
+  "time": "2026-12-24T05:13:20Z",
+  "trace_id": "177b6bc36cbf45f18980e33596f4f356"
+}

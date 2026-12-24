@@ -1,0 +1,77 @@
+{
+  "task_id": "W3-ORC-1-50590133646452485480276521606",
+  "source_id": "RQ-W3-SYSTEM-INSPECTION-A-20261224-001",
+  "destination": {
+    "module": "ChatGPT",
+    "task": "design"
+  },
+  "payload": {
+    "request_id": "RQ-W3-SYSTEM-INSPECTION-A-20261224-001",
+    "source_request": "requests/RQ-W3-SYSTEM-INSPECTION-A-20261224-001.md",
+    "request_sha256": "7b0fc689f14db10f21902405b38db6b99e16ebacf6b7b1e5a8ef102739d78bc8",
+    "human_cycle": {
+      "version": 1,
+      "intent": {
+        "contract_version": "1.1",
+        "record_type": "w3.intent_record",
+        "record_profile": "perception_memory_alignment",
+        "intent_id": "BBEX-d93d96475625",
+        "record_id": "BBEX-d93d96475625-R40b61be6",
+        "module": "BBEX-Core",
+        "role": "perceptive_intent_anchor",
+        "state": "READY_FOR_ACTION",
+        "source": "BBX19",
+        "target": "W3",
+        "task": "RQ-W3-SYSTEM-INSPECTION-A-20261224-001",
+        "intent": "---\nrequest_id: RQ-W3-SYSTEM-INSPECTION-A-20261224-001\ntask_keyword: design\ntarget_module: ChatGPT\nrequester: BBX19\nrequest_type: runtime_circuit\nlanguage: th\npriority: NORMAL\nfinal_signoff_required: true\n---\n\n# กลุ่ม A — ตรวจระบบรอบเตรียมวาทะกรรมครั้งที่ 5\n\nต้นทาง [ประกาศ BBX19](../README.md) และการอนุญาตให้ดำเนินการในบทสนทนาวันที่ 24 ธันวาคม 2569 เวลาไทย รอบทดสอบปิดเวลา 06:00 น. วันที่ 26 ธันวาคม 2569\n\nเปิดใบงานนี้เป็นรอบแรกของกลุ่ม A ให้ ChatGPT ใช้ System Inspection ที่ลงทะเบียนไว้ รันบนสำเนาแยกและเก็บผลตามจริง Orchestration ส่งผลให้โมดูล Gemini ตรวจจากหลักฐานของรอบเดียวกัน ได้แก่ run ID, source manifest, hashes, pytest logs, JUnit และยอดผลทดสอบ\n\n```w3-circuit\n{\n  \"workflow\": \"system_inspection\",\n  \"input\": {\"payload\": {\"inspection\": \"w3_systems_v1\"}}\n}\n```\n\n## ผลที่ต้องส่งต่อ\n\n- ระบุ run ID และพาธรายงานโดยตรง ใช้ค่า PASS, FAIL, PARTIAL, BLOCKED หรือ TIMEOUT ตามหลักฐาน\n- เก็บข้อสงสัยและคำชี้แจงของคู่ตรวจตามกติกาคู่งาน แล้วส่งผลพร้อมหลักฐานให้ Copilot-GM จัดทำ Markdown ภาษาไทยรายเคสใน `system_observations/`\n- สูตรงานที่เรียกจากใบนี้มี ChatGPT และ Gemini การสรุปของ Copilot-GM เป็นขั้นส่งมอบแยกที่ต้องอ้างผลจาก Gemini ของรอบนี้\n- รายการตรวจเดิมครอบคลุม MPCP, E-CS, W3Lgu MFC, Cross-X, CROLL, Table-X และ PX รวมเคส EP_SIGNAL/คู่พาร์ทเนอร์ในชุด MPCP ให้ระบุระบบ เครื่องมือ และการทดสอบหลายเส้นทางที่ยังต้องเก็บหลักฐานแยกตามประกาศ\n\n[กติกาคู่งาน](../workflows/orchestration/definitions/PAIRED_WORK.md) · [รายการตรวจ Workbench](../w3_tool_store/agent_workbench/tools/system_inspection/README.md)",
+        "desired_outcome": "ผลตามคำร้องต้นทาง ผ่านการตรวจผลของแต่ละขั้น และเงื่อนไขตรวจรับที่ระบุ",
+        "constraints": [],
+        "non_goals": [],
+        "evidence": [
+          "requests/RQ-W3-SYSTEM-INSPECTION-A-20261224-001.md"
+        ],
+        "memory": {
+          "observations": [
+            "Outcome basis: source request and declared stage verification contract"
+          ],
+          "support_signals": [],
+          "drift_signals": [],
+          "append_only_intent": true
+        },
+        "alignment": {
+          "state": "OBSERVE",
+          "basis": "declared_signals_only",
+          "decision": false
+        },
+        "communication": {
+          "mode": "CONSULTATION",
+          "counterpart": "BBX19",
+          "structural_options": [],
+          "direct_operational_answer": false,
+          "feedback_question": "What outcome would show that this intent was preserved?"
+        },
+        "missing": [],
+        "reflection_question": "What outcome would show that this intent was preserved?",
+        "created_at": "2026-12-24T05:13:13.602682Z",
+        "execution": {
+          "allowed": false,
+          "performed": false,
+          "reason": "BBEX perceives and preserves intent; BBX19 owns contextual decision and action."
+        }
+      },
+      "callbacks": {}
+    }
+  },
+  "stage": {
+    "task": "design",
+    "module": "ChatGPT",
+    "request": {
+      "payload": {
+        "inspection": "w3_systems_v1"
+      },
+      "request_text": "---\nrequest_id: RQ-W3-SYSTEM-INSPECTION-A-20261224-001\ntask_keyword: design\ntarget_module: ChatGPT\nrequester: BBX19\nrequest_type: runtime_circuit\nlanguage: th\npriority: NORMAL\nfinal_signoff_required: true\n---\n\n# กลุ่ม A — ตรวจระบบรอบเตรียมวาทะกรรมครั้งที่ 5\n\nต้นทาง [ประกาศ BBX19](../README.md) และการอนุญาตให้ดำเนินการในบทสนทนาวันที่ 24 ธันวาคม 2569 เวลาไทย รอบทดสอบปิดเวลา 06:00 น. วันที่ 26 ธันวาคม 2569\n\nเปิดใบงานนี้เป็นรอบแรกของกลุ่ม A ให้ ChatGPT ใช้ System Inspection ที่ลงทะเบียนไว้ รันบนสำเนาแยกและเก็บผลตามจริง Orchestration ส่งผลให้โมดูล Gemini ตรวจจากหลักฐานของรอบเดียวกัน ได้แก่ run ID, source manifest, hashes, pytest logs, JUnit และยอดผลทดสอบ\n\n```w3-circuit\n{\n  \"workflow\": \"system_inspection\",\n  \"input\": {\"payload\": {\"inspection\": \"w3_systems_v1\"}}\n}\n```\n\n## ผลที่ต้องส่งต่อ\n\n- ระบุ run ID และพาธรายงานโดยตรง ใช้ค่า PASS, FAIL, PARTIAL, BLOCKED หรือ TIMEOUT ตามหลักฐาน\n- เก็บข้อสงสัยและคำชี้แจงของคู่ตรวจตามกติกาคู่งาน แล้วส่งผลพร้อมหลักฐานให้ Copilot-GM จัดทำ Markdown ภาษาไทยรายเคสใน `system_observations/`\n- สูตรงานที่เรียกจากใบนี้มี ChatGPT และ Gemini การสรุปของ Copilot-GM เป็นขั้นส่งมอบแยกที่ต้องอ้างผลจาก Gemini ของรอบนี้\n- รายการตรวจเดิมครอบคลุม MPCP, E-CS, W3Lgu MFC, Cross-X, CROLL, Table-X และ PX รวมเคส EP_SIGNAL/คู่พาร์ทเนอร์ในชุด MPCP ให้ระบุระบบ เครื่องมือ และการทดสอบหลายเส้นทางที่ยังต้องเก็บหลักฐานแยกตามประกาศ\n\n[กติกาคู่งาน](../workflows/orchestration/definitions/PAIRED_WORK.md) · [รายการตรวจ Workbench](../w3_tool_store/agent_workbench/tools/system_inspection/README.md)\n",
+      "_request_file": "requests/RQ-W3-SYSTEM-INSPECTION-A-20261224-001.md",
+      "intent": "RQ-W3-SYSTEM-INSPECTION-A-20261224-001"
+    }
+  }
+}

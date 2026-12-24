@@ -1,0 +1,17 @@
+{
+  "schema": "w3.human_callback/1",
+  "request_id": "RQ-W3-SYSTEM-INSPECTION-A-20261224-001",
+  "binding": {
+    "task_id": "W3-ORC-1-50590133646452485480276521606",
+    "request_sha256": "7b0fc689f14db10f21902405b38db6b99e16ebacf6b7b1e5a8ef102739d78bc8",
+    "stage_index": 1,
+    "stage_sha256": "daddc9f69e60765f3e238e13ce51037817d3b7fd6eaffb83cebb180203b99a06",
+    "result_sha256": "fe4186dc5a7acc7833a343b525fdfdabdac6e51ea2d9170c9d1f4cdc2966160d",
+    "intent_id": "BBEX-d93d96475625"
+  },
+  "kind": "DECISION",
+  "decision": "",
+  "reason": "",
+  "annotations": [],
+  "evidence": []
+}
