@@ -1,0 +1,18 @@
+{
+  "stages": [
+    {
+      "task": "governance",
+      "module": "Copilot-Gm",
+      "request": {
+        "payload": {
+          "operation": "inspection_case_summary",
+          "source_request": "RQ-W3-SYSTEM-INSPECTION-A-20261224-001",
+          "run_id": "a5afce18c1584ae99b8200312be5024b"
+        },
+        "request_text": "---\nrequest_id: RQ-W3-GROUP-A-SUMMARY-20261224-001\ntask_keyword: governance\ntarget_module: Copilot-Gm\nrequester: BBX19\nrequest_type: runtime_circuit\nlanguage: th\npriority: NORMAL\nfinal_signoff_required: true\n---\n\n# จัดทำรายงาน System Inspection รายเคส\n\nเรียก Copilot-Gm ผ่าน Orchestration เพื่อสรุปผลตรวจกลุ่ม A จากรันที่ Gemini ตรวจและ BBX19 ตรวจรับแล้ว เก็บรายงานภาษาไทยแบบ AMS ใน `system_observations/` ตาม [ใบส่งงาน](../Copilot-Gm/requests/RQ-W3-GROUP-A-SUMMARY-20261224-001.md)\n\n```w3-circuit\n{\n  \"stages\": [\n    {\n      \"task\": \"governance\",\n      \"module\": \"Copilot-Gm\",\n      \"request\": {\n        \"payload\": {\n          \"operation\": \"inspection_case_summary\",\n          \"source_request\": \"RQ-W3-SYSTEM-INSPECTION-A-20261224-001\",\n          \"run_id\": \"a5afce18c1584ae99b8200312be5024b\"\n        }\n      }\n    }\n  ]\n}\n```\n",
+        "_request_file": "requests/RQ-W3-GROUP-A-SUMMARY-20261224-001.md",
+        "intent": "RQ-W3-GROUP-A-SUMMARY-20261224-001"
+      }
+    }
+  ]
+}

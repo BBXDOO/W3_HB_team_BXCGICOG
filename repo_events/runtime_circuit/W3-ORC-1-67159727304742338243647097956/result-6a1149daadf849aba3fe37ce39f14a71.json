@@ -1,0 +1,45 @@
+{
+  "status": "COMPLETED",
+  "task": "governance",
+  "module": "Copilot-Gm",
+  "output": "สร้างรายงานรายเคสภาษาไทยจากหลักฐานที่ Gemini ตรวจแล้ว",
+  "agent_result": {
+    "contract_version": "1.0",
+    "module": "Copilot-Gm",
+    "task": "governance",
+    "status": "COMPLETED",
+    "capability": "inspection_case_summary",
+    "traceable": true,
+    "summary": "สร้างรายงานรายเคสภาษาไทยจากหลักฐานที่ Gemini ตรวจแล้ว",
+    "review": false,
+    "mutated": true,
+    "artifacts": [
+      {
+        "path": "system_observations/W3_SYSTEM_INSPECTION_a5afce18c1584ae99b8200312be5024b_CASES_TH.md",
+        "sha256": "77e24cf18818dcb3d6f81477d21f625ceb9216f15904b88e8639f923d8799abe",
+        "kind": "w3.inspection.cases.markdown"
+      }
+    ]
+  },
+  "result_validation": {
+    "status": "valid",
+    "module": "Copilot-Gm",
+    "missing_fields": [],
+    "invalid_fields": [],
+    "identity_missing_fields": [],
+    "blocking_status": null,
+    "mutated": true,
+    "traceable": true,
+    "review": false
+  },
+  "artifacts": [
+    {
+      "path": "system_observations/W3_SYSTEM_INSPECTION_a5afce18c1584ae99b8200312be5024b_CASES_TH.md",
+      "sha256": "77e24cf18818dcb3d6f81477d21f625ceb9216f15904b88e8639f923d8799abe",
+      "kind": "w3.inspection.cases.markdown"
+    }
+  ],
+  "latency_ms": 25,
+  "time": "2026-12-24T05:43:53Z",
+  "trace_id": "3a08ad908b7f4126bef1143f0a2d261d"
+}

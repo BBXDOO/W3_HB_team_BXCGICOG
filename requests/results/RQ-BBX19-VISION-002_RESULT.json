@@ -14,8 +14,8 @@
     "module": "BBX19",
     "error": "reconcile prior side effects before another action",
     "artifacts": [],
-    "time": "2026-12-24T05:13:13Z",
-    "trace_id": "b76d291ae57e4ee895c75fcf537042e5",
+    "time": "2026-12-24T05:43:53Z",
+    "trace_id": "61f628b3432c4945b8c0a01e9bf2332e",
     "reconciliation_required": true,
     "preserved_result": {
       "reported_result": null
@@ -31,9 +31,9 @@
   "callback_path": null,
   "intent_id": null,
   "checkin": {
-    "doc_id": "CID_@R000A1",
-    "entry_no": 45,
-    "path": "logs/check-in/CID_@R000A1.md"
+    "doc_id": "CID_@R000A2",
+    "entry_no": 1,
+    "path": "logs/check-in/CID_@R000A2.md"
   },
   "request_log": "logs/request_cycle/RQ-BBX19-VISION-002.md",
   "final_signoff_required": true,

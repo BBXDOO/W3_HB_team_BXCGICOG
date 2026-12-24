@@ -160,9 +160,9 @@
   "orchestration_evidence": "repo_events/W3-ORC-20261003-2021077697.json",
   "final_signoff": "repo_events/RQ-COPILOT-GM-THAI-MARKDOWN-GUIDE-001_FINAL_SIGNOFF.md",
   "checkin": {
-    "doc_id": "CID_@R000A1",
-    "entry_no": 48,
-    "path": "logs/check-in/CID_@R000A1.md"
+    "doc_id": "CID_@R000A2",
+    "entry_no": 4,
+    "path": "logs/check-in/CID_@R000A2.md"
   },
   "request_log": "logs/request_cycle/RQ-COPILOT-GM-THAI-MARKDOWN-GUIDE-001.md",
   "final_signoff_required": true,

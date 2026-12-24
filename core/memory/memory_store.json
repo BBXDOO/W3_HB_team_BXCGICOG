@@ -1878,6 +1878,61 @@
         "completed"
       ],
       "score": 5
+    },
+    {
+      "id": "9f208087-9b8e-49e4-8c7c-14128756505a",
+      "timestamp": "2026-12-24T05:43:53.308106Z",
+      "type": "runtime_result",
+      "source": "BBX19",
+      "topic": "vision",
+      "content": "{\"artifacts\": [], \"error\": \"reconcile prior side effects before another action\", \"module\": \"BBX19\", \"mutated\": false, \"orchestration_evidence\": \"repo_events/runtime_circuit/tasks/W3-ORC-1-8235376266004825787077647395.json\", \"preserved_result\": {\"reported_result\": null}, \"reconciliation_required\": true, \"status\": \"BLOCKED\", \"task\": \"vision\", \"time\": \"2026-12-24T05:43:53Z\", \"trace_id\": \"61f628b3432c4945b8c0a01e9bf2332e\"}",
+      "tags": [
+        "runtime",
+        "request_cycle",
+        "blocked"
+      ],
+      "score": 1
+    },
+    {
+      "id": "8446bba5-1d85-4d6b-a26b-107256041f36",
+      "timestamp": "2026-12-24T05:43:53.322425Z",
+      "type": "runtime_result",
+      "source": "Copilot-Gm",
+      "topic": "structural_review",
+      "content": "{\"action\": \"governance_concept_coverage_review\", \"artifacts\": [], \"authority\": {\"decision_allowed\": false, \"merge_allowed\": false, \"truth_mutation_allowed\": false}, \"continuity\": {\"next_step\": \"Governance review requires explicit document text or supporting evidence.\", \"persisted\": false, \"persistence_owner\": \"dispatcher_or_storage_layer\", \"progress_entry\": {\"module\": \"Copilot-Gm\", \"mutated\": false, \"status\": \"REVIEW_REQUIRED\", \"task\": \"structural_review\"}, \"reflection_entry\": {\"insight\": \"Copilot-Gm did not complete the governance coverage review.\", \"module\": \"Copilot-Gm\", \"next_attention\": \"verify missing evidence and continue iteration\", \"status\": \"REVIEW_REQUIRED\", \"task\": \"structural_review\"}}, \"contract_version\": \"1.2\", \"decision\": \"missing_governance_evidence\", \"details\": {\"authority_granted\": false, \"evidence_supplied\": false, \"evidence_type\": \"none\", \"governance_scope\": \"concept_coverage_only\", \"merge_performed\": false}, \"evidence\": [{\"evidence_class\": \"execution_trace\", \"label\": \"Copilot-Gm summary\", \"type\": \"summary\", \"value\": \"Copilot-Gm did not complete the governance coverage review.\"}, {\"evidence_class\": \"execution_trace\", \"label\": \"Copilot-Gm status\", \"type\": \"status\", \"value\": \"REVIEW_REQUIRED\"}], \"module\": \"Copilot-Gm\", \"mutated\": false, \"preload\": {\"context_valid\": true, \"decisions_count\": 0, \"expectations_count\": 0, \"has_progress\": false, \"notes_count\": 0}, \"reason\": \"Governance review requires explicit document text or supporting evidence.\", \"reflection\": {\"insight\": \"Copilot-Gm did not complete the governance coverage review.\", \"module\": \"Copilot-Gm\", \"next_attention\": \"verify missing evidence and continue iteration\", \"status\": \"REVIEW_REQUIRED\", \"task\": \"structural_review\"}, \"result\": {\"coverage_ratio\": 0.0, \"found_terms\": [], \"min_coverage\": 0.5, \"missing_terms\": [\"governance\", \"policy\", \"compliance\", \"structural consistency\"], \"required_terms\": [\"governance\", \"policy\", \"compliance\", \"structural consistency\"]}, \"review\": true, \"role\": \"governance\", \"status\": \"REVIEW_REQUIRED\", \"summary\": \"Copilot-Gm did not complete the governance coverage review.\", \"task\": \"structural_review\", \"traceable\": true}",
+      "tags": [
+        "runtime",
+        "request_cycle",
+        "review_required"
+      ],
+      "score": 1
+    },
+    {
+      "id": "939cb769-9262-405b-978a-2a3b58dfe26f",
+      "timestamp": "2026-12-24T05:43:53.377685Z",
+      "type": "runtime_result",
+      "source": "Copilot-Gm",
+      "topic": "governance",
+      "content": "{\"artifacts\": [{\"kind\": \"w3.inspection.cases.markdown\", \"path\": \"system_observations/W3_SYSTEM_INSPECTION_a5afce18c1584ae99b8200312be5024b_CASES_TH.md\", \"sha256\": \"77e24cf18818dcb3d6f81477d21f625ceb9216f15904b88e8639f923d8799abe\"}], \"capability\": \"inspection_case_summary\", \"contract_version\": \"1.0\", \"module\": \"Copilot-Gm\", \"mutated\": true, \"reported_status\": \"COMPLETED\", \"result_validation\": {\"blocking_status\": null, \"identity_missing_fields\": [], \"invalid_fields\": [], \"missing_fields\": [], \"module\": \"Copilot-Gm\", \"mutated\": true, \"review\": false, \"status\": \"valid\", \"traceable\": true}, \"review\": false, \"source_id\": \"RQ-W3-GROUP-A-SUMMARY-20261224-001\", \"status\": \"COMPLETED\", \"summary\": \"สร้างรายงานรายเคสภาษาไทยจากหลักฐานที่ Gemini ตรวจแล้ว\", \"task\": \"governance\", \"task_id\": \"W3-ORC-1-67159727304742338243647097956\", \"trace_id\": \"3a08ad908b7f4126bef1143f0a2d261d\", \"traceable\": true}",
+      "tags": [
+        "runtime",
+        "success"
+      ],
+      "score": 5
+    },
+    {
+      "id": "c86c0333-74b3-493e-8489-5185dcebe61f",
+      "timestamp": "2026-12-24T05:43:53.392629Z",
+      "type": "runtime_result",
+      "source": "Copilot-Gm",
+      "topic": "governance",
+      "content": "{\"agent_result\": {\"artifacts\": [{\"kind\": \"w3.inspection.cases.markdown\", \"path\": \"system_observations/W3_SYSTEM_INSPECTION_a5afce18c1584ae99b8200312be5024b_CASES_TH.md\", \"sha256\": \"77e24cf18818dcb3d6f81477d21f625ceb9216f15904b88e8639f923d8799abe\"}], \"capability\": \"inspection_case_summary\", \"contract_version\": \"1.0\", \"module\": \"Copilot-Gm\", \"mutated\": true, \"review\": false, \"status\": \"COMPLETED\", \"summary\": \"สร้างรายงานรายเคสภาษาไทยจากหลักฐานที่ Gemini ตรวจแล้ว\", \"task\": \"governance\", \"traceable\": true}, \"artifacts\": [{\"kind\": \"w3.inspection.cases.markdown\", \"path\": \"system_observations/W3_SYSTEM_INSPECTION_a5afce18c1584ae99b8200312be5024b_CASES_TH.md\", \"sha256\": \"77e24cf18818dcb3d6f81477d21f625ceb9216f15904b88e8639f923d8799abe\"}], \"callback_path\": \"BBEX-Core/private/callback/responses/W3-ORC-1-67159727304742338243647097956-c1959e8b30d6.json\", \"circuit_revision\": \"ea8f6834abbca9b0827b060bb14659c9ee8b52884d366a63c48171c82c4c29b3\", \"closed\": false, \"intent_id\": \"BBEX-3f6fbf5af653\", \"module\": \"Copilot-Gm\", \"mutated\": true, \"orchestration_evidence\": \"repo_events/runtime_circuit/tasks/W3-ORC-1-67159727304742338243647097956.json\", \"output\": \"Request RQ-W3-GROUP-A-SUMMARY-20261224-001: WAITING_HUMAN; 1 executor result(s), 1 file artifact(s).\", \"review\": true, \"stage_results\": [{\"agent_result\": {\"artifacts\": [{\"kind\": \"w3.inspection.cases.markdown\", \"path\": \"system_observations/W3_SYSTEM_INSPECTION_a5afce18c1584ae99b8200312be5024b_CASES_TH.md\", \"sha256\": \"77e24cf18818dcb3d6f81477d21f625ceb9216f15904b88e8639f923d8799abe\"}], \"capability\": \"inspection_case_summary\", \"contract_version\": \"1.0\", \"module\": \"Copilot-Gm\", \"mutated\": true, \"review\": false, \"status\": \"COMPLETED\", \"summary\": \"สร้างรายงานรายเคสภาษาไทยจากหลักฐานที่ Gemini ตรวจแล้ว\", \"task\": \"governance\", \"traceable\": true}, \"artifacts\": [{\"kind\": \"w3.inspection.cases.markdown\", \"path\": \"system_observations/W3_SYSTEM_INSPECTION_a5afce18c1584ae99b8200312be5024b_CASES_TH.md\", \"sha256\": \"77e24cf18818dcb3d6f81477d21f625ceb9216f15904b88e8639f923d8799abe\"}], \"latency_ms\": 25, \"module\": \"Copilot-Gm\", \"output\": \"สร้างรายงานรายเคสภาษาไทยจากหลักฐานที่ Gemini ตรวจแล้ว\", \"result_validation\": {\"blocking_status\": null, \"identity_missing_fields\": [], \"invalid_fields\": [], \"missing_fields\": [], \"module\": \"Copilot-Gm\", \"mutated\": true, \"review\": false, \"status\": \"valid\", \"traceable\": true}, \"status\": \"COMPLETED\", \"task\": \"governance\", \"time\": \"2026-12-24T05:43:53Z\", \"trace_id\": \"3a08ad908b7f4126bef1143f0a2d261d\"}], \"status\": \"WAITING_HUMAN\", \"task\": \"runtime_circuit\", \"time\": \"2026-12-24T05:43:53Z\", \"trace_id\": \"3a08ad908b7f4126bef1143f0a2d261d\"}",
+      "tags": [
+        "runtime",
+        "request_cycle",
+        "waiting_human"
+      ],
+      "score": 1
     }
   ],
   "runtime": {

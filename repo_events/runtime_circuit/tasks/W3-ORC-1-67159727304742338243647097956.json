@@ -1,0 +1,206 @@
+{
+  "task_id": "W3-ORC-1-67159727304742338243647097956",
+  "type": "REQUEST",
+  "priority": "NORMAL",
+  "origin": {
+    "module": "BBX19",
+    "tier": 0
+  },
+  "payload": {
+    "request_id": "RQ-W3-GROUP-A-SUMMARY-20261224-001",
+    "source_request": "requests/RQ-W3-GROUP-A-SUMMARY-20261224-001.md",
+    "request_sha256": "7cceb813163658250fe095c17eee15476c4e37148b9451513febbbe7e213b423",
+    "human_cycle": {
+      "version": 1,
+      "intent": {
+        "contract_version": "1.1",
+        "record_type": "w3.intent_record",
+        "record_profile": "perception_memory_alignment",
+        "intent_id": "BBEX-3f6fbf5af653",
+        "record_id": "BBEX-3f6fbf5af653-R045a9087",
+        "module": "BBEX-Core",
+        "role": "perceptive_intent_anchor",
+        "state": "READY_FOR_ACTION",
+        "source": "BBX19",
+        "target": "W3",
+        "task": "RQ-W3-GROUP-A-SUMMARY-20261224-001",
+        "intent": "---\nrequest_id: RQ-W3-GROUP-A-SUMMARY-20261224-001\ntask_keyword: governance\ntarget_module: Copilot-Gm\nrequester: BBX19\nrequest_type: runtime_circuit\nlanguage: th\npriority: NORMAL\nfinal_signoff_required: true\n---\n\n# จัดทำรายงาน System Inspection รายเคส\n\nเรียก Copilot-Gm ผ่าน Orchestration เพื่อสรุปผลตรวจกลุ่ม A จากรันที่ Gemini ตรวจและ BBX19 ตรวจรับแล้ว เก็บรายงานภาษาไทยแบบ AMS ใน `system_observations/` ตาม [ใบส่งงาน](../Copilot-Gm/requests/RQ-W3-GROUP-A-SUMMARY-20261224-001.md)\n\n```w3-circuit\n{\n  \"stages\": [\n    {\n      \"task\": \"governance\",\n      \"module\": \"Copilot-Gm\",\n      \"request\": {\n        \"payload\": {\n          \"operation\": \"inspection_case_summary\",\n          \"source_request\": \"RQ-W3-SYSTEM-INSPECTION-A-20261224-001\",\n          \"run_id\": \"a5afce18c1584ae99b8200312be5024b\"\n        }\n      }\n    }\n  ]\n}\n```",
+        "desired_outcome": "ผลตามคำร้องต้นทาง ผ่านการตรวจผลของแต่ละขั้น และเงื่อนไขตรวจรับที่ระบุ",
+        "constraints": [],
+        "non_goals": [],
+        "evidence": [
+          "requests/RQ-W3-GROUP-A-SUMMARY-20261224-001.md"
+        ],
+        "memory": {
+          "observations": [
+            "Outcome basis: source request and declared stage verification contract"
+          ],
+          "support_signals": [],
+          "drift_signals": [],
+          "append_only_intent": true
+        },
+        "alignment": {
+          "state": "OBSERVE",
+          "basis": "declared_signals_only",
+          "decision": false
+        },
+        "communication": {
+          "mode": "CONSULTATION",
+          "counterpart": "BBX19",
+          "structural_options": [],
+          "direct_operational_answer": false,
+          "feedback_question": "What outcome would show that this intent was preserved?"
+        },
+        "missing": [],
+        "reflection_question": "What outcome would show that this intent was preserved?",
+        "created_at": "2026-12-24T05:43:53.340614Z",
+        "execution": {
+          "allowed": false,
+          "performed": false,
+          "reason": "BBEX perceives and preserves intent; BBX19 owns contextual decision and action."
+        }
+      },
+      "callbacks": {},
+      "response_path": "BBEX-Core/private/callback/responses/W3-ORC-1-67159727304742338243647097956-c1959e8b30d6.json"
+    }
+  },
+  "source_id": "RQ-W3-GROUP-A-SUMMARY-20261224-001",
+  "created_at": "2026-12-24T05:43:53.338420Z",
+  "updated_at": "2026-12-24T05:43:53.387024Z",
+  "status": "WAITING_HUMAN",
+  "destination": {
+    "module": "Copilot-Gm",
+    "task": "governance"
+  },
+  "route": [
+    {
+      "destination": {
+        "module": "Copilot-Gm",
+        "task": "governance"
+      },
+      "at": "2026-12-24T05:43:53.347986Z",
+      "notification": "repo_events/runtime_circuit/W3-ORC-1-67159727304742338243647097956/handoff-624ca7124994440dbba624fd56678704.json"
+    }
+  ],
+  "history": [
+    {
+      "at": "2026-12-24T05:43:53.338420Z",
+      "event": "RECEIVED",
+      "actor": "BBX19",
+      "detail": "intake"
+    },
+    {
+      "at": "2026-12-24T05:43:53.342381Z",
+      "event": "INSPECTING",
+      "actor": "Orchestration",
+      "detail": "explicit stage inspected"
+    },
+    {
+      "at": "2026-12-24T05:43:53.342393Z",
+      "event": "QUEUED",
+      "actor": "Orchestration",
+      "detail": "stage ready"
+    },
+    {
+      "at": "2026-12-24T05:43:53.348007Z",
+      "event": "ROUTED",
+      "actor": "Orchestration",
+      "detail": "handoff delivered"
+    },
+    {
+      "at": "2026-12-24T05:43:53.348558Z",
+      "event": "ACKNOWLEDGED",
+      "actor": "local-runtime",
+      "detail": "local invocation accepted; not an external AI acknowledgement"
+    },
+    {
+      "at": "2026-12-24T05:43:53.348571Z",
+      "event": "IN_PROGRESS",
+      "actor": "Copilot-Gm",
+      "detail": "executor starting"
+    },
+    {
+      "at": "2026-12-24T05:43:53.386118Z",
+      "event": "VERIFYING",
+      "actor": "trusted-verifier",
+      "detail": "stage postcondition verified"
+    },
+    {
+      "at": "2026-12-24T05:43:53.387024Z",
+      "event": "WAITING_HUMAN",
+      "actor": "Orchestration",
+      "detail": "human review of verified stage"
+    }
+  ],
+  "evidence": [
+    {
+      "at": "2026-12-24T05:43:53.341495Z",
+      "actor": "pipeline-plan",
+      "ref": "repo_events/runtime_circuit/W3-ORC-1-67159727304742338243647097956/pipeline-67458d2cec084e56aff9d03a3451ea21.json"
+    },
+    {
+      "at": "2026-12-24T05:43:53.348007Z",
+      "ref": "repo_events/runtime_circuit/W3-ORC-1-67159727304742338243647097956/handoff-624ca7124994440dbba624fd56678704.json",
+      "actor": "Orchestration"
+    },
+    {
+      "at": "2026-12-24T05:43:53.348558Z",
+      "ref": "repo_events/runtime_circuit/W3-ORC-1-67159727304742338243647097956/ack-84ebbe8909be4b43979561a7336d7a7e.json",
+      "actor": "local-runtime"
+    },
+    {
+      "at": "2026-12-24T05:43:53.382039Z",
+      "actor": "runtime-result",
+      "ref": "repo_events/runtime_circuit/W3-ORC-1-67159727304742338243647097956/result-6a1149daadf849aba3fe37ce39f14a71.json"
+    },
+    {
+      "at": "2026-12-24T05:43:53.386118Z",
+      "ref": "repo_events/runtime_circuit/W3-ORC-1-67159727304742338243647097956/verification-e84aa5112d884b7f8ad1fd174009e294.json",
+      "actor": "trusted-verifier"
+    }
+  ],
+  "blocker": null,
+  "support": [],
+  "human_review_required": true,
+  "human_approval": null,
+  "mutated": true,
+  "completed_at": null,
+  "runtime_circuit": {
+    "version": 1,
+    "stages": [
+      {
+        "task": "governance",
+        "module": "Copilot-Gm",
+        "request": {
+          "payload": {
+            "operation": "inspection_case_summary",
+            "source_request": "RQ-W3-SYSTEM-INSPECTION-A-20261224-001",
+            "run_id": "a5afce18c1584ae99b8200312be5024b"
+          },
+          "request_text": "---\nrequest_id: RQ-W3-GROUP-A-SUMMARY-20261224-001\ntask_keyword: governance\ntarget_module: Copilot-Gm\nrequester: BBX19\nrequest_type: runtime_circuit\nlanguage: th\npriority: NORMAL\nfinal_signoff_required: true\n---\n\n# จัดทำรายงาน System Inspection รายเคส\n\nเรียก Copilot-Gm ผ่าน Orchestration เพื่อสรุปผลตรวจกลุ่ม A จากรันที่ Gemini ตรวจและ BBX19 ตรวจรับแล้ว เก็บรายงานภาษาไทยแบบ AMS ใน `system_observations/` ตาม [ใบส่งงาน](../Copilot-Gm/requests/RQ-W3-GROUP-A-SUMMARY-20261224-001.md)\n\n```w3-circuit\n{\n  \"stages\": [\n    {\n      \"task\": \"governance\",\n      \"module\": \"Copilot-Gm\",\n      \"request\": {\n        \"payload\": {\n          \"operation\": \"inspection_case_summary\",\n          \"source_request\": \"RQ-W3-SYSTEM-INSPECTION-A-20261224-001\",\n          \"run_id\": \"a5afce18c1584ae99b8200312be5024b\"\n        }\n      }\n    }\n  ]\n}\n```\n",
+          "_request_file": "requests/RQ-W3-GROUP-A-SUMMARY-20261224-001.md",
+          "intent": "RQ-W3-GROUP-A-SUMMARY-20261224-001"
+        }
+      }
+    ],
+    "index": 0,
+    "effective_stage": {
+      "task": "governance",
+      "module": "Copilot-Gm",
+      "request": {
+        "payload": {
+          "operation": "inspection_case_summary",
+          "source_request": "RQ-W3-SYSTEM-INSPECTION-A-20261224-001",
+          "run_id": "a5afce18c1584ae99b8200312be5024b"
+        },
+        "request_text": "---\nrequest_id: RQ-W3-GROUP-A-SUMMARY-20261224-001\ntask_keyword: governance\ntarget_module: Copilot-Gm\nrequester: BBX19\nrequest_type: runtime_circuit\nlanguage: th\npriority: NORMAL\nfinal_signoff_required: true\n---\n\n# จัดทำรายงาน System Inspection รายเคส\n\nเรียก Copilot-Gm ผ่าน Orchestration เพื่อสรุปผลตรวจกลุ่ม A จากรันที่ Gemini ตรวจและ BBX19 ตรวจรับแล้ว เก็บรายงานภาษาไทยแบบ AMS ใน `system_observations/` ตาม [ใบส่งงาน](../Copilot-Gm/requests/RQ-W3-GROUP-A-SUMMARY-20261224-001.md)\n\n```w3-circuit\n{\n  \"stages\": [\n    {\n      \"task\": \"governance\",\n      \"module\": \"Copilot-Gm\",\n      \"request\": {\n        \"payload\": {\n          \"operation\": \"inspection_case_summary\",\n          \"source_request\": \"RQ-W3-SYSTEM-INSPECTION-A-20261224-001\",\n          \"run_id\": \"a5afce18c1584ae99b8200312be5024b\"\n        }\n      }\n    }\n  ]\n}\n```\n",
+        "_request_file": "requests/RQ-W3-GROUP-A-SUMMARY-20261224-001.md",
+        "intent": "RQ-W3-GROUP-A-SUMMARY-20261224-001"
+      }
+    },
+    "result_ref": "repo_events/runtime_circuit/W3-ORC-1-67159727304742338243647097956/result-6a1149daadf849aba3fe37ce39f14a71.json",
+    "previous_result_ref": null,
+    "verified": true,
+    "review_policy": "final"
+  }
+}
