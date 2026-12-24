@@ -111,7 +111,15 @@ def make_runtime(root, *, executors=None, verifiers=None):
                            checked_agent_result=previous)
             return outcome
         return get_agent('Gemini').execute(job, plan, context)
-    handlers = {'LRC2': lrc2, 'Gemini': gemini, 'ChatGPT': chatgpt, **(executors or {})}
+    def copilot_gm(job, plan, context):
+        payload = context.get('payload')
+        if job == 'governance' and isinstance(payload, dict) and payload.get('operation') == 'inspection_case_summary':
+            from tools.copilot_inspection_summary import execute
+            return execute(root, job, payload)
+        return get_agent('Copilot-Gm').execute(job, plan, context)
+
+    handlers = {'LRC2': lrc2, 'Gemini': gemini, 'ChatGPT': chatgpt,
+                'Copilot-Gm': copilot_gm, **(executors or {})}
     policies = dict(verifiers or {})
     def runner(job, request, *, authority_context=None):
         return engine_v2.run(job, request, authority_context=authority_context, executors=handlers)
@@ -125,6 +133,9 @@ def make_runtime(root, *, executors=None, verifiers=None):
         elif capability == 'system_inspection_verified':
             checks = inspection_checks(agent['checked_agent_result'])
             checks.append({'name': 'gemini_verified', 'passed': agent.get('decision') == 'VERIFIED'})
+        elif capability == 'inspection_case_summary':
+            from tools.copilot_inspection_summary import verify
+            return verify(root, stage['request']['payload'], agent)
         elif capability == 'adopted_document_result':
             from tools.document_creation_flow import _document_checks
             try:
