@@ -12,6 +12,6 @@
   "kind": "DECISION",
   "decision": "APPROVE",
   "reason": "ตรวจผลแล้ว รับผล System Inspection รอบนี้",
-  "annotations": [],
+  "annotations": ["รับผลการตรวจ 7 ระบบในรอบนี้"],
   "evidence": []
 }
