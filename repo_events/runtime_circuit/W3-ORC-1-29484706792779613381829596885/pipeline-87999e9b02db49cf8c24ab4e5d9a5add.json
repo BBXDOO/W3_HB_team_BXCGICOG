@@ -1,0 +1,20 @@
+{
+  "stages": [
+    {
+      "task": "design",
+      "module": "ChatGPT",
+      "request": {
+        "intent": "เลือกสองเส้นทางเพื่อคืนบิตต้นทางเมื่อเส้นทาง EP_SIGNAL โดยตรงใช้งานไม่ได้",
+        "payload": {
+          "operation": "signal_roundtrip",
+          "bits": "000010111",
+          "excluded_routes": [
+            "ep_signal"
+          ]
+        },
+        "request_text": "---\nrequest_id: RQ-CHATGPT-SIGNAL-ROUNDTRIP-20261224-001\nrequest_type: runtime_circuit\ntask_keyword: design\ntarget_module: ChatGPT\nrequester: BBX19\npriority: NORMAL\nfinal_signoff_required: true\n---\n\n# ยืนยันเส้นทางสำรองของโมดูล ChatGPT ผ่าน Orchestration\n\nให้โมดูล ChatGPT เลือกและรันสองเส้นทางเพื่อคืนบิตให้ตรงกับต้นทาง โดยจำลองการงดเส้นทาง EP_SIGNAL โดยตรง ใช้ข้อมูลสังเคราะห์และส่งผลรายเส้นทางกลับให้ Orchestration ตรวจหลักฐานก่อนส่งให้ BBX19 ตรวจรับ\n\n```w3-circuit\n{\"stages\":[{\"task\":\"design\",\"module\":\"ChatGPT\",\"request\":{\"intent\":\"เลือกสองเส้นทางเพื่อคืนบิตต้นทางเมื่อเส้นทาง EP_SIGNAL โดยตรงใช้งานไม่ได้\",\"payload\":{\"operation\":\"signal_roundtrip\",\"bits\":\"000010111\",\"excluded_routes\":[\"ep_signal\"]}}}]}\n```\n",
+        "_request_file": "requests/RQ-CHATGPT-SIGNAL-ROUNDTRIP-20261224-001.md"
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "w3.human_callback/1",
+  "request_id": "RQ-CHATGPT-SIGNAL-ROUNDTRIP-20261224-001",
+  "binding": {
+    "task_id": "W3-ORC-1-29484706792779613381829596885",
+    "request_sha256": "527784b1de9e481151ef32e5fa98a00f188f35052680d9221c6fc3ec96abea61",
+    "stage_index": 0,
+    "stage_sha256": "6a56c2cfce41b35aa32135678568d6bb4ad396915bca6eb286d88ffb66aa0237",
+    "result_sha256": "399335a22d0e5a9577f97648251556abdbc90bf487d142dd911d91f41729f895",
+    "intent_id": "BBEX-f8dd3065f562"
+  },
+  "kind": "DECISION",
+  "decision": "",
+  "reason": "",
+  "annotations": [],
+  "evidence": []
+}

@@ -1,0 +1,66 @@
+{
+  "status": "COMPLETED",
+  "task": "design",
+  "module": "ChatGPT",
+  "output": "Two routes reproduced the input exactly.",
+  "agent_result": {
+    "contract_version": "1.0",
+    "module": "ChatGPT",
+    "task": "design",
+    "trace_id": "a5ac8a442159448c97129c3bcd2384a4",
+    "capability": "signal_roundtrip",
+    "status": "COMPLETED",
+    "artifacts": [],
+    "mutated": false,
+    "traceable": true,
+    "review": false,
+    "idp": {
+      "path": "core/identity/profiles/ChatGPT.idp.json",
+      "version": "2.1"
+    },
+    "input_bits": 9,
+    "input_sha256": "d6d7361ff18d7a8186a48d242cb559e2f57b3cfa7a20bee7eb5d794a97096273",
+    "plan": {
+      "goal": "exact_binary_roundtrip",
+      "candidates": [
+        "rytm",
+        "file_void"
+      ],
+      "excluded": [
+        "ep_signal"
+      ]
+    },
+    "receipts": [
+      {
+        "route": "rytm",
+        "source": "protocol/EP_SIGNAL/rytm.py",
+        "status": "PASS",
+        "output_sha256": "d6d7361ff18d7a8186a48d242cb559e2f57b3cfa7a20bee7eb5d794a97096273",
+        "packet_chars": 14
+      },
+      {
+        "route": "file_void",
+        "source": "protocol/files_void/core.py",
+        "status": "PASS",
+        "output_sha256": "d6d7361ff18d7a8186a48d242cb559e2f57b3cfa7a20bee7eb5d794a97096273",
+        "state": "RELEASED"
+      }
+    ],
+    "summary": "Two routes reproduced the input exactly."
+  },
+  "result_validation": {
+    "status": "valid",
+    "module": "ChatGPT",
+    "missing_fields": [],
+    "invalid_fields": [],
+    "identity_missing_fields": [],
+    "blocking_status": null,
+    "mutated": false,
+    "traceable": true,
+    "review": false
+  },
+  "artifacts": [],
+  "latency_ms": 9,
+  "time": "2026-12-24T07:07:40Z",
+  "trace_id": "a5ac8a442159448c97129c3bcd2384a4"
+}

@@ -9,7 +9,7 @@
 - substitution: `false`
 - task: `vision`
 - status: `BLOCKED`
-- trace_id: `7f57b24f33c145c3a7d584212cbbf2bf`
+- trace_id: `7e90ace0e5924a7898a6aaf4b7244bd6`
 - result: `requests/results/RQ-BBX19-VISION-002_RESULT.json`
 - final_signoff_required: `true`
 - closed: `false`

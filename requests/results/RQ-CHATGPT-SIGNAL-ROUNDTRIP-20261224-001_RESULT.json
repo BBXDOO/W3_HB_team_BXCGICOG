@@ -1,0 +1,159 @@
+{
+  "request_id": "RQ-CHATGPT-SIGNAL-ROUNDTRIP-20261224-001",
+  "source_request": "requests/RQ-CHATGPT-SIGNAL-ROUNDTRIP-20261224-001.md",
+  "target_module": "ChatGPT",
+  "target_module_requested": "ChatGPT",
+  "target_resolution_warning": null,
+  "preferred_module": "ChatGPT",
+  "executed_by": "ChatGPT",
+  "substitution": false,
+  "task_keyword": "design",
+  "runtime_result": {
+    "status": "WAITING_HUMAN",
+    "task": "runtime_circuit",
+    "module": "ChatGPT",
+    "output": "Request RQ-CHATGPT-SIGNAL-ROUNDTRIP-20261224-001: WAITING_HUMAN; 1 executor result(s), 0 file artifact(s).",
+    "agent_result": {
+      "contract_version": "1.0",
+      "module": "ChatGPT",
+      "task": "design",
+      "trace_id": "a5ac8a442159448c97129c3bcd2384a4",
+      "capability": "signal_roundtrip",
+      "status": "COMPLETED",
+      "artifacts": [],
+      "mutated": false,
+      "traceable": true,
+      "review": false,
+      "idp": {
+        "path": "core/identity/profiles/ChatGPT.idp.json",
+        "version": "2.1"
+      },
+      "input_bits": 9,
+      "input_sha256": "d6d7361ff18d7a8186a48d242cb559e2f57b3cfa7a20bee7eb5d794a97096273",
+      "plan": {
+        "goal": "exact_binary_roundtrip",
+        "candidates": [
+          "rytm",
+          "file_void"
+        ],
+        "excluded": [
+          "ep_signal"
+        ]
+      },
+      "receipts": [
+        {
+          "route": "rytm",
+          "source": "protocol/EP_SIGNAL/rytm.py",
+          "status": "PASS",
+          "output_sha256": "d6d7361ff18d7a8186a48d242cb559e2f57b3cfa7a20bee7eb5d794a97096273",
+          "packet_chars": 14
+        },
+        {
+          "route": "file_void",
+          "source": "protocol/files_void/core.py",
+          "status": "PASS",
+          "output_sha256": "d6d7361ff18d7a8186a48d242cb559e2f57b3cfa7a20bee7eb5d794a97096273",
+          "state": "RELEASED"
+        }
+      ],
+      "summary": "Two routes reproduced the input exactly."
+    },
+    "stage_results": [
+      {
+        "status": "COMPLETED",
+        "task": "design",
+        "module": "ChatGPT",
+        "output": "Two routes reproduced the input exactly.",
+        "agent_result": {
+          "contract_version": "1.0",
+          "module": "ChatGPT",
+          "task": "design",
+          "trace_id": "a5ac8a442159448c97129c3bcd2384a4",
+          "capability": "signal_roundtrip",
+          "status": "COMPLETED",
+          "artifacts": [],
+          "mutated": false,
+          "traceable": true,
+          "review": false,
+          "idp": {
+            "path": "core/identity/profiles/ChatGPT.idp.json",
+            "version": "2.1"
+          },
+          "input_bits": 9,
+          "input_sha256": "d6d7361ff18d7a8186a48d242cb559e2f57b3cfa7a20bee7eb5d794a97096273",
+          "plan": {
+            "goal": "exact_binary_roundtrip",
+            "candidates": [
+              "rytm",
+              "file_void"
+            ],
+            "excluded": [
+              "ep_signal"
+            ]
+          },
+          "receipts": [
+            {
+              "route": "rytm",
+              "source": "protocol/EP_SIGNAL/rytm.py",
+              "status": "PASS",
+              "output_sha256": "d6d7361ff18d7a8186a48d242cb559e2f57b3cfa7a20bee7eb5d794a97096273",
+              "packet_chars": 14
+            },
+            {
+              "route": "file_void",
+              "source": "protocol/files_void/core.py",
+              "status": "PASS",
+              "output_sha256": "d6d7361ff18d7a8186a48d242cb559e2f57b3cfa7a20bee7eb5d794a97096273",
+              "state": "RELEASED"
+            }
+          ],
+          "summary": "Two routes reproduced the input exactly."
+        },
+        "result_validation": {
+          "status": "valid",
+          "module": "ChatGPT",
+          "missing_fields": [],
+          "invalid_fields": [],
+          "identity_missing_fields": [],
+          "blocking_status": null,
+          "mutated": false,
+          "traceable": true,
+          "review": false
+        },
+        "artifacts": [],
+        "latency_ms": 9,
+        "time": "2026-12-24T07:07:40Z",
+        "trace_id": "a5ac8a442159448c97129c3bcd2384a4"
+      }
+    ],
+    "artifacts": [],
+    "mutated": false,
+    "orchestration_evidence": "repo_events/runtime_circuit/tasks/W3-ORC-1-29484706792779613381829596885.json",
+    "review": true,
+    "closed": false,
+    "callback_path": "BBEX-Core/private/callback/responses/W3-ORC-1-29484706792779613381829596885-4304c77510e5.json",
+    "intent_id": "BBEX-f8dd3065f562",
+    "trace_id": "a5ac8a442159448c97129c3bcd2384a4",
+    "time": "2026-12-24T07:07:40Z",
+    "circuit_revision": "3b3b021d347098893c8594ebd06d6990f92dcfc702a6e72d8d15033f7534370e"
+  },
+  "artifact_paths": [],
+  "artifact_path": null,
+  "artifact_sha256": null,
+  "gemini_validation_event": null,
+  "orchestration_evidence": "repo_events/runtime_circuit/tasks/W3-ORC-1-29484706792779613381829596885.json",
+  "callback_path": "BBEX-Core/private/callback/responses/W3-ORC-1-29484706792779613381829596885-4304c77510e5.json",
+  "intent_id": "BBEX-f8dd3065f562",
+  "checkin": {
+    "doc_id": "CID_@R000A2",
+    "entry_no": 13,
+    "path": "logs/check-in/CID_@R000A2.md"
+  },
+  "request_log": "logs/request_cycle/RQ-CHATGPT-SIGNAL-ROUNDTRIP-20261224-001.md",
+  "final_signoff_required": true,
+  "closed": false,
+  "mutated": false,
+  "review": true,
+  "report_path": "requests/results/RQ-CHATGPT-SIGNAL-ROUNDTRIP-20261224-001_REPORT.md",
+  "discussion_url": null
+}

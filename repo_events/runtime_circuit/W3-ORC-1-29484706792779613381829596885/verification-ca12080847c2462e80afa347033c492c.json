@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "signal_result_identity",
+      "passed": true
+    },
+    {
+      "name": "signal_input_matches_request",
+      "passed": true
+    },
+    {
+      "name": "signal_routes_match_plan",
+      "passed": true
+    },
+    {
+      "name": "two_exact_signal_roundtrips",
+      "passed": true
+    }
+  ]
+}

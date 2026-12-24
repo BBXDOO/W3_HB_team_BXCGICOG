@@ -2031,6 +2031,61 @@
         "review_required"
       ],
       "score": 1
+    },
+    {
+      "id": "6b6a08c0-1f39-4f8f-87c6-e4f168a2d1a9",
+      "timestamp": "2026-12-24T07:07:40.287332Z",
+      "type": "runtime_result",
+      "source": "BBX19",
+      "topic": "vision",
+      "content": "{\"artifacts\": [], \"error\": \"reconcile prior side effects before another action\", \"module\": \"BBX19\", \"mutated\": false, \"orchestration_evidence\": \"repo_events/runtime_circuit/tasks/W3-ORC-1-8235376266004825787077647395.json\", \"preserved_result\": {\"reported_result\": null}, \"reconciliation_required\": true, \"status\": \"BLOCKED\", \"task\": \"vision\", \"time\": \"2026-12-24T07:07:40Z\", \"trace_id\": \"7e90ace0e5924a7898a6aaf4b7244bd6\"}",
+      "tags": [
+        "runtime",
+        "request_cycle",
+        "blocked"
+      ],
+      "score": 1
+    },
+    {
+      "id": "26737248-1460-4980-b669-a4ebd3fd80f3",
+      "timestamp": "2026-12-24T07:07:40.303920Z",
+      "type": "runtime_result",
+      "source": "Copilot-Gm",
+      "topic": "structural_review",
+      "content": "{\"action\": \"governance_concept_coverage_review\", \"artifacts\": [], \"authority\": {\"decision_allowed\": false, \"merge_allowed\": false, \"truth_mutation_allowed\": false}, \"continuity\": {\"next_step\": \"Governance review requires explicit document text or supporting evidence.\", \"persisted\": false, \"persistence_owner\": \"dispatcher_or_storage_layer\", \"progress_entry\": {\"module\": \"Copilot-Gm\", \"mutated\": false, \"status\": \"REVIEW_REQUIRED\", \"task\": \"structural_review\"}, \"reflection_entry\": {\"insight\": \"Copilot-Gm did not complete the governance coverage review.\", \"module\": \"Copilot-Gm\", \"next_attention\": \"verify missing evidence and continue iteration\", \"status\": \"REVIEW_REQUIRED\", \"task\": \"structural_review\"}}, \"contract_version\": \"1.2\", \"decision\": \"missing_governance_evidence\", \"details\": {\"authority_granted\": false, \"evidence_supplied\": false, \"evidence_type\": \"none\", \"governance_scope\": \"concept_coverage_only\", \"merge_performed\": false}, \"evidence\": [{\"evidence_class\": \"execution_trace\", \"label\": \"Copilot-Gm summary\", \"type\": \"summary\", \"value\": \"Copilot-Gm did not complete the governance coverage review.\"}, {\"evidence_class\": \"execution_trace\", \"label\": \"Copilot-Gm status\", \"type\": \"status\", \"value\": \"REVIEW_REQUIRED\"}], \"module\": \"Copilot-Gm\", \"mutated\": false, \"preload\": {\"context_valid\": true, \"decisions_count\": 0, \"expectations_count\": 0, \"has_progress\": false, \"notes_count\": 0}, \"reason\": \"Governance review requires explicit document text or supporting evidence.\", \"reflection\": {\"insight\": \"Copilot-Gm did not complete the governance coverage review.\", \"module\": \"Copilot-Gm\", \"next_attention\": \"verify missing evidence and continue iteration\", \"status\": \"REVIEW_REQUIRED\", \"task\": \"structural_review\"}, \"result\": {\"coverage_ratio\": 0.0, \"found_terms\": [], \"min_coverage\": 0.5, \"missing_terms\": [\"governance\", \"policy\", \"compliance\", \"structural consistency\"], \"required_terms\": [\"governance\", \"policy\", \"compliance\", \"structural consistency\"]}, \"review\": true, \"role\": \"governance\", \"status\": \"REVIEW_REQUIRED\", \"summary\": \"Copilot-Gm did not complete the governance coverage review.\", \"task\": \"structural_review\", \"traceable\": true}",
+      "tags": [
+        "runtime",
+        "request_cycle",
+        "review_required"
+      ],
+      "score": 1
+    },
+    {
+      "id": "b52a02bd-07b5-4ad4-a41d-183fc85c9343",
+      "timestamp": "2026-12-24T07:07:40.326112Z",
+      "type": "runtime_result",
+      "source": "ChatGPT",
+      "topic": "design",
+      "content": "{\"artifacts\": [], \"capability\": \"signal_roundtrip\", \"contract_version\": \"1.0\", \"idp\": {\"path\": \"core/identity/profiles/ChatGPT.idp.json\", \"version\": \"2.1\"}, \"input_bits\": 9, \"input_sha256\": \"d6d7361ff18d7a8186a48d242cb559e2f57b3cfa7a20bee7eb5d794a97096273\", \"module\": \"ChatGPT\", \"mutated\": false, \"plan\": {\"candidates\": [\"rytm\", \"file_void\"], \"excluded\": [\"ep_signal\"], \"goal\": \"exact_binary_roundtrip\"}, \"receipts\": [{\"output_sha256\": \"d6d7361ff18d7a8186a48d242cb559e2f57b3cfa7a20bee7eb5d794a97096273\", \"packet_chars\": 14, \"route\": \"rytm\", \"source\": \"protocol/EP_SIGNAL/rytm.py\", \"status\": \"PASS\"}, {\"output_sha256\": \"d6d7361ff18d7a8186a48d242cb559e2f57b3cfa7a20bee7eb5d794a97096273\", \"route\": \"file_void\", \"source\": \"protocol/files_void/core.py\", \"state\": \"RELEASED\", \"status\": \"PASS\"}], \"reported_status\": \"COMPLETED\", \"result_validation\": {\"blocking_status\": null, \"identity_missing_fields\": [], \"invalid_fields\": [], \"missing_fields\": [], \"module\": \"ChatGPT\", \"mutated\": false, \"review\": false, \"status\": \"valid\", \"traceable\": true}, \"review\": false, \"source_id\": \"RQ-CHATGPT-SIGNAL-ROUNDTRIP-20261224-001\", \"status\": \"COMPLETED\", \"summary\": \"Two routes reproduced the input exactly.\", \"task\": \"design\", \"task_id\": \"W3-ORC-1-29484706792779613381829596885\", \"trace_id\": \"a5ac8a442159448c97129c3bcd2384a4\", \"traceable\": true}",
+      "tags": [
+        "runtime",
+        "success"
+      ],
+      "score": 5
+    },
+    {
+      "id": "a055ffeb-df96-481a-a829-1aa4e67330f7",
+      "timestamp": "2026-12-24T07:07:40.335761Z",
+      "type": "runtime_result",
+      "source": "ChatGPT",
+      "topic": "design",
+      "content": "{\"agent_result\": {\"artifacts\": [], \"capability\": \"signal_roundtrip\", \"contract_version\": \"1.0\", \"idp\": {\"path\": \"core/identity/profiles/ChatGPT.idp.json\", \"version\": \"2.1\"}, \"input_bits\": 9, \"input_sha256\": \"d6d7361ff18d7a8186a48d242cb559e2f57b3cfa7a20bee7eb5d794a97096273\", \"module\": \"ChatGPT\", \"mutated\": false, \"plan\": {\"candidates\": [\"rytm\", \"file_void\"], \"excluded\": [\"ep_signal\"], \"goal\": \"exact_binary_roundtrip\"}, \"receipts\": [{\"output_sha256\": \"d6d7361ff18d7a8186a48d242cb559e2f57b3cfa7a20bee7eb5d794a97096273\", \"packet_chars\": 14, \"route\": \"rytm\", \"source\": \"protocol/EP_SIGNAL/rytm.py\", \"status\": \"PASS\"}, {\"output_sha256\": \"d6d7361ff18d7a8186a48d242cb559e2f57b3cfa7a20bee7eb5d794a97096273\", \"route\": \"file_void\", \"source\": \"protocol/files_void/core.py\", \"state\": \"RELEASED\", \"status\": \"PASS\"}], \"review\": false, \"status\": \"COMPLETED\", \"summary\": \"Two routes reproduced the input exactly.\", \"task\": \"design\", \"trace_id\": \"a5ac8a442159448c97129c3bcd2384a4\", \"traceable\": true}, \"artifacts\": [], \"callback_path\": \"BBEX-Core/private/callback/responses/W3-ORC-1-29484706792779613381829596885-4304c77510e5.json\", \"circuit_revision\": \"3b3b021d347098893c8594ebd06d6990f92dcfc702a6e72d8d15033f7534370e\", \"closed\": false, \"intent_id\": \"BBEX-f8dd3065f562\", \"module\": \"ChatGPT\", \"mutated\": false, \"orchestration_evidence\": \"repo_events/runtime_circuit/tasks/W3-ORC-1-29484706792779613381829596885.json\", \"output\": \"Request RQ-CHATGPT-SIGNAL-ROUNDTRIP-20261224-001: WAITING_HUMAN; 1 executor result(s), 0 file artifact(s).\", \"review\": true, \"stage_results\": [{\"agent_result\": {\"artifacts\": [], \"capability\": \"signal_roundtrip\", \"contract_version\": \"1.0\", \"idp\": {\"path\": \"core/identity/profiles/ChatGPT.idp.json\", \"version\": \"2.1\"}, \"input_bits\": 9, \"input_sha256\": \"d6d7361ff18d7a8186a48d242cb559e2f57b3cfa7a20bee7eb5d794a97096273\", \"module\": \"ChatGPT\", \"mutated\": false, \"plan\": {\"candidates\": [\"rytm\", \"file_void\"], \"excluded\": [\"ep_signal\"], \"goal\": \"exact_binary_roundtrip\"}, \"receipts\": [{\"output_sha256\": \"d6d7361ff18d7a8186a48d242cb559e2f57b3cfa7a20bee7eb5d794a97096273\", \"packet_chars\": 14, \"route\": \"rytm\", \"source\": \"protocol/EP_SIGNAL/rytm.py\", \"status\": \"PASS\"}, {\"output_sha256\": \"d6d7361ff18d7a8186a48d242cb559e2f57b3cfa7a20bee7eb5d794a97096273\", \"route\": \"file_void\", \"source\": \"protocol/files_void/core.py\", \"state\": \"RELEASED\", \"status\": \"PASS\"}], \"review\": false, \"status\": \"COMPLETED\", \"summary\": \"Two routes reproduced the input exactly.\", \"task\": \"design\", \"trace_id\": \"a5ac8a442159448c97129c3bcd2384a4\", \"traceable\": true}, \"artifacts\": [], \"latency_ms\": 9, \"module\": \"ChatGPT\", \"output\": \"Two routes reproduced the input exactly.\", \"result_validation\": {\"blocking_status\": null, \"identity_missing_fields\": [], \"invalid_fields\": [], \"missing_fields\": [], \"module\": \"ChatGPT\", \"mutated\": false, \"review\": false, \"status\": \"valid\", \"traceable\": true}, \"status\": \"COMPLETED\", \"task\": \"design\", \"time\": \"2026-12-24T07:07:40Z\", \"trace_id\": \"a5ac8a442159448c97129c3bcd2384a4\"}], \"status\": \"WAITING_HUMAN\", \"task\": \"runtime_circuit\", \"time\": \"2026-12-24T07:07:40Z\", \"trace_id\": \"a5ac8a442159448c97129c3bcd2384a4\"}",
+      "tags": [
+        "runtime",
+        "request_cycle",
+        "waiting_human"
+      ],
+      "score": 1
     }
   ],
   "runtime": {
