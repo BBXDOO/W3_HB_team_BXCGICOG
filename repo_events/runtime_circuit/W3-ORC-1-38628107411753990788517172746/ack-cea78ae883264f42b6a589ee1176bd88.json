@@ -1,0 +1,5 @@
+{
+  "module": "Cast",
+  "task": "structural_inspect",
+  "accepted_by": "local runtime bridge"
+}

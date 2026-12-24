@@ -1,0 +1,17 @@
+{
+  "schema": "w3.human_callback/1",
+  "request_id": "RQ-CAST-PLATFORM-W3-DATAFLOW-20261224-002",
+  "binding": {
+    "task_id": "W3-ORC-1-38628107411753990788517172746",
+    "request_sha256": "80497ed7c0f1401484282f6b2a011460036c1560f349e5fa5d93c0b6b7634e5c",
+    "stage_index": 1,
+    "stage_sha256": "27f0ac207243d0dd97b55d0f28abde6de37ad5293986197587d1f35f35245ab0",
+    "result_sha256": "00dd35c05b0f438c9d2cf3d59a5cb97afb07865936d4f20f2c525fe695a3facf",
+    "intent_id": "BBEX-f1393c3750d7"
+  },
+  "kind": "DECISION",
+  "decision": "",
+  "reason": "",
+  "annotations": [],
+  "evidence": []
+}

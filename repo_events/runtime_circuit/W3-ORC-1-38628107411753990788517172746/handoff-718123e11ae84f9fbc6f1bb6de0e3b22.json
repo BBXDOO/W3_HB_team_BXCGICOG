@@ -1,0 +1,77 @@
+{
+  "task_id": "W3-ORC-1-38628107411753990788517172746",
+  "source_id": "RQ-CAST-PLATFORM-W3-DATAFLOW-20261224-002",
+  "destination": {
+    "module": "Cast",
+    "task": "structural_inspect"
+  },
+  "payload": {
+    "request_id": "RQ-CAST-PLATFORM-W3-DATAFLOW-20261224-002",
+    "source_request": "requests/RQ-CAST-PLATFORM-W3-DATAFLOW-20261224-002.md",
+    "request_sha256": "80497ed7c0f1401484282f6b2a011460036c1560f349e5fa5d93c0b6b7634e5c",
+    "human_cycle": {
+      "version": 1,
+      "intent": {
+        "contract_version": "1.1",
+        "record_type": "w3.intent_record",
+        "record_profile": "perception_memory_alignment",
+        "intent_id": "BBEX-f1393c3750d7",
+        "record_id": "BBEX-f1393c3750d7-R50f36d6d",
+        "module": "BBEX-Core",
+        "role": "perceptive_intent_anchor",
+        "state": "READY_FOR_ACTION",
+        "source": "BBX19",
+        "target": "W3",
+        "task": "RQ-CAST-PLATFORM-W3-DATAFLOW-20261224-002",
+        "intent": "---\nrequest_id: RQ-CAST-PLATFORM-W3-DATAFLOW-20261224-002\nrequest_type: runtime_circuit\ntask_keyword: structural_inspect\ntarget_module: Cast\nrequester: BBX19\npriority: NORMAL\nfinal_signoff_required: true\n---\n\n# Cast → Copilot-Gm — ตรวจหลักฐานโครงสร้าง Platform ↔ W3\n\nต่อจาก [RQ-CAST-PLATFORM-W3-DATAFLOW-001](RQ-CAST-PLATFORM-W3-DATAFLOW-001.md)\nให้ Cast สร้างรายงานโครงสร้างจากต้นทางและบันทึกแบบแผนแยกในพื้นที่ของ Cast\nให้ Copilot-Gm ตรวจไฟล์รายงาน JSON ด้วยสิทธิ์อ่านเฉพาะไฟล์ที่ host ตรวจแล้ว และส่งผลให้ BBX19\nวงจรนี้พิสูจน์การสร้างงานและส่งต่อหลักฐาน การประเมินเชิงนโยบายและแผนภาพรับส่งข้อมูลทั้งระบบเป็นงานต่อจากหลักฐานโครงสร้างนี้\n\n```w3-circuit\n{\"stages\":[{\"task\":\"structural_inspect\",\"module\":\"Cast\",\"request\":{\"payload\":{\"operation\":\"cast_platform_dataflow\"}}},{\"task\":\"governance\",\"module\":\"Copilot-Gm\"}]}\n```",
+        "desired_outcome": "ผลตามคำร้องต้นทาง ผ่านการตรวจผลของแต่ละขั้น และเงื่อนไขตรวจรับที่ระบุ",
+        "constraints": [],
+        "non_goals": [],
+        "evidence": [
+          "requests/RQ-CAST-PLATFORM-W3-DATAFLOW-20261224-002.md"
+        ],
+        "memory": {
+          "observations": [
+            "Outcome basis: source request and declared stage verification contract"
+          ],
+          "support_signals": [],
+          "drift_signals": [],
+          "append_only_intent": true
+        },
+        "alignment": {
+          "state": "OBSERVE",
+          "basis": "declared_signals_only",
+          "decision": false
+        },
+        "communication": {
+          "mode": "CONSULTATION",
+          "counterpart": "BBX19",
+          "structural_options": [],
+          "direct_operational_answer": false,
+          "feedback_question": "What outcome would show that this intent was preserved?"
+        },
+        "missing": [],
+        "reflection_question": "What outcome would show that this intent was preserved?",
+        "created_at": "2026-12-24T07:52:54.391826Z",
+        "execution": {
+          "allowed": false,
+          "performed": false,
+          "reason": "BBEX perceives and preserves intent; BBX19 owns contextual decision and action."
+        }
+      },
+      "callbacks": {}
+    }
+  },
+  "stage": {
+    "task": "structural_inspect",
+    "module": "Cast",
+    "request": {
+      "payload": {
+        "operation": "cast_platform_dataflow"
+      },
+      "request_text": "---\nrequest_id: RQ-CAST-PLATFORM-W3-DATAFLOW-20261224-002\nrequest_type: runtime_circuit\ntask_keyword: structural_inspect\ntarget_module: Cast\nrequester: BBX19\npriority: NORMAL\nfinal_signoff_required: true\n---\n\n# Cast → Copilot-Gm — ตรวจหลักฐานโครงสร้าง Platform ↔ W3\n\nต่อจาก [RQ-CAST-PLATFORM-W3-DATAFLOW-001](RQ-CAST-PLATFORM-W3-DATAFLOW-001.md)\nให้ Cast สร้างรายงานโครงสร้างจากต้นทางและบันทึกแบบแผนแยกในพื้นที่ของ Cast\nให้ Copilot-Gm ตรวจไฟล์รายงาน JSON ด้วยสิทธิ์อ่านเฉพาะไฟล์ที่ host ตรวจแล้ว และส่งผลให้ BBX19\nวงจรนี้พิสูจน์การสร้างงานและส่งต่อหลักฐาน การประเมินเชิงนโยบายและแผนภาพรับส่งข้อมูลทั้งระบบเป็นงานต่อจากหลักฐานโครงสร้างนี้\n\n```w3-circuit\n{\"stages\":[{\"task\":\"structural_inspect\",\"module\":\"Cast\",\"request\":{\"payload\":{\"operation\":\"cast_platform_dataflow\"}}},{\"task\":\"governance\",\"module\":\"Copilot-Gm\"}]}\n```\n",
+      "_request_file": "requests/RQ-CAST-PLATFORM-W3-DATAFLOW-20261224-002.md",
+      "intent": "RQ-CAST-PLATFORM-W3-DATAFLOW-20261224-002"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "contract_version": "1.0",
+  "module": "Copilot-Gm",
+  "task": "governance",
+  "capability": "origin_review",
+  "status": "COMPLETED",
+  "mutated": true,
+  "traceable": true,
+  "review": false,
+  "artifacts": [],
+  "operations": [],
+  "work_start": {
+    "path": "repo_events/origin_agents/Copilot-Gm/intake/90aae4aec8514f60b1ccc5faa2a0825a.json",
+    "sha256": "f25ceea0f26c4692f116c51246efeb03a88ee5c6f6762ac5047f368d508b2177"
+  },
+  "handoff_notes": [],
+  "note_explanations": [],
+  "intake_handoff": {
+    "path": "repo_events/origin_agents/Copilot-Gm/intake_pairs/af5592aab2264ce89332eef2fe43cfc6/0-d29b355005f445428ad11edad7b6e8ca.json",
+    "sha256": "ebbac637050f68826cf4ee48ee479eb8cd1203a8e37ce92af97a81ac0572b1a9"
+  },
+  "findings": [],
+  "evidence": [
+    {
+      "path": "modules/Cast/reports/6a9832e1aa924f5981f69c0e93c7f314.json",
+      "sha256": "b20f26bd7ec86567e9b0a93f8cd33cab9123824e13eb2869e5a3f63c555dbf70",
+      "bytes": 12224
+    }
+  ],
+  "coverage": "existence, byte hashes, Python/JSON syntax for declared review paths",
+  "role": "Support Authority & Governance Engine",
+  "responsibilities": [
+    "validate data and structure",
+    "generate audit-ready documents",
+    "provide governance recommendations",
+    "maintain policy consistency",
+    "fallback when other modules fail"
+  ],
+  "summary": "Copilot-Gm: origin_review COMPLETED",
+  "target_mutated": false,
+  "log_mutated": true,
+  "log_path": "repo_events/origin_agents/Copilot-Gm/logs/248e8d88f3644b57990ccb29f4b18be2.json",
+  "event_id": "248e8d88f3644b57990ccb29f4b18be2",
+  "created_at": "2026-12-24T07:52:54.549100Z"
+}

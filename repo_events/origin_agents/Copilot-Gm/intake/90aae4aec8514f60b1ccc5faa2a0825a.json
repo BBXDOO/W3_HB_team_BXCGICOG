@@ -1,0 +1,9 @@
+{
+  "module": "Copilot-Gm",
+  "task": "governance",
+  "request_type": "origin_review",
+  "source_id": "RQ-CAST-PLATFORM-W3-DATAFLOW-20261224-002",
+  "request_sha256": "a80ef9185c8fdeb1f5a4ec7d99b886833002be675c4af1ab65080c713b91debe",
+  "payload_sha256": "e0432813084d54320e25f4d162ab26ede8ea8179040519f92b404efcee92a670",
+  "operations": []
+}
