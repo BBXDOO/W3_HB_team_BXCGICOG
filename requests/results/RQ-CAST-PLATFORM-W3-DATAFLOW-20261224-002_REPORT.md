@@ -1,12 +1,12 @@
 # รายงาน RQ-CAST-PLATFORM-W3-DATAFLOW-20261224-002
 
-- สถานะ: `WAITING_HUMAN`
+- สถานะ: `COMPLETED`
 - [ใบงานต้นทาง](../RQ-CAST-PLATFORM-W3-DATAFLOW-20261224-002.md)
 - [ผลแบบ JSON](RQ-CAST-PLATFORM-W3-DATAFLOW-20261224-002_RESULT.json)
 
 ## ผลที่บันทึกไว้
 
-Request RQ-CAST-PLATFORM-W3-DATAFLOW-20261224-002: WAITING_HUMAN; 2 executor result(s), 2 file artifact(s).
+Request RQ-CAST-PLATFORM-W3-DATAFLOW-20261224-002: COMPLETED; 2 executor result(s), 2 file artifact(s).
 
 ## ผลงานและหลักฐาน
 
@@ -20,7 +20,6 @@ Request RQ-CAST-PLATFORM-W3-DATAFLOW-20261224-002: WAITING_HUMAN; 2 executor res
 
 ### ตอบกลับรายงาน
 
-สถานะ `WAITING_HUMAN` — ตอบโดยอ้างอิงใบงาน `RQ-CAST-PLATFORM-W3-DATAFLOW-20261224-002`
+วงจรนี้จบที่ `COMPLETED` แล้ว ไม่ต้องตรวจรับซ้ำ
 
-- [📝 เปิดฟอร์มตอบรายงานนี้](../../BBEX-Core/private/callback/responses/W3-ORC-1-38628107411753990788517172746-d58abe0a9811.json)
 - [📑 วิธีตอบและความหมายของคำตอบ](../../BBEX-Core/private/callback/README.md)

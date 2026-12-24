@@ -9,10 +9,10 @@
   "substitution": false,
   "task_keyword": "structural_inspect",
   "runtime_result": {
-    "status": "WAITING_HUMAN",
+    "status": "COMPLETED",
     "task": "runtime_circuit",
     "module": "Copilot-Gm",
-    "output": "Request RQ-CAST-PLATFORM-W3-DATAFLOW-20261224-002: WAITING_HUMAN; 2 executor result(s), 2 file artifact(s).",
+    "output": "Request RQ-CAST-PLATFORM-W3-DATAFLOW-20261224-002: COMPLETED; 2 executor result(s), 2 file artifact(s).",
     "agent_result": {
       "contract_version": "1.0",
       "module": "Copilot-Gm",
@@ -1000,13 +1000,13 @@
     ],
     "mutated": true,
     "orchestration_evidence": "repo_events/runtime_circuit/tasks/W3-ORC-1-38628107411753990788517172746.json",
-    "review": true,
-    "closed": false,
-    "callback_path": "BBEX-Core/private/callback/responses/W3-ORC-1-38628107411753990788517172746-d58abe0a9811.json",
+    "review": false,
+    "closed": true,
+    "callback_path": null,
     "intent_id": "BBEX-f1393c3750d7",
     "trace_id": "3d0defa9adc44545bcf3952cbf0e7677",
-    "time": "2026-12-24T07:52:54Z",
-    "circuit_revision": "6a0a2f17c5471f96a8576a6ba02431b97d1a4ef26bc3c8e83a7f698c6911fe9b"
+    "time": "2026-12-24T08:03:29Z",
+    "circuit_revision": "1af94d44848c2588e0c32ca6c361a0dc9826561e26493365ec8804b655d8e9d1"
   },
   "artifact_paths": [
     {
@@ -1026,16 +1026,16 @@
   "artifact_sha256": null,
   "gemini_validation_event": null,
   "orchestration_evidence": "repo_events/runtime_circuit/tasks/W3-ORC-1-38628107411753990788517172746.json",
-  "callback_path": "BBEX-Core/private/callback/responses/W3-ORC-1-38628107411753990788517172746-d58abe0a9811.json",
+  "callback_path": null,
   "intent_id": "BBEX-f1393c3750d7",
   "checkin": {
     "doc_id": "CID_@R000A2",
-    "entry_no": 32,
+    "entry_no": 35,
     "path": "logs/check-in/CID_@R000A2.md"
   },
   "request_log": "logs/request_cycle/RQ-CAST-PLATFORM-W3-DATAFLOW-20261224-002.md",
   "final_signoff_required": true,
-  "closed": false,
+  "closed": true,
   "mutated": true,
   "review": true,
   "report_path": "requests/results/RQ-CAST-PLATFORM-W3-DATAFLOW-20261224-002_REPORT.md",

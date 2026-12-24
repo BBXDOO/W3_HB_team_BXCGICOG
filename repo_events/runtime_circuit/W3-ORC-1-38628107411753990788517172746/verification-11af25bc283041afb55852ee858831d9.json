@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "copilot_read_only_report_review",
+      "passed": true
+    },
+    {
+      "name": "copilot_review_receipt",
+      "passed": true
+    }
+  ]
+}

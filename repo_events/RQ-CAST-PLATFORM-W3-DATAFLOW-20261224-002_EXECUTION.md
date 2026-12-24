@@ -8,11 +8,11 @@
 - preferred route: `Cast`
 - substitution: `false`
 - task: `structural_inspect`
-- status: `WAITING_HUMAN`
+- status: `COMPLETED`
 - trace_id: `3d0defa9adc44545bcf3952cbf0e7677`
 - result: `requests/results/RQ-CAST-PLATFORM-W3-DATAFLOW-20261224-002_RESULT.json`
 - final_signoff_required: `true`
-- closed: `false`
+- closed: `true`
 
 <!-- w3-human-response-links -->
 
@@ -20,7 +20,6 @@
 
 ### ตอบกลับรายงาน
 
-สถานะ `WAITING_HUMAN` — ตอบโดยอ้างอิงใบงาน `RQ-CAST-PLATFORM-W3-DATAFLOW-20261224-002`
+วงจรนี้จบที่ `COMPLETED` แล้ว ไม่ต้องตรวจรับซ้ำ
 
-- [📝 เปิดฟอร์มตอบรายงานนี้](../BBEX-Core/private/callback/responses/W3-ORC-1-38628107411753990788517172746-d58abe0a9811.json)
 - [📑 วิธีตอบและความหมายของคำตอบ](../BBEX-Core/private/callback/README.md)
