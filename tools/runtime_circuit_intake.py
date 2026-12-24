@@ -111,15 +111,24 @@ def make_runtime(root, *, executors=None, verifiers=None):
                            checked_agent_result=previous)
             return outcome
         return get_agent('Gemini').execute(job, plan, context)
+    def cast(job, plan, context):
+        from tools import cast_pair_review
+        payload = context.get('payload')
+        if job == 'structural_inspect' and isinstance(payload, dict) and payload.get('operation') == cast_pair_review.PROFILE:
+            return cast_pair_review.inspect(root, job, plan, context)
+        return get_agent('Cast').execute(job, plan, context)
     def copilot_gm(job, plan, context):
         payload = context.get('payload')
         if job == 'governance' and isinstance(payload, dict) and payload.get('operation') == 'inspection_case_summary':
             from tools.copilot_inspection_summary import execute
             return execute(root, job, payload)
+        if job == 'governance' and isinstance(payload, dict) and payload.get('capability') == 'cast_platform_dataflow':
+            from tools import cast_pair_review
+            return cast_pair_review.review(root, job, plan, context)
         return get_agent('Copilot-Gm').execute(job, plan, context)
 
     handlers = {'LRC2': lrc2, 'Gemini': gemini, 'ChatGPT': chatgpt,
-                'Copilot-Gm': copilot_gm, **(executors or {})}
+                'Copilot-Gm': copilot_gm, 'Cast': cast, **(executors or {})}
     policies = dict(verifiers or {})
     def runner(job, request, *, authority_context=None):
         return engine_v2.run(job, request, authority_context=authority_context, executors=handlers)
@@ -130,6 +139,12 @@ def make_runtime(root, *, executors=None, verifiers=None):
         capability = agent.get('capability')
         if capability == 'system_inspection':
             checks = inspection_checks(agent)
+        elif capability == 'cast_platform_dataflow':
+            from tools import cast_pair_review
+            checks = cast_pair_review.inspection_checks(root, Path(stage['request']['_request_file']).stem, agent)
+        elif capability == 'cast_platform_dataflow_review':
+            from tools import cast_pair_review
+            checks = cast_pair_review.review_checks(root, stage, agent)
         elif capability == 'signal_roundtrip':
             from core.runtime.agents.chatgpt_signal import signal_roundtrip_checks
             checks = signal_roundtrip_checks(stage, result)

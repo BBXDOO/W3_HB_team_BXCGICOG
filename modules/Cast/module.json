@@ -26,7 +26,11 @@
       "knowledge/",
       "docs/",
       "core/",
-      "modules/registry.json"
+      "modules/registry.json",
+      "w3_api/router.py",
+      "cross_x/core.py",
+      "config/ecosystem.json",
+      "config/cross_system.json"
     ],
     "write": [
       "modules/Cast/reports/",
