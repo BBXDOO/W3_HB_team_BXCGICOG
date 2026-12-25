@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="plural_items">
+        <item quantity="one">%1$dটি আইটেম</item>
+        <item quantity="other">%1$dটি আইটেম</item>
+    </plurals>
+    <plurals name="plural_tracks">
+        <item quantity="one">%1$dটি ট্র্যাক</item>
+        <item quantity="other">%1$dটি ট্র্যাক</item>
+    </plurals>
+    <plurals name="plural_videos">
+        <item quantity="one">%1$dটি ভিডিও</item>
+        <item quantity="other">%1$dটি ভিডিও</item>
+    </plurals>
+    <plurals name="plural_photos">
+        <item quantity="one">%1$dটি ছবি</item>
+        <item quantity="other">%1$dটি ছবি</item>
+    </plurals>
+    <plurals name="plural_files">
+        <item quantity="one">ব্যক্তিগত অ্যাপ স্যান্ডবক্স • %1$dটি ফাইল</item>
+        <item quantity="other">ব্যক্তিগত অ্যাপ স্যান্ডবক্স • %1$dটি ফাইল</item>
+    </plurals>
+    <plurals name="plural_characters">
+        <item quantity="one">%1$dটি অক্ষর</item>
+        <item quantity="other">%1$dটি অক্ষর</item>
+    </plurals>
+    <plurals name="plural_delete_photos">
+        <item quantity="one">%1$dটি ছবি মুছবেন?</item>
+        <item quantity="other">%1$dটি ছবি মুছবেন?</item>
+    </plurals>
+</resources>

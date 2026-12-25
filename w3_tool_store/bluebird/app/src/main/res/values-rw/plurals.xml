@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="plural_items">
+        <item quantity="one">ikintu %1$d</item>
+        <item quantity="other">ibintu %1$d</item>
+    </plurals>
+    <plurals name="plural_tracks">
+        <item quantity="one">indirimbo %1$d</item>
+        <item quantity="other">indirimbo %1$d</item>
+    </plurals>
+    <plurals name="plural_videos">
+        <item quantity="one">video %1$d</item>
+        <item quantity="other">video %1$d</item>
+    </plurals>
+    <plurals name="plural_photos">
+        <item quantity="one">ifoto %1$d</item>
+        <item quantity="other">amafoto %1$d</item>
+    </plurals>
+    <plurals name="plural_files">
+        <item quantity="one">Sandbox bwite ya porogaramu • dosiye %1$d</item>
+        <item quantity="other">Sandbox bwite ya porogaramu • dosiye %1$d</item>
+    </plurals>
+    <plurals name="plural_characters">
+        <item quantity="one">inyuguti %1$d</item>
+        <item quantity="other">inyuguti %1$d</item>
+    </plurals>
+    <plurals name="plural_delete_photos">
+        <item quantity="one">Gusiba ifoto %1$d?</item>
+        <item quantity="other">Gusiba amafoto %1$d?</item>
+    </plurals>
+</resources>

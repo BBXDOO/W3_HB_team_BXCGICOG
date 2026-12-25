@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="plural_items">
+        <item quantity="one">%1$d elemento</item>
+        <item quantity="many">%1$d di elementi</item>
+        <item quantity="other">%1$d elementi</item>
+    </plurals>
+    <plurals name="plural_tracks">
+        <item quantity="one">%1$d brano</item>
+        <item quantity="many">%1$d di brani</item>
+        <item quantity="other">%1$d brani</item>
+    </plurals>
+    <plurals name="plural_videos">
+        <item quantity="one">%1$d video</item>
+        <item quantity="many">%1$d video</item>
+        <item quantity="other">%1$d video</item>
+    </plurals>
+    <plurals name="plural_photos">
+        <item quantity="one">%1$d foto</item>
+        <item quantity="many">%1$d foto</item>
+        <item quantity="other">%1$d foto</item>
+    </plurals>
+    <plurals name="plural_files">
+        <item quantity="one">Sandbox privata dell’app • %1$d file</item>
+        <item quantity="many">Sandbox privata dell’app • %1$d file</item>
+        <item quantity="other">Sandbox privata dell’app • %1$d file</item>
+    </plurals>
+    <plurals name="plural_characters">
+        <item quantity="one">%1$d carattere</item>
+        <item quantity="many">%1$d di caratteri</item>
+        <item quantity="other">%1$d caratteri</item>
+    </plurals>
+    <plurals name="plural_delete_photos">
+        <item quantity="one">Eliminare %1$d foto?</item>
+        <item quantity="many">Eliminare %1$d foto?</item>
+        <item quantity="other">Eliminare %1$d foto?</item>
+    </plurals>
+</resources>

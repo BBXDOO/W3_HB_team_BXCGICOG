@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="plural_items">
+        <item quantity="one">%1$d item</item>
+        <item quantity="other">%1$d items</item>
+    </plurals>
+    <plurals name="plural_tracks">
+        <item quantity="one">%1$d nummer</item>
+        <item quantity="other">%1$d nummers</item>
+    </plurals>
+    <plurals name="plural_videos">
+        <item quantity="one">%1$d video</item>
+        <item quantity="other">%1$d video’s</item>
+    </plurals>
+    <plurals name="plural_photos">
+        <item quantity="one">%1$d foto</item>
+        <item quantity="other">%1$d foto’s</item>
+    </plurals>
+    <plurals name="plural_files">
+        <item quantity="one">Privé-app-sandbox • %1$d bestand</item>
+        <item quantity="other">Privé-app-sandbox • %1$d bestanden</item>
+    </plurals>
+    <plurals name="plural_characters">
+        <item quantity="one">%1$d teken</item>
+        <item quantity="other">%1$d tekens</item>
+    </plurals>
+    <plurals name="plural_delete_photos">
+        <item quantity="one">%1$d foto verwijderen?</item>
+        <item quantity="other">%1$d foto’s verwijderen?</item>
+    </plurals>
+</resources>

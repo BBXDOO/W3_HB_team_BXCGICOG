@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="plural_items">
+        <item quantity="one">%1$d آئٹم</item>
+        <item quantity="other">%1$d آئٹم</item>
+    </plurals>
+    <plurals name="plural_tracks">
+        <item quantity="one">%1$d ٹریک</item>
+        <item quantity="other">%1$d ٹریک</item>
+    </plurals>
+    <plurals name="plural_videos">
+        <item quantity="one">%1$d ویڈیو</item>
+        <item quantity="other">%1$d ویڈیو</item>
+    </plurals>
+    <plurals name="plural_photos">
+        <item quantity="one">%1$d تصویر</item>
+        <item quantity="other">%1$d تصویر</item>
+    </plurals>
+    <plurals name="plural_files">
+        <item quantity="one">نجی ایپ سینڈ باکس • %1$d فائل</item>
+        <item quantity="other">نجی ایپ سینڈ باکس • %1$d فائل</item>
+    </plurals>
+    <plurals name="plural_characters">
+        <item quantity="one">%1$d حرف</item>
+        <item quantity="other">%1$d حرف</item>
+    </plurals>
+    <plurals name="plural_delete_photos">
+        <item quantity="one">%1$d تصویر حذف کریں؟</item>
+        <item quantity="other">%1$d تصویر حذف کریں؟</item>
+    </plurals>
+</resources>

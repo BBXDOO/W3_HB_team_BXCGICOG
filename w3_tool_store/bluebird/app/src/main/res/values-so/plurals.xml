@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="plural_items">
+        <item quantity="one">%1$d shay</item>
+        <item quantity="other">%1$d shay</item>
+    </plurals>
+    <plurals name="plural_tracks">
+        <item quantity="one">%1$d hees</item>
+        <item quantity="other">%1$d hees</item>
+    </plurals>
+    <plurals name="plural_videos">
+        <item quantity="one">%1$d muuqaal</item>
+        <item quantity="other">%1$d muuqaal</item>
+    </plurals>
+    <plurals name="plural_photos">
+        <item quantity="one">%1$d sawir</item>
+        <item quantity="other">%1$d sawir</item>
+    </plurals>
+    <plurals name="plural_files">
+        <item quantity="one">Sandbox gaar ah oo app-ka • %1$d fayl</item>
+        <item quantity="other">Sandbox gaar ah oo app-ka • %1$d fayl</item>
+    </plurals>
+    <plurals name="plural_characters">
+        <item quantity="one">%1$d xaraf</item>
+        <item quantity="other">%1$d xaraf</item>
+    </plurals>
+    <plurals name="plural_delete_photos">
+        <item quantity="one">Tirtir %1$d sawir?</item>
+        <item quantity="other">Tirtir %1$d sawir?</item>
+    </plurals>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="plural_items">
+        <item quantity="other">항목 %1$d개</item>
+    </plurals>
+    <plurals name="plural_tracks">
+        <item quantity="other">트랙 %1$d개</item>
+    </plurals>
+    <plurals name="plural_videos">
+        <item quantity="other">동영상 %1$d개</item>
+    </plurals>
+    <plurals name="plural_photos">
+        <item quantity="other">사진 %1$d장</item>
+    </plurals>
+    <plurals name="plural_files">
+        <item quantity="other">앱 전용 샌드박스 • 파일 %1$d개</item>
+    </plurals>
+    <plurals name="plural_characters">
+        <item quantity="other">%1$d자</item>
+    </plurals>
+    <plurals name="plural_delete_photos">
+        <item quantity="other">사진 %1$d장을 삭제할까요?</item>
+    </plurals>
+</resources>

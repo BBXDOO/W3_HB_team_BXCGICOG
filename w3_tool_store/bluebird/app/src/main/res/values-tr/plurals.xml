@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="plural_items">
+        <item quantity="one">%1$d öğe</item>
+        <item quantity="other">%1$d öğe</item>
+    </plurals>
+    <plurals name="plural_tracks">
+        <item quantity="one">%1$d parça</item>
+        <item quantity="other">%1$d parça</item>
+    </plurals>
+    <plurals name="plural_videos">
+        <item quantity="one">%1$d video</item>
+        <item quantity="other">%1$d video</item>
+    </plurals>
+    <plurals name="plural_photos">
+        <item quantity="one">%1$d fotoğraf</item>
+        <item quantity="other">%1$d fotoğraf</item>
+    </plurals>
+    <plurals name="plural_files">
+        <item quantity="one">Özel uygulama korumalı alanı • %1$d dosya</item>
+        <item quantity="other">Özel uygulama korumalı alanı • %1$d dosya</item>
+    </plurals>
+    <plurals name="plural_characters">
+        <item quantity="one">%1$d karakter</item>
+        <item quantity="other">%1$d karakter</item>
+    </plurals>
+    <plurals name="plural_delete_photos">
+        <item quantity="one">%1$d fotoğraf silinsin mi?</item>
+        <item quantity="other">%1$d fotoğraf silinsin mi?</item>
+    </plurals>
+</resources>

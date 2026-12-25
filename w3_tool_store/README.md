@@ -18,6 +18,7 @@ Log time : 2026-11-24 (Asia/Bangkok) ; ID : RAMS-W3-TOOL-STORE-001
 | Path | Description |
 |---|---|
 | [`agent_workbench/`](agent_workbench/README.md) | พื้นที่สร้างและเก็บเครื่องมือสำหรับเอเจนท์ รวมถึง profiles และเครื่องมือตรวจสอบ |
+| [`bluebird/`](bluebird/README.md) | ซอร์ส Bluebird Launcher 2.4.9 สำหรับ Android จาก [trebronwayne/bluebird @ d870743](https://github.com/trebronwayne/bluebird/tree/d8707431aa738fec633288214bba758887080091) พร้อม [ตัวอย่าง BPK](bluebird/bpk_samples/) และ [สัญญาอนุญาต](bluebird/LICENSE) |
 | [`device-catalog-app/`](device-catalog-app/README.md) | สำเนาซอร์สทั้งโครงการ Android Device Catalog สำหรับอ้างอิง แยกชิ้นส่วน และพัฒนาอย่างอิสระ |
 | [`compiled/`](compiled/BOOTSTRAP_REFERENCE.md) | พื้นที่เก็บเอกสารที่รวบรวมจากบันทึก มี `BOOTSTRAP_REFERENCE.md` |
 | [`hybrid_syncap/`](hybrid_syncap/HYBRID_CROSS_SYSTEM_NOTES.md) | พื้นที่เก็บบันทึกแนวคิด HybridCross / Hybrid-SynCap (สถานะ draft ตามเอกสาร) |

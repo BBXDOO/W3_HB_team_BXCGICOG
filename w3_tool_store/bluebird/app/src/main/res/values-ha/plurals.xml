@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="plural_items">
+        <item quantity="one">%1$d abu</item>
+        <item quantity="other">%1$d abu</item>
+    </plurals>
+    <plurals name="plural_tracks">
+        <item quantity="one">%1$d waƙa</item>
+        <item quantity="other">%1$d waƙa</item>
+    </plurals>
+    <plurals name="plural_videos">
+        <item quantity="one">%1$d bidiyo</item>
+        <item quantity="other">%1$d bidiyo</item>
+    </plurals>
+    <plurals name="plural_photos">
+        <item quantity="one">%1$d hoto</item>
+        <item quantity="other">%1$d hoto</item>
+    </plurals>
+    <plurals name="plural_files">
+        <item quantity="one">Akwatin yashi na manhaja na sirri • %1$d fayil</item>
+        <item quantity="other">Akwatin yashi na manhaja na sirri • %1$d fayil</item>
+    </plurals>
+    <plurals name="plural_characters">
+        <item quantity="one">%1$d harafi</item>
+        <item quantity="other">%1$d harafi</item>
+    </plurals>
+    <plurals name="plural_delete_photos">
+        <item quantity="one">A goge hoto %1$d?</item>
+        <item quantity="other">A goge hoto %1$d?</item>
+    </plurals>
+</resources>
