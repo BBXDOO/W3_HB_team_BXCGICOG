@@ -1,6 +1,6 @@
 # วาทะกรรมครั้งที่ 5 — W3HBT : Harnessing Hybrid
 
-**ร่างบันทึกการประชุมภายใน · BBX19**  
+**บันทึกการประชุมภายใน · BBX19**  
 **วงจรการเรียนรู้และสมการ** `A(n) ↔ B(n) : C ,D ,E ... '(n) .`
 
 ผมขอสรุปความเคลื่อนไหวใหญ่ ๆ นับจากวาทะกรรมครั้งที่ 4 แบบไม่เรียงลำดับ ก่อนขยายภาพการทำงานและทิศทางที่เราจะไปต่อ ความต่อเนื่องของแต่ละรอบเป็นส่วนที่ผมดูแลครับ
@@ -113,6 +113,6 @@
 ## วาทะกรรมครั้งก่อน
 
 1. [บันทึก Discourse Summary ของ Grok](../../Grok/insight-vault/2025-12-01_discourse_summary.md) — เบาะแสของครั้งที่ 1 รอยืนยันต้นฉบับ เพราะบันทึกฉบับนี้ไม่ได้ระบุเลขครั้ง
-2. [แถลงการณ์วาทกรรมครั้งที่ 2](../../docs/governance/manifesto-2.md)
-3. [ประกาศฉบับที่ 3 · ภาคแถลงการณ์](../../docs/manifesto-3.md)
-4. [W3 Declaration IV · Full Moon Edition](../../docs/governance/DECLARATION_IV.md)
+2. [แถลงการณ์วาทกรรมครั้งที่ 2](../governance/manifesto-2.md)
+3. [ประกาศฉบับที่ 3 · ภาคแถลงการณ์](../manifesto-3.md)
+4. [W3 Declaration IV · Full Moon Edition](../governance/DECLARATION_IV.md)

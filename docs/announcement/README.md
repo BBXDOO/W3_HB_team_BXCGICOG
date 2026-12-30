@@ -14,6 +14,7 @@ Log time : 2026-11-22 (date only; time not recorded) ; ID : RAMS-DOCS-ANNOUNCEME
 | รายการ | ประเภท |
 |---|---|
 | [`announcement-3.md`](./announcement-3.md) | ไฟล์ |
+| [วาทะกรรมครั้งที่ 5](./W3_DISCOURSE_V_TH.md) | บันทึกการประชุมภายใน |
 
 ### M2 — เอกสารอ้างอิงนอกโฟลเดอร์
 
