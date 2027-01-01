@@ -1,0 +1,48 @@
+{
+  "accepted": true,
+  "checks": [
+    {
+      "name": "owner_receipt_present",
+      "passed": true
+    }
+  ],
+  "evidence": [
+    {
+      "path": "repo_events/origin_agents/DeepSeek/collaboration/W3-ORC-20261011-286119894299088195714302358869030552648-partner.json",
+      "sha256": "e9fdafc70359d8c4725f52ae64b039890d1e9e7354b04c99f7e30212eb67b251"
+    }
+  ],
+  "explanations": [],
+  "notes": [
+    {
+      "evidence": "repo_events/origin_agents/DeepSeek/collaboration/W3-ORC-20261011-286119894299088195714302358869030552648-partner.json",
+      "id": "597c22175d4948a3a0506002273f2648",
+      "kind": "doubt",
+      "meaning": "Static inventory does not prove an end-to-end execution or a missing dynamic caller.",
+      "owner": "DeepSeek",
+      "status": "OPEN"
+    }
+  ],
+  "parent": {
+    "path": "repo_events/origin_agents/DeepSeek/collaboration/paired/W3-ORC-20261011-286119894299088195714302358869030552648/0-78cef9295c3f4d96b88626fcec55c692.json",
+    "sha256": "28d416fc6d80cfdfac87f38bba79ecdff880aa67fbd5a389f1f2f7039aca5430"
+  },
+  "recipient": "DeepSeek",
+  "reviewer": "Gemini",
+  "schema": "w3.paired_handoff/1",
+  "sender": "Orchestration",
+  "sequence": 1,
+  "start": {
+    "evidence": [
+      {
+        "path": "repo_events/origin_agents/DeepSeek/intake/603072df53c14cfdb264b16d97c2b322.json",
+        "sha256": "62f736d2cd180f61dc34c6565211673d6bef7b80896d158b89ef408e94648cc7"
+      },
+      {
+        "path": "repo_events/origin_agents/DeepSeek/intake_pairs/a1fec46c47414a53a2acdda090ae9091/0-d09797173f824cf8be91fbf4670e36f5.json",
+        "sha256": "ec4f0458751f0be1a5ba53ef840afd38a7c63db15266f08f5e173c393227f6f7"
+      }
+    ],
+    "owner": "DeepSeek"
+  }
+}

@@ -1,11 +1,11 @@
 {
   "interval_days": 15,
-  "next_due": "2027-01-01T06:44:02.062309Z",
+  "next_due": "2027-01-16T07:44:36.731756Z",
   "followups": [],
   "receipts": {},
-  "last_review": "2026-12-17T06:44:02.062309Z",
+  "last_review": "2027-01-01T07:44:36.731756Z",
   "findings": [],
-  "last_log": "repo_events/origin_agents/Gemini/logs/6b43e1d7c9c34172aa309593d2b2cf16.json",
-  "last_report": "repo_events/origin_agents/Gemini/reports/43a1b0480e7d43f19a1cce8e57a73b65.md",
+  "last_log": "repo_events/origin_agents/Gemini/logs/098907e5d06d4d2f8f0df01274eb55fa.json",
+  "last_report": "repo_events/origin_agents/Gemini/reports/c682735e2af348d39d823229b89327fa.md",
   "review_findings": []
 }

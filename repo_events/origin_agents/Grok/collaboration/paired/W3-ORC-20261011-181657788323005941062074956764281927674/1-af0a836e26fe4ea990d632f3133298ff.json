@@ -1,0 +1,48 @@
+{
+  "accepted": true,
+  "checks": [
+    {
+      "name": "owner_receipt_present",
+      "passed": true
+    }
+  ],
+  "evidence": [
+    {
+      "path": "repo_events/origin_agents/Grok/collaboration/W3-ORC-20261011-181657788323005941062074956764281927674-partner.json",
+      "sha256": "e7bb14b5fb97e98db25ccb11375206c48f6cecc3bc7952c0d9b727942a464b91"
+    }
+  ],
+  "explanations": [],
+  "notes": [
+    {
+      "evidence": "repo_events/origin_agents/Grok/collaboration/W3-ORC-20261011-181657788323005941062074956764281927674-partner.json",
+      "id": "4bb11cc26e864f769488ed2dfd60f2da",
+      "kind": "doubt",
+      "meaning": "Static inventory does not prove an end-to-end execution or a missing dynamic caller.",
+      "owner": "Grok",
+      "status": "OPEN"
+    }
+  ],
+  "parent": {
+    "path": "repo_events/origin_agents/Grok/collaboration/paired/W3-ORC-20261011-181657788323005941062074956764281927674/0-ea50d91ca1144aea989ea801f975684e.json",
+    "sha256": "06b14c064fe27ccf4f5de340ab7a82f9bbebe49b09e0a8b594945b70be4d71ba"
+  },
+  "recipient": "Grok",
+  "reviewer": "Gemini",
+  "schema": "w3.paired_handoff/1",
+  "sender": "Orchestration",
+  "sequence": 1,
+  "start": {
+    "evidence": [
+      {
+        "path": "repo_events/origin_agents/Grok/intake/86138aa44fc54db9af06b30ee149968d.json",
+        "sha256": "b40dd1d17ea242707ea2f325c6d0b724a474ce80a6941f4815f971b02a936edb"
+      },
+      {
+        "path": "repo_events/origin_agents/Grok/intake_pairs/5809251cdf6b4b63a58871e0007ca649/0-e8a21f20560943eb866a79b77bb0fc1e.json",
+        "sha256": "1fe67a956528daf57f957d4a4b910627862ec276c96976aabc91e970e0fcd0e7"
+      }
+    ],
+    "owner": "Grok"
+  }
+}
